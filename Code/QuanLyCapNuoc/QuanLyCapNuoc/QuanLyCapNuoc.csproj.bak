@@ -1,0 +1,321 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{7C4E9B10-2A56-4D8F-B3E1-9F60D2A85C47}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>QuanLyCapNuoc</RootNamespace>
+    <AssemblyName>QuanLyCapNuoc</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalReports.Engine.13.0.4003\lib\net40\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.ClientDoc, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalReports.ReportAppServer.ClientDoc.13.0.4003\lib\net40\CrystalDecisions.ReportAppServer.ClientDoc.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.CommLayer, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalReports.ReportAppServer.CommLayer.13.0.4003\lib\net40\CrystalDecisions.ReportAppServer.CommLayer.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.CommonControls, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalReports.ReportAppServer.CommonControls.13.0.4003\lib\net40\CrystalDecisions.ReportAppServer.CommonControls.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.CommonObjectModel, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalReports.ReportAppServer.CommonObjectModel.13.0.4003\lib\net40\CrystalDecisions.ReportAppServer.CommonObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.Controllers, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalReports.ReportAppServer.Controllers.13.0.4003\lib\net40\CrystalDecisions.ReportAppServer.Controllers.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.CubeDefModel, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalReports.ReportAppServer.CubeDefModel.13.0.4003\lib\net40\CrystalDecisions.ReportAppServer.CubeDefModel.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.DataDefModel, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalReports.ReportAppServer.DataDefModel.13.0.4003\lib\net40\CrystalDecisions.ReportAppServer.DataDefModel.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.DataSetConversion, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalReports.ReportAppServer.DataSetConversion.13.0.4003\lib\net40\CrystalDecisions.ReportAppServer.DataSetConversion.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.ObjectFactory, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalReports.ReportAppServer.ObjectFactory.13.0.4003\lib\net40\CrystalDecisions.ReportAppServer.ObjectFactory.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.Prompting, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalReports.ReportAppServer.Prompting.13.0.4003\lib\net40\CrystalDecisions.ReportAppServer.Prompting.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.ReportDefModel, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalReports.ReportAppServer.ReportDefModel.13.0.4003\lib\net40\CrystalDecisions.ReportAppServer.ReportDefModel.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.XmlSerialize, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalReports.ReportAppServer.XmlSerialize.13.0.4003\lib\net40\CrystalDecisions.ReportAppServer.XmlSerialize.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalReports.ReportSource.13.0.4003\lib\net40\CrystalDecisions.ReportSource.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalReports.Shared.13.0.4003\lib\net40\CrystalDecisions.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalReports.Windows.Forms.13.0.4003\lib\net40\CrystalDecisions.Windows.Forms.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="ThucThe\BacGia.cs" />
+    <Compile Include="ThucThe\ChiSo.cs" />
+    <Compile Include="ThucThe\CotAttribute.cs" />
+    <Compile Include="ThucThe\DoiTuong.cs" />
+    <Compile Include="ThucThe\DongThongKe.cs" />
+    <Compile Include="ThucThe\DongTienNuoc.cs" />
+    <Compile Include="ThucThe\HoaDon.cs" />
+    <Compile Include="ThucThe\KhachCanGhi.cs" />
+    <Compile Include="ThucThe\KhachHang.cs" />
+    <Compile Include="ThucThe\KyGhi.cs" />
+    <Compile Include="ThucThe\NhanVien.cs" />
+    <Compile Include="ThucThe\PhienLamViec.cs" />
+    <Compile Include="ThucThe\TuyenDoc.cs" />
+    <Compile Include="TruyCap\BoAnhXa.cs" />
+    <Compile Include="TruyCap\Ket.cs" />
+    <Compile Include="TruyCap\KhoGhiSo.cs" />
+    <Compile Include="TruyCap\KhoGiaNuoc.cs" />
+    <Compile Include="TruyCap\KhoHoaDon.cs" />
+    <Compile Include="TruyCap\KhoKhachHang.cs" />
+    <Compile Include="TruyCap\KhoNhanSu.cs" />
+    <Compile Include="DieuLe\DieuLeGhiSo.cs" />
+    <Compile Include="DieuLe\DieuLeGiaNuoc.cs" />
+    <Compile Include="DieuLe\DieuLeHoaDon.cs" />
+    <Compile Include="DieuLe\DieuLeKhachHang.cs" />
+    <Compile Include="DieuLe\DieuLeNhanSu.cs" />
+    <Compile Include="DieuLe\LoiDieuLe.cs" />
+    <Compile Include="DieuLe\Soat.cs" />
+    <Compile Include="GiaoDien\CuaSoDangNhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GiaoDien\CuaSoDangNhap.Designer.cs">
+      <DependentUpon>CuaSoDangNhap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GiaoDien\CuaSoChinh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GiaoDien\CuaSoChinh.Designer.cs">
+      <DependentUpon>CuaSoChinh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GiaoDien\CuaSoKhachHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GiaoDien\CuaSoKhachHang.Designer.cs">
+      <DependentUpon>CuaSoKhachHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GiaoDien\CuaSoTuyenDoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GiaoDien\CuaSoTuyenDoc.Designer.cs">
+      <DependentUpon>CuaSoTuyenDoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GiaoDien\CuaSoDoiTuong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GiaoDien\CuaSoDoiTuong.Designer.cs">
+      <DependentUpon>CuaSoDoiTuong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GiaoDien\CuaSoBieuGia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GiaoDien\CuaSoBieuGia.Designer.cs">
+      <DependentUpon>CuaSoBieuGia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GiaoDien\CuaSoNhanVien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GiaoDien\CuaSoNhanVien.Designer.cs">
+      <DependentUpon>CuaSoNhanVien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GiaoDien\HopThoaiKhachHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GiaoDien\HopThoaiKhachHang.Designer.cs">
+      <DependentUpon>HopThoaiKhachHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GiaoDien\HopThoaiTuyenDoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GiaoDien\HopThoaiTuyenDoc.Designer.cs">
+      <DependentUpon>HopThoaiTuyenDoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GiaoDien\HopThoaiDoiTuong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GiaoDien\HopThoaiDoiTuong.Designer.cs">
+      <DependentUpon>HopThoaiDoiTuong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GiaoDien\HopThoaiBacGia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GiaoDien\HopThoaiBacGia.Designer.cs">
+      <DependentUpon>HopThoaiBacGia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GiaoDien\HopThoaiNhanVien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GiaoDien\HopThoaiNhanVien.Designer.cs">
+      <DependentUpon>HopThoaiNhanVien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GiaoDien\HopThoaiHoaDon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GiaoDien\HopThoaiHoaDon.Designer.cs">
+      <DependentUpon>HopThoaiHoaDon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GiaoDien\HopThoaiHuyHoaDon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GiaoDien\HopThoaiHuyHoaDon.Designer.cs">
+      <DependentUpon>HopThoaiHuyHoaDon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GiaoDien\HopThoaiKyGhi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GiaoDien\HopThoaiKyGhi.Designer.cs">
+      <DependentUpon>HopThoaiKyGhi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GiaoDien\HopThoaiDoiMatKhau.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GiaoDien\HopThoaiDoiMatKhau.Designer.cs">
+      <DependentUpon>HopThoaiDoiMatKhau.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GiaoDien\CuaSoGhiChiSo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GiaoDien\CuaSoGhiChiSo.Designer.cs">
+      <DependentUpon>CuaSoGhiChiSo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GiaoDien\CuaSoTraCuu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GiaoDien\CuaSoTraCuu.Designer.cs">
+      <DependentUpon>CuaSoTraCuu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GiaoDien\CuaSoThongKe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GiaoDien\CuaSoThongKe.Designer.cs">
+      <DependentUpon>CuaSoThongKe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GiaoDien\CuaSoBaoCao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GiaoDien\CuaSoBaoCao.Designer.cs">
+      <DependentUpon>CuaSoBaoCao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="GiaoDien\CuaSoDangNhap.resx">
+      <DependentUpon>CuaSoDangNhap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GiaoDien\CuaSoChinh.resx">
+      <DependentUpon>CuaSoChinh.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GiaoDien\CuaSoKhachHang.resx">
+      <DependentUpon>CuaSoKhachHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GiaoDien\CuaSoTuyenDoc.resx">
+      <DependentUpon>CuaSoTuyenDoc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GiaoDien\CuaSoDoiTuong.resx">
+      <DependentUpon>CuaSoDoiTuong.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GiaoDien\CuaSoBieuGia.resx">
+      <DependentUpon>CuaSoBieuGia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GiaoDien\CuaSoNhanVien.resx">
+      <DependentUpon>CuaSoNhanVien.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GiaoDien\CuaSoGhiChiSo.resx">
+      <DependentUpon>CuaSoGhiChiSo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GiaoDien\CuaSoTraCuu.resx">
+      <DependentUpon>CuaSoTraCuu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GiaoDien\CuaSoThongKe.resx">
+      <DependentUpon>CuaSoThongKe.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GiaoDien\CuaSoBaoCao.resx">
+      <DependentUpon>CuaSoBaoCao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GiaoDien\HopThoaiKhachHang.resx">
+      <DependentUpon>HopThoaiKhachHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GiaoDien\HopThoaiTuyenDoc.resx">
+      <DependentUpon>HopThoaiTuyenDoc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GiaoDien\HopThoaiDoiTuong.resx">
+      <DependentUpon>HopThoaiDoiTuong.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GiaoDien\HopThoaiBacGia.resx">
+      <DependentUpon>HopThoaiBacGia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GiaoDien\HopThoaiNhanVien.resx">
+      <DependentUpon>HopThoaiNhanVien.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GiaoDien\HopThoaiHoaDon.resx">
+      <DependentUpon>HopThoaiHoaDon.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GiaoDien\HopThoaiHuyHoaDon.resx">
+      <DependentUpon>HopThoaiHuyHoaDon.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GiaoDien\HopThoaiKyGhi.resx">
+      <DependentUpon>HopThoaiKyGhi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GiaoDien\HopThoaiDoiMatKhau.resx">
+      <DependentUpon>HopThoaiDoiMatKhau.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="BaoCao\BangKeHoaDon.rpt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="BaoCao\HoaDonNuoc.rpt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
