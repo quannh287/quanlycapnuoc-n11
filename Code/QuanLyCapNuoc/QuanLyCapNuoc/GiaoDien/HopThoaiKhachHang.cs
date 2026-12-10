@@ -39,6 +39,7 @@ namespace QuanLyCapNuoc.GiaoDien
             else
             {
                 Text = "Thêm khách hàng";
+                txtMaDanhBo.Text = "(tự cấp khi lưu)";
                 dtpNgayDangKy.Value = DateTime.Today;
                 chkDangSuDung.Checked = true;
             }
@@ -46,7 +47,7 @@ namespace QuanLyCapNuoc.GiaoDien
 
         private void HopThoaiKhachHang_Shown(object sender, EventArgs e)
         {
-            if (txtMaDanhBo.CanFocus) txtMaDanhBo.Focus();
+            if (txtHoTen.CanFocus) txtHoTen.Focus();
         }
 
         private void NapOLoc()
@@ -91,7 +92,6 @@ namespace QuanLyCapNuoc.GiaoDien
         private void Luu()
         {
             var k = _dangSua ?? new KhachHang();
-            k.MaDanhBo = txtMaDanhBo.Text.Trim();
             k.HoTen = txtHoTen.Text.Trim();
             k.SoGiayTo = txtSoGiayTo.Text.Trim();
             k.DiaChi = txtDiaChi.Text.Trim();

@@ -1074,8 +1074,11 @@ BEGIN
 END
 GO
 
+/* Mã danh bộ in trên hóa đơn nên chỉ được cấp một lần; bắt đầu sau 40 khách mẫu. */
+CREATE SEQUENCE seq_MaDanhBo AS INT START WITH 10041 INCREMENT BY 1;
+GO
+
 CREATE PROCEDURE cn_KhachHang_Them
-    @MaDanhBo   NVARCHAR(20),
     @HoTen      NVARCHAR(100),
     @SoGiayTo   NVARCHAR(20) = NULL,
     @DiaChi     NVARCHAR(200),
@@ -1090,12 +1093,14 @@ AS
 BEGIN
     SET NOCOUNT ON;
 
-    IF EXISTS (SELECT 1 FROM tblKhachHang WHERE MaDanhBo = @MaDanhBo)
-        THROW 61501, N'Mã danh bộ này đã có khách hàng khác dùng.', 1;
     IF NOT EXISTS (SELECT 1 FROM tblTuyenDoc WHERE MaTuyen = @MaTuyen AND ConHoatDong = 1)
         THROW 61502, N'Tuyến đọc không tồn tại hoặc đã ngừng hoạt động.', 1;
     IF NOT EXISTS (SELECT 1 FROM tblDoiTuong WHERE MaDoiTuong = @MaDoiTuong AND ConApDung = 1)
         THROW 61503, N'Đối tượng sử dụng không tồn tại hoặc đã ngừng áp dụng.', 1;
+
+    DECLARE @so INT, @MaDanhBo NVARCHAR(20);
+    SET @so = NEXT VALUE FOR seq_MaDanhBo;
+    SET @MaDanhBo = N'DB' + CAST(@so AS NVARCHAR(18));
 
     INSERT tblKhachHang (MaDanhBo, HoTen, SoGiayTo, DiaChi, DienThoai,
                          MaTuyen, MaDoiTuong, SoNhanKhau, ChiSoBanDau,
@@ -1109,7 +1114,6 @@ GO
 
 CREATE PROCEDURE cn_KhachHang_Sua
     @MaKH       INT,
-    @MaDanhBo   NVARCHAR(20),
     @HoTen      NVARCHAR(100),
     @SoGiayTo   NVARCHAR(20) = NULL,
     @DiaChi     NVARCHAR(200),
@@ -1124,11 +1128,8 @@ AS
 BEGIN
     SET NOCOUNT ON;
 
-    IF EXISTS (SELECT 1 FROM tblKhachHang WHERE MaDanhBo = @MaDanhBo AND MaKH <> @MaKH)
-        THROW 61501, N'Mã danh bộ này đã có khách hàng khác dùng.', 1;
-
     UPDATE tblKhachHang
-    SET    MaDanhBo = @MaDanhBo, HoTen = @HoTen, SoGiayTo = @SoGiayTo,
+    SET    HoTen = @HoTen, SoGiayTo = @SoGiayTo,
            DiaChi = @DiaChi, DienThoai = @DienThoai, MaTuyen = @MaTuyen,
            MaDoiTuong = @MaDoiTuong, SoNhanKhau = @SoNhanKhau,
            ChiSoBanDau = @ChiSoBanDau,
@@ -1136,6 +1137,23 @@ BEGIN
     WHERE  MaKH = @MaKH;
     IF @@ROWCOUNT = 0
         THROW 61504, N'Không tìm thấy khách hàng cần sửa.', 1;
+END
+GO
+
+/* Chặn đổi mã danh bộ ở DB để công cụ quản trị cũng không sửa lọt. */
+CREATE TRIGGER trg_KhachHang_KhoaDanhBo
+ON tblKhachHang
+AFTER UPDATE
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    IF UPDATE(MaDanhBo)
+       AND EXISTS (SELECT 1
+                   FROM   inserted i
+                          INNER JOIN deleted d ON d.MaKH = i.MaKH
+                   WHERE  i.MaDanhBo <> d.MaDanhBo)
+        THROW 61506, N'Mã danh bộ do hệ thống cấp và không được thay đổi.', 1;
 END
 GO
 

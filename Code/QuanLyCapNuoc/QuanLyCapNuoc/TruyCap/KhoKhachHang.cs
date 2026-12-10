@@ -24,8 +24,7 @@ namespace QuanLyCapNuoc.TruyCap
 
         public int Them(KhachHang k)
         {
-            return Ket.ChayLayMa("cn_KhachHang_Them", "@MaKH",
-                Ket.TSChuoi("@MaDanhBo", k.MaDanhBo),
+            int maKH = Ket.ChayLayMa("cn_KhachHang_Them", "@MaKH",
                 Ket.TSChuoi("@HoTen", k.HoTen),
                 Ket.TSChuoi("@SoGiayTo", k.SoGiayTo),
                 Ket.TSChuoi("@DiaChi", k.DiaChi),
@@ -35,13 +34,14 @@ namespace QuanLyCapNuoc.TruyCap
                 Ket.TS("@SoNhanKhau", k.SoNhanKhau),
                 Ket.TS("@ChiSoBanDau", k.ChiSoBanDau),
                 Ket.TS("@NgayDangKy", k.NgayDangKy));
+            k.MaDanhBo = MotKhach(maKH).MaDanhBo;
+            return maKH;
         }
 
         public void Sua(KhachHang k)
         {
             Ket.Chay("cn_KhachHang_Sua",
                 Ket.TS("@MaKH", k.MaKH),
-                Ket.TSChuoi("@MaDanhBo", k.MaDanhBo),
                 Ket.TSChuoi("@HoTen", k.HoTen),
                 Ket.TSChuoi("@SoGiayTo", k.SoGiayTo),
                 Ket.TSChuoi("@DiaChi", k.DiaChi),

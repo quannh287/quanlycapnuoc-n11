@@ -57,6 +57,7 @@
             //
             this.txtMaDanhBo.Location = new System.Drawing.Point(210, 20);
             this.txtMaDanhBo.Name = "txtMaDanhBo";
+            this.txtMaDanhBo.ReadOnly = true;
             this.txtMaDanhBo.Size = new System.Drawing.Size(270, 26);
             //
             // lblHoTen

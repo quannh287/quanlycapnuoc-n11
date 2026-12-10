@@ -22,7 +22,6 @@ namespace QuanLyCapNuoc.DieuLe
 
         private static void SoatKhach(KhachHang k)
         {
-            k.MaDanhBo = Soat.BatBuoc(k.MaDanhBo, "Mã danh bộ", "txtMaDanhBo", 6);
             k.HoTen = Soat.BatBuoc(k.HoTen, "Họ tên hoặc tên đơn vị", "txtHoTen", 3);
             k.DiaChi = Soat.BatBuoc(k.DiaChi, "Địa chỉ", "txtDiaChi", 5);
             k.SoGiayTo = Soat.TuyChon(k.SoGiayTo);
