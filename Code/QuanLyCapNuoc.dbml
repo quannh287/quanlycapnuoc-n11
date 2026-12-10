@@ -1,0 +1,126 @@
+// =====================================================================
+// DBML — Lược đồ CSDL Quản lý thu phí cấp nước sạch (Đề 01 — Nhóm 11)
+// Mở https://dbdiagram.io → New diagram → dán toàn bộ nội dung này vào
+// khung bên trái để xem sơ đồ quan hệ dạng chân chim (crow's foot).
+//
+// Tệp này mô tả đúng lược đồ trong Code/QuanLyCapNuoc.sql: 8 bảng, 9 khóa
+// ngoại. Sửa lược đồ thì sửa cả hai nơi cho khớp.
+// =====================================================================
+
+Table tblNhanVien {
+  MaNV         int           [pk, increment]
+  MaSoNV       nvarchar(20)  [unique, not null, note: 'Mã số nhân viên của công ty']
+  HoTen        nvarchar(100) [not null]
+  TenDangNhap  nvarchar(50)  [unique, not null]
+  MatKhau      nvarchar(100) [not null, note: 'Ít nhất 6 ký tự']
+  VaiTro       nvarchar(30)  [not null, note: 'Quản trị / Kế toán / Nhân viên ghi số']
+  DienThoai    nvarchar(15)
+  NgayVaoLam   date          [not null]
+  DangLamViec  bit           [not null]
+
+  Note: 'Nhân viên của công ty cấp nước. Vai trò quyết định quyền trong chương trình.'
+}
+
+Table tblTuyenDoc {
+  MaTuyen      int           [pk, increment]
+  TenTuyen     nvarchar(80)  [unique, not null]
+  KhuVuc       nvarchar(120)
+  MaNV         int           [ref: > tblNhanVien.MaNV, note: 'Nhân viên phụ trách tuyến']
+  ConHoatDong  bit           [not null]
+
+  Note: 'Tuyến đọc số — chia địa bàn cho từng nhân viên đi ghi chỉ số.'
+}
+
+Table tblDoiTuong {
+  MaDoiTuong    int           [pk, increment]
+  TenDoiTuong   nvarchar(80)  [unique, not null]
+  MoTa          nvarchar(255)
+  TheoNhanKhau  bit           [not null, note: 'Hạn mức mỗi bậc có nhân với số nhân khẩu không']
+  ThueSuat      decimal(5,2)  [not null, note: 'Thuế suất GTGT (%), 0 – 20']
+  TyLePhiBVMT   decimal(5,2)  [not null, note: 'Tỷ lệ phí bảo vệ môi trường (%), 0 – 50']
+  ConApDung     bit           [not null]
+
+  Note: 'Đối tượng sử dụng nước: sinh hoạt hộ gia đình, cơ quan hành chính, sản xuất, kinh doanh dịch vụ.'
+}
+
+Table tblBieuGia {
+  MaBieu       int            [pk, increment]
+  MaDoiTuong   int            [not null, ref: > tblDoiTuong.MaDoiTuong]
+  NgayHieuLuc  date           [not null, note: 'Ngày bắt đầu áp dụng đợt giá']
+  Bac          int            [not null, note: 'Bậc thứ mấy, 1 – 10']
+  TuM3         int            [not null, note: 'Mốc dưới của bậc (m3)']
+  DenM3        int            [note: 'Mốc trên; NULL nghĩa là không giới hạn']
+  DonGia       decimal(18,0)  [not null, note: 'Đơn giá một m3 (đồng)']
+  GhiChu       nvarchar(255)
+
+  indexes {
+    (MaDoiTuong, NgayHieuLuc, Bac) [unique]
+  }
+  Note: 'Biểu giá bậc thang. Đổi giá là thêm đợt mới theo NgayHieuLuc chứ không sửa đợt cũ, nhờ vậy hóa đơn của các tháng trước vẫn tra lại đúng đơn giá lúc lập.'
+}
+
+Table tblKhachHang {
+  MaKH         int            [pk, increment]
+  MaDanhBo     nvarchar(20)   [unique, not null, note: 'Số hiệu khách hàng của ngành nước, ít nhất 6 ký tự']
+  HoTen        nvarchar(100)  [not null]
+  SoGiayTo     nvarchar(20)   [note: 'Căn cước hoặc mã số thuế']
+  DiaChi       nvarchar(200)  [not null]
+  DienThoai    nvarchar(15)
+  MaTuyen      int            [not null, ref: > tblTuyenDoc.MaTuyen]
+  MaDoiTuong   int            [not null, ref: > tblDoiTuong.MaDoiTuong]
+  SoNhanKhau   int            [not null, note: '1 – 50, dùng để nhân hạn mức bậc']
+  ChiSoBanDau  int            [not null, note: 'Chỉ số đồng hồ lúc lắp đặt']
+  NgayDangKy   date           [not null]
+  DangSuDung   bit            [not null]
+
+  Note: 'Khách hàng dùng nước. Khách đã có chỉ số thì không xóa, chỉ đánh dấu thôi sử dụng.'
+}
+
+Table tblKyGhi {
+  MaKy         int            [pk, increment]
+  Thang        int            [not null, note: '1 – 12']
+  Nam          int            [not null, note: '2000 – 2100']
+  NgayBatDau   date           [not null]
+  NgayChot     date
+  TrangThai    nvarchar(20)   [not null, note: 'Đang ghi / Đã chốt']
+  GhiChu       nvarchar(255)
+
+  indexes {
+    (Thang, Nam) [unique]
+  }
+  Note: 'Kỳ ghi số, mỗi tháng một kỳ. Mỗi lúc chỉ có đúng một kỳ Đang ghi; kỳ Đã chốt thì khóa số liệu.'
+}
+
+Table tblChiSo {
+  MaChiSo    int            [pk, increment]
+  MaKy       int            [not null, ref: > tblKyGhi.MaKy]
+  MaKH       int            [not null, ref: > tblKhachHang.MaKH]
+  MaNV       int            [not null, ref: > tblNhanVien.MaNV, note: 'Người đi ghi chỉ số']
+  NgayGhi    date           [not null]
+  ChiSoCu    int            [not null]
+  ChiSoMoi   int            [not null, note: 'Không được nhỏ hơn ChiSoCu']
+  TieuThu    int            [note: 'Cột tính sẵn: ChiSoMoi - ChiSoCu']
+  GhiChu     nvarchar(255)
+
+  indexes {
+    (MaKy, MaKH) [unique]
+  }
+  Note: 'Chỉ số đồng hồ của một khách trong một kỳ. Trigger trg_ChiSo_LienTuc buộc ChiSoCu của kỳ này bằng đúng ChiSoMoi của kỳ liền trước cùng khách.'
+}
+
+Table tblHoaDon {
+  MaHD       int            [pk, increment]
+  SoHoaDon   nvarchar(20)   [unique, not null, note: 'Mẫu HDnnttsssss']
+  MaChiSo    int            [unique, not null, ref: - tblChiSo.MaChiSo, note: 'Một bản ghi chỉ số sinh đúng một hóa đơn']
+  NgayLap    date           [not null]
+  TienNuoc   decimal(18,0)  [not null, note: 'Cộng từ các bậc giá']
+  ThueGTGT   decimal(18,0)  [not null]
+  PhiBVMT    decimal(18,0)  [not null]
+  TongTien   decimal(20,0)  [note: 'Cột tính sẵn: TienNuoc + ThueGTGT + PhiBVMT']
+  TrangThai  nvarchar(20)   [not null, note: 'Chưa thu / Đã thu / Đã hủy']
+  NgayThu    date           [note: 'Bắt buộc có khi TrangThai = Đã thu']
+  MaNVThu    int            [ref: > tblNhanVien.MaNV, note: 'Người thu tiền']
+  GhiChu     nvarchar(255)
+
+  Note: 'Hóa đơn tiền nước. Hóa đơn đã thu thì không thu lại và không hủy được.'
+}

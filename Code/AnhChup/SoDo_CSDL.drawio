@@ -1,0 +1,124 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="SoDoCSDL" id="sodocsdl001">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="1300" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="title1" value="SO DO QUAN HE THUC THE (ERD) - QUAN LY THU PHI CAP NUOC SACH - De 01 - Nhom 11 (ve tay)" style="text;html=1;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="-140" width="1200" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- ================= BANG ================= -->
+
+        <mxCell id="tblNhanVien" value="&lt;b&gt;tblNhanVien&lt;/b&gt;&lt;hr&gt;&lt;b&gt;MaNV (PK)&lt;/b&gt;: int&lt;br&gt;MaSoNV: nvarchar(20) UNIQUE&lt;br&gt;HoTen: nvarchar(100)&lt;br&gt;TenDangNhap: nvarchar(50) UNIQUE&lt;br&gt;MatKhau: nvarchar(100)&lt;br&gt;VaiTro: nvarchar(30)&lt;br&gt;DienThoai: nvarchar(15)&lt;br&gt;NgayVaoLam: date&lt;br&gt;DangLamViec: bit" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=12;spacing=8;fillColor=#DAE8FC;strokeColor=#1F4E79;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="260" height="300" as="geometry" />
+        </mxCell>
+
+        <mxCell id="tblDoiTuong" value="&lt;b&gt;tblDoiTuong&lt;/b&gt;&lt;hr&gt;&lt;b&gt;MaDoiTuong (PK)&lt;/b&gt;: int&lt;br&gt;TenDoiTuong: nvarchar(80) UNIQUE&lt;br&gt;MoTa: nvarchar(255)&lt;br&gt;TheoNhanKhau: bit&lt;br&gt;ThueSuat: decimal(5,2)&lt;br&gt;TyLePhiBVMT: decimal(5,2)&lt;br&gt;ConApDung: bit" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=12;spacing=8;fillColor=#D5E8D4;strokeColor=#1F6D3B;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="420" width="260" height="240" as="geometry" />
+        </mxCell>
+
+        <mxCell id="tblTuyenDoc" value="&lt;b&gt;tblTuyenDoc&lt;/b&gt;&lt;hr&gt;&lt;b&gt;MaTuyen (PK)&lt;/b&gt;: int&lt;br&gt;TenTuyen: nvarchar(80) UNIQUE&lt;br&gt;KhuVuc: nvarchar(120)&lt;br&gt;MaNV (FK -&gt; NhanVien): int&lt;br&gt;ConHoatDong: bit" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=12;spacing=8;fillColor=#FFF2CC;strokeColor=#9A7B0A;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="440" y="40" width="260" height="180" as="geometry" />
+        </mxCell>
+
+        <mxCell id="tblBieuGia" value="&lt;b&gt;tblBieuGia&lt;/b&gt;&lt;hr&gt;&lt;b&gt;MaBieu (PK)&lt;/b&gt;: int&lt;br&gt;MaDoiTuong (FK -&gt; DoiTuong): int&lt;br&gt;NgayHieuLuc: date&lt;br&gt;Bac: int&lt;br&gt;TuM3: int&lt;br&gt;DenM3: int (NULL)&lt;br&gt;DonGia: decimal(18,0)&lt;br&gt;GhiChu: nvarchar(255)&lt;hr&gt;UQ(MaDoiTuong,NgayHieuLuc,Bac)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=12;spacing=8;fillColor=#D5E8D4;strokeColor=#1F6D3B;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="440" y="420" width="260" height="270" as="geometry" />
+        </mxCell>
+
+        <mxCell id="tblKhachHang" value="&lt;b&gt;tblKhachHang&lt;/b&gt;&lt;hr&gt;&lt;b&gt;MaKH (PK)&lt;/b&gt;: int&lt;br&gt;MaDanhBo: nvarchar(20) UNIQUE&lt;br&gt;HoTen: nvarchar(100)&lt;br&gt;SoGiayTo: nvarchar(20)&lt;br&gt;DiaChi: nvarchar(200)&lt;br&gt;DienThoai: nvarchar(15)&lt;br&gt;MaTuyen (FK -&gt; TuyenDoc): int&lt;br&gt;MaDoiTuong (FK -&gt; DoiTuong): int&lt;br&gt;SoNhanKhau: int&lt;br&gt;ChiSoBanDau: int&lt;br&gt;NgayDangKy: date&lt;br&gt;DangSuDung: bit" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=12;spacing=8;fillColor=#FFE6CC;strokeColor=#B65708;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="840" y="230" width="300" height="390" as="geometry" />
+        </mxCell>
+
+        <mxCell id="tblKyGhi" value="&lt;b&gt;tblKyGhi&lt;/b&gt;&lt;hr&gt;&lt;b&gt;MaKy (PK)&lt;/b&gt;: int&lt;br&gt;Thang: int (1-12)&lt;br&gt;Nam: int&lt;br&gt;NgayBatDau: date&lt;br&gt;NgayChot: date (NULL)&lt;br&gt;TrangThai: nvarchar(20)&lt;br&gt;GhiChu: nvarchar(255)&lt;hr&gt;UQ(Nam,Thang)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=12;spacing=8;fillColor=#FFF2CC;strokeColor=#9A7B0A;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="100" width="260" height="240" as="geometry" />
+        </mxCell>
+
+        <mxCell id="tblChiSo" value="&lt;b&gt;tblChiSo&lt;/b&gt;&lt;hr&gt;&lt;b&gt;MaChiSo (PK)&lt;/b&gt;: int&lt;br&gt;MaKy (FK -&gt; KyGhi): int&lt;br&gt;MaKH (FK -&gt; KhachHang): int&lt;br&gt;MaNV (FK -&gt; NhanVien): int&lt;br&gt;NgayGhi: date&lt;br&gt;ChiSoCu: int&lt;br&gt;ChiSoMoi: int&lt;br&gt;TieuThu: int (tinh san)&lt;br&gt;GhiChu: nvarchar(255)&lt;hr&gt;UQ(MaKy,MaKH)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=12;spacing=8;fillColor=#E1D5E7;strokeColor=#5B3A6E;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="420" width="260" height="300" as="geometry" />
+        </mxCell>
+
+        <mxCell id="tblHoaDon" value="&lt;b&gt;tblHoaDon&lt;/b&gt;&lt;hr&gt;&lt;b&gt;MaHD (PK)&lt;/b&gt;: int&lt;br&gt;SoHoaDon: nvarchar(20) UNIQUE&lt;br&gt;MaChiSo (FK,UNIQUE -&gt; ChiSo): int&lt;br&gt;NgayLap: date&lt;br&gt;TienNuoc: decimal(18,0)&lt;br&gt;ThueGTGT: decimal(18,0)&lt;br&gt;PhiBVMT: decimal(18,0)&lt;br&gt;TongTien: decimal(20,0) (tinh san)&lt;br&gt;TrangThai: nvarchar(20)&lt;br&gt;NgayThu: date (NULL)&lt;br&gt;MaNVThu (FK -&gt; NhanVien): int (NULL)&lt;br&gt;GhiChu: nvarchar(255)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=12;spacing=8;fillColor=#F8CECC;strokeColor=#B85450;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1700" y="420" width="300" height="390" as="geometry" />
+        </mxCell>
+
+        <!-- ================= QUAN HE (moi duong co waypoint rieng) ================= -->
+
+        <!-- E1: NhanVien -> TuyenDoc -->
+        <mxCell id="e1" value="1 - n" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.45;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;fontSize=11;" edge="1" parent="1" source="tblNhanVien" target="tblTuyenDoc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- E2: DoiTuong -> BieuGia -->
+        <mxCell id="e2" value="1 - n" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.1875;exitDx=0;exitDy=0;entryX=0;entryY=0.1667;entryDx=0;entryDy=0;fontSize=11;" edge="1" parent="1" source="tblDoiTuong" target="tblBieuGia">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- E3: TuyenDoc -> KhachHang -->
+        <mxCell id="e3" value="1 - n" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.128;entryDx=0;entryDy=0;fontSize=11;" edge="1" parent="1" source="tblTuyenDoc" target="tblKhachHang">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="760" y="85" />
+              <mxPoint x="760" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- E4: DoiTuong -> KhachHang -->
+        <mxCell id="e4" value="1 - n" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.744;entryDx=0;entryDy=0;fontSize=11;" edge="1" parent="1" source="tblDoiTuong" target="tblKhachHang">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="370" y="600" />
+              <mxPoint x="370" y="340" />
+              <mxPoint x="800" y="340" />
+              <mxPoint x="800" y="520" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- E5: KhachHang -> ChiSo -->
+        <mxCell id="e5" value="1 - n" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.692;exitDx=0;exitDy=0;entryX=0;entryY=0.267;entryDx=0;entryDy=0;fontSize=11;" edge="1" parent="1" source="tblKhachHang" target="tblChiSo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- E6: KyGhi -> ChiSo -->
+        <mxCell id="e6" value="1 - n" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=11;" edge="1" parent="1" source="tblKyGhi" target="tblChiSo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- E7: ChiSo -> HoaDon (1-1) -->
+        <mxCell id="e7" value="1 - 1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.933;exitDx=0;exitDy=0;entryX=0;entryY=0.718;entryDx=0;entryDy=0;fontSize=11;" edge="1" parent="1" source="tblChiSo" target="tblHoaDon">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- E8: NhanVien -> ChiSo (nguoi ghi so) -->
+        <mxCell id="e8" value="1 - n (nguoi ghi so)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.615;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.1;entryDx=0;entryDy=0;fontSize=11;" edge="1" parent="1" source="tblNhanVien" target="tblChiSo">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="-40" />
+              <mxPoint x="1650" y="-40" />
+              <mxPoint x="1650" y="450" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- E9: NhanVien -> HoaDon (nguoi thu tien) -->
+        <mxCell id="e9" value="1 - n (nguoi thu tien)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontSize=11;" edge="1" parent="1" source="tblNhanVien" target="tblHoaDon">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="320" y="340" />
+              <mxPoint x="320" y="1150" />
+              <mxPoint x="1850" y="1150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="note1" value="Ghi chu: 8 bang, 9 khoa ngoai (dung khop Code/QuanLyCapNuoc.sql). Ban ve tay nay dat bo cuc khac voi ban tu sinh tu .dbml qua dbdiagram.io de hai ban bo tro nhau." style="text;html=1;align=left;verticalAlign=top;fontSize=13;fontStyle=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1220" width="1200" height="40" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
