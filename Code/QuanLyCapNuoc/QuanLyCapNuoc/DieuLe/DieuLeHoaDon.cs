@@ -101,6 +101,7 @@ namespace QuanLyCapNuoc.DieuLe
         public DataTable TheoKy()               { return _kho.TheoKy(); }
         public DataTable TheoTuyen(int maKy)    { return _kho.TheoTuyen(maKy); }
         public DataTable CongNo()               { return _kho.CongNo(); }
+        public DataTable TuoiNo()               { return _kho.TuoiNo(); }
         public DataTable TheoDoiTuong(int maKy) { return _kho.TheoDoiTuong(maKy); }
         public DataTable NhanVienGhiSo(int maKy){ return _kho.NhanVienGhiSo(maKy); }
         public DataTable BieuGiaHienHanh()      { return _kho.BieuGiaHienHanh(); }

@@ -88,6 +88,11 @@ namespace QuanLyCapNuoc.TruyCap
             return Ket.LayBang("cn_ThongKe_CongNo");
         }
 
+        public DataTable TuoiNo()
+        {
+            return Ket.LayBang("cn_ThongKe_TuoiNo");
+        }
+
         public DataTable TheoDoiTuong(int maKy)
         {
             return Ket.LayBang("cn_ThongKe_TheoDoiTuong", Ket.TS("@MaKy", maKy));

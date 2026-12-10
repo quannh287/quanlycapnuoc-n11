@@ -290,6 +290,11 @@ namespace QuanLyCapNuoc.GiaoDien
             Mo(new CuaSoThongKe());
         }
 
+        private void MnuTuoiNo_Click(object sender, EventArgs e)
+        {
+            Mo(new CuaSoTuoiNo());
+        }
+
         private void MnuBaoCao_Click(object sender, EventArgs e)
         {
             MoBaoCao();

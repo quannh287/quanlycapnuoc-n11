@@ -41,6 +41,7 @@
             this.mnuTraCuu = new System.Windows.Forms.ToolStripMenuItem();
             this.mnuTraCuuHoaDon = new System.Windows.Forms.ToolStripMenuItem();
             this.mnuThongKe = new System.Windows.Forms.ToolStripMenuItem();
+            this.mnuTuoiNo = new System.Windows.Forms.ToolStripMenuItem();
             this.mnuBaoCao = new System.Windows.Forms.ToolStripMenuItem();
             this.tach5 = new System.Windows.Forms.ToolStripSeparator();
             this.mnuNapLai = new System.Windows.Forms.ToolStripMenuItem();
@@ -273,6 +274,7 @@
             this.mnuTraCuu.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.mnuTraCuuHoaDon,
             this.mnuThongKe,
+            this.mnuTuoiNo,
             this.mnuBaoCao,
             this.tach5,
             this.mnuNapLai});
@@ -292,6 +294,13 @@
             this.mnuThongKe.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.B)));
             this.mnuThongKe.Text = "Bảng thống kê";
             this.mnuThongKe.Click += new System.EventHandler(this.MnuThongKe_Click);
+            //
+            // mnuTuoiNo
+            //
+            this.mnuTuoiNo.Name = "mnuTuoiNo";
+            this.mnuTuoiNo.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.N)));
+            this.mnuTuoiNo.Text = "Tuổi nợ khách hàng";
+            this.mnuTuoiNo.Click += new System.EventHandler(this.MnuTuoiNo_Click);
             //
             // mnuBaoCao
             //
@@ -947,6 +956,7 @@
         private System.Windows.Forms.ToolStripMenuItem mnuTraCuu;
         private System.Windows.Forms.ToolStripMenuItem mnuTraCuuHoaDon;
         private System.Windows.Forms.ToolStripMenuItem mnuThongKe;
+        private System.Windows.Forms.ToolStripMenuItem mnuTuoiNo;
         private System.Windows.Forms.ToolStripMenuItem mnuBaoCao;
         private System.Windows.Forms.ToolStripSeparator tach5;
         private System.Windows.Forms.ToolStripMenuItem mnuNapLai;
