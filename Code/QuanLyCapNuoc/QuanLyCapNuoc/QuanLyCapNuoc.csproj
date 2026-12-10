@@ -193,6 +193,7 @@
     <Compile Include="GiaoDien\HopThoaiNhanVien.Designer.cs">
       <DependentUpon>HopThoaiNhanVien.cs</DependentUpon>
     </Compile>
+    <Compile Include="GiaoDien\HienThiLoi.cs" />
     <Compile Include="GiaoDien\HopThoaiHoaDon.cs">
       <SubType>Form</SubType>
     </Compile>

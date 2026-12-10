@@ -334,7 +334,7 @@ namespace QuanLyCapNuoc.GiaoDien
             }
             catch (Exception loi)
             {
-                HienLoi(loi);
+                HienThiLoi.Hien(this, loi);
             }
         }
 
@@ -401,7 +401,7 @@ namespace QuanLyCapNuoc.GiaoDien
             }
             catch (Exception loi)
             {
-                HienLoi(loi);
+                HienThiLoi.Hien(this, loi);
             }
         }
 
@@ -439,7 +439,7 @@ namespace QuanLyCapNuoc.GiaoDien
             }
             catch (Exception loi)
             {
-                HienLoi(loi);
+                HienThiLoi.Hien(this, loi);
             }
         }
 
@@ -500,7 +500,7 @@ namespace QuanLyCapNuoc.GiaoDien
             }
             catch (Exception loi)
             {
-                HienLoi(loi);
+                HienThiLoi.Hien(this, loi);
             }
         }
 
@@ -530,7 +530,7 @@ namespace QuanLyCapNuoc.GiaoDien
             }
             catch (Exception loi)
             {
-                HienLoi(loi);
+                HienThiLoi.Hien(this, loi);
             }
         }
 
@@ -556,7 +556,7 @@ namespace QuanLyCapNuoc.GiaoDien
             }
             catch (Exception loi)
             {
-                HienLoi(loi);
+                HienThiLoi.Hien(this, loi);
             }
         }
 
@@ -587,7 +587,7 @@ namespace QuanLyCapNuoc.GiaoDien
             }
             catch (Exception loi)
             {
-                HienLoi(loi);
+                HienThiLoi.Hien(this, loi);
             }
         }
 
@@ -678,41 +678,6 @@ namespace QuanLyCapNuoc.GiaoDien
             return MessageBox.Show(cauHoi, "Xác nhận", MessageBoxButtons.YesNo,
                                    MessageBoxIcon.Question,
                                    MessageBoxDefaultButton.Button2) == DialogResult.Yes;
-        }
-
-        /// <summary>
-        /// Hiện lỗi cho người dùng và đưa con trỏ về đúng ô sai.
-        ///
-        /// Lỗi điều lệ thì hiện nguyên câu vì câu đó viết sẵn bằng tiếng Việt cho
-        /// người dùng đọc. Lỗi khác là lỗi kỹ thuật, hiện kèm lời nhắc gọi người
-        /// quản trị chứ không ném nguyên vết cho người dùng đọc.
-        /// </summary>
-        private void HienLoi(Exception loi)
-        {
-            var le = loi as LoiDieuLe;
-            if (le != null)
-            {
-                BaoLoi(le.Message);
-                if (!string.IsNullOrEmpty(le.TenO))
-                {
-                    Control[] tim = Controls.Find(le.TenO, true);
-                    if (tim.Length > 0 && tim[0].CanFocus) tim[0].Focus();
-                }
-                return;
-            }
-
-            var sql = loi as System.Data.SqlClient.SqlException;
-            if (sql != null && sql.Number >= 61000 && sql.Number < 62000)
-            {
-                // Lỗi do chính các thủ tục trong cơ sở dữ liệu ném ra, câu chữ đã
-                // viết sẵn cho người dùng nên hiện nguyên.
-                BaoLoi(sql.Message);
-                return;
-            }
-
-            MessageBox.Show("Có lỗi kỹ thuật, hãy báo người quản trị." +
-                            Environment.NewLine + Environment.NewLine + loi.Message,
-                            "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
         }
 
         private static string DinhDangTien(decimal gt)
