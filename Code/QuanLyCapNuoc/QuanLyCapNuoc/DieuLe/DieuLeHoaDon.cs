@@ -21,6 +21,17 @@ namespace QuanLyCapNuoc.DieuLe
             return _kho.ChiTietBac(maHD);
         }
 
+        public DataTable BangKeBaoCao(int maKy)
+        {
+            return _kho.BangKeBaoCao(maKy);
+        }
+
+        public DataTable HoaDonBaoCao(string soHoaDon)
+        {
+            string so = Soat.BatBuoc(soHoaDon, "Số hóa đơn", null);
+            return _kho.HoaDonBaoCao(so);
+        }
+
         private static void ChiKeToan()
         {
             if (!PhienLamViec.DuocLamHoaDon)

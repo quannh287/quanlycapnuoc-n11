@@ -55,6 +55,16 @@ namespace QuanLyCapNuoc.TruyCap
             Ket.Chay("cn_HoaDon_Xoa", Ket.TS("@MaHD", maHD));
         }
 
+        public DataTable BangKeBaoCao(int maKy)
+        {
+            return Ket.LayBang("cn_BaoCao_BangKe", Ket.TS("@MaKy", maKy));
+        }
+
+        public DataTable HoaDonBaoCao(string soHoaDon)
+        {
+            return Ket.LayBang("cn_BaoCao_HoaDon", Ket.TSChuoi("@SoHoaDon", soHoaDon));
+        }
+
         // -------------------------------------------------------- thong ke
 
         public DataTable TheoKy()

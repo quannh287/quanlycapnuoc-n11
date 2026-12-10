@@ -5,7 +5,6 @@ using System.IO;
 using System.Windows.Forms;
 using CrystalDecisions.CrystalReports.Engine;
 using QuanLyCapNuoc.DieuLe;
-using QuanLyCapNuoc.TruyCap;
 
 namespace QuanLyCapNuoc.GiaoDien
 {
@@ -30,25 +29,23 @@ namespace QuanLyCapNuoc.GiaoDien
             public string Ten;          // tên hiện trên nút
             public string TepRpt;       // tên tệp .rpt trong thư mục BaoCao
             public string KhungNhin;    // tên bảng mà .rpt trỏ tới
-            public string ThuTuc;       // thủ tục nạp dữ liệu
         }
 
         private static readonly Mau BangKe = new Mau
         {
             Ten = "Bảng kê hóa đơn cả kỳ  (F2)",
             TepRpt = "BangKeHoaDon.rpt",
-            KhungNhin = "vw_BaoCaoHoaDon",
-            ThuTuc = "cn_BaoCao_BangKe"
+            KhungNhin = "vw_BaoCaoHoaDon"
         };
 
         private static readonly Mau HoaDon = new Mau
         {
             Ten = "Hóa đơn của khách đang chọn  (F3)",
             TepRpt = "HoaDonNuoc.rpt",
-            KhungNhin = "vw_ChiTietHoaDon",
-            ThuTuc = "cn_BaoCao_HoaDon"
+            KhungNhin = "vw_ChiTietHoaDon"
         };
 
+        private readonly DieuLeHoaDon _quyTac = new DieuLeHoaDon();
         private readonly int _maKy;
         private readonly string _soHoaDon;
 
@@ -135,8 +132,8 @@ namespace QuanLyCapNuoc.GiaoDien
             try
             {
                 DataTable bang = mau == BangKe
-                    ? Ket.LayBang(mau.ThuTuc, Ket.TS("@MaKy", _maKy))
-                    : Ket.LayBang(mau.ThuTuc, Ket.TSChuoi("@SoHoaDon", _soHoaDon));
+                    ? _quyTac.BangKeBaoCao(_maKy)
+                    : _quyTac.HoaDonBaoCao(_soHoaDon);
 
                 if (bang.Rows.Count == 0)
                 {
