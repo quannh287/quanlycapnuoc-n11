@@ -45,6 +45,11 @@ Kiến trúc bốn tầng, tầng trên chỉ gọi tầng ngay dưới. Thư m�
 
 Các thư mục khác: `BaoCao/` (tệp `.rpt`), `Code/AnhChup/` (sơ đồ CSDL, chức năng, use-case), `Code/QuanLyCapNuoc.dbml` (lược đồ cho dbdiagram.io).
 
+## Mã danh bộ
+
+- **Tự cấp một lần:** hệ thống sinh `DB` + số thứ tự từ `seq_MaDanhBo` khi thêm khách; form không cho nhập hay sửa.
+- **Bất biến ở DB:** trigger `trg_KhachHang_KhoaDanhBo` chặn mọi UPDATE đổi mã. DB đã cài sẵn chạy `Code/migrations/001_madanhbo_tu_cap.sql`.
+
 ## Hạn chế đã biết
 
 - Mật khẩu lưu dạng chuỗi thường trong CSDL, chưa băm
