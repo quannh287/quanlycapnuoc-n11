@@ -1,6 +1,11 @@
 # Học nhanh project theo buổi hướng dẫn IT09
 
-Nguồn: `IT09-buoi-huong-dan-transcript.txt` (buổi Meet 30/09/2026). Mục tiêu: tự code lại **một lát cắt dọc "Khách hàng"** thay vì viết lại cả project (56 SP, 12 cửa sổ), rồi đọc phần còn lại bằng cách so với lát cắt đó. Ước tính ~2 ngày.
+Nguồn: buổi Meet 30/09/2026. Có 2 bản transcript trong `docs/`:
+- **`IT09-buoi-huong-dan-transcript-manus.md`: bản chính.** Rõ nghĩa hơn, có timestamp; đã vá `.sln` và 1 ký tự lạ.
+- **`IT09-buoi-huong-dan-transcript.txt/.srt`: Whisper.** Chỉ để đối chiếu; nhiễu và lặp nhiều, đã sửa năm thi 2026/2027 và cắt rác ở đuôi.
+- **Chưa xác minh:** thang điểm (cả hai bản chỉ nghe ra "331"/"ba ba một", `3-3-3-1` là suy ra) và câu có từ tục ở 01:34:08; nghe lại video đoạn 28:51 và 01:34 trước khi dùng.
+
+Mục tiêu: tự code lại **một lát cắt dọc "Khách hàng"** thay vì viết lại cả project (56 SP, 12 cửa sổ), rồi đọc phần còn lại bằng cách so với lát cắt đó. Ước tính ~2 ngày.
 
 ## Quy tắc
 
