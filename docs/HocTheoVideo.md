@@ -28,11 +28,12 @@ Mục tiêu: tự code lại **một lát cắt dọc "Khách hàng"** thay vì 
 ## Checklist
 
 ### 0. Môi trường (~1 giờ)
-- [ ] Visual Studio **2022** (bản 2026 chạy code nhưng không build được Crystal Report)
-- [ ] SQL Server Express + SSMS; chạy `Code/QuanLyCapNuoc.sql` tạo DB
-- [ ] Crystal Reports SDK `13.0.34`; cài thủ công nếu script `.ps1` lỗi (lỗi 1606)
-- [ ] Build **x86** (`PlatformTarget=x86`, bỏ Prefer32Bit), tránh cảnh báo lệch MSIL/AMD64
-- [ ] Mở `.sln`, sửa `connectionString` trong `App.config`, đăng nhập thử
+- [x] Visual Studio **2022** (bản 2026 chạy code nhưng không build được Crystal Report)
+- [x] SQL Server Express + SSMS; chạy `Code/QuanLyCapNuoc.sql` tạo DB
+- [x] Crystal Reports SDK `13.0.34`; cài thủ công nếu script `.ps1` lỗi (lỗi 1606)
+- [x] Build **x86** (`PlatformTarget=x86`, bỏ Prefer32Bit), tránh cảnh báo lệch MSIL/AMD64
+- [x] Mở `.sln`, sửa `connectionString` trong `App.config`, đăng nhập thử
+- [x] VM Windows ARM64: lỗi `Microsoft.Data.SqlClient 5.0.0.0` ở Add Connection thì cài thêm **Data sources for SQL Server support** + **SQL Server Data Tools** (tab Individual components); workload Data bị ẩn. Kiểm DB bằng `sqlcmd -C`
 
 ### 1. Làm quen WinForms (2–3 giờ)
 - [ ] Tạo Form mới (Add > Windows Form), kéo `TextBox`, `Button`, `DataGridView` từ Toolbox
