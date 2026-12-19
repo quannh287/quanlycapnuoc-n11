@@ -15,6 +15,7 @@ namespace QuanLyCapNuoc.GiaoDien
     public partial class CuaSoDangNhap : Form
     {
         private readonly DieuLeNhanSu _quyTac = new DieuLeNhanSu();
+        private int _lanSai = 0;
 
         public CuaSoDangNhap()
         {
@@ -92,6 +93,14 @@ namespace QuanLyCapNuoc.GiaoDien
             {
                 HienThiLoi.Hien(this, loi);
                 txtMatKhau.Clear();
+
+                if (_lanSai >= 2)
+                {
+                    DialogResult = DialogResult.Cancel;
+                    Close();
+                }
+
+                _lanSai++;
             }
         }
 

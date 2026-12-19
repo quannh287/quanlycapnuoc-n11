@@ -1,0 +1,3 @@
+- Quan tri: quan/quan123
+- Nhan vien ghi so: quannh/123456
+- Ke toan: quytx/123456
