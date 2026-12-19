@@ -28,6 +28,7 @@
             this.chkHienMatKhau = new System.Windows.Forms.CheckBox();
             this.btnDangNhap = new System.Windows.Forms.Button();
             this.btnThoat = new System.Windows.Forms.Button();
+            this.label1 = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // pnlDai
@@ -151,6 +152,14 @@
             this.btnThoat.UseVisualStyleBackColor = false;
             this.btnThoat.Click += new System.EventHandler(this.BtnThoat_Click);
             // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Location = new System.Drawing.Point(72, 390);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(183, 17);
+            this.label1.TabIndex = 11;
+            // 
             // CuaSoDangNhap
             // 
             this.AcceptButton = this.btnDangNhap;
@@ -158,6 +167,7 @@
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(250)))), ((int)(((byte)(250)))), ((int)(((byte)(247)))));
             this.CancelButton = this.btnThoat;
             this.ClientSize = new System.Drawing.Size(760, 430);
+            this.Controls.Add(this.label1);
             this.Controls.Add(this.pnlDai);
             this.Controls.Add(this.lblTen);
             this.Controls.Add(this.lblTieuDe);
@@ -192,5 +202,6 @@
         private System.Windows.Forms.CheckBox chkHienMatKhau;
         private System.Windows.Forms.Button btnDangNhap;
         private System.Windows.Forms.Button btnThoat;
+        private System.Windows.Forms.Label label1;
     }
 }

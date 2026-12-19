@@ -689,5 +689,17 @@ namespace QuanLyCapNuoc.GiaoDien
         {
             return gt.ToString("#,##0") + " đ";
         }
+
+        private void ctxHuyHoaDon_Click(object sender, EventArgs e)
+        {
+            HuyHoaDon();
+        }
+
+        private void luoi_CellMouseDown(object sender, DataGridViewCellMouseEventArgs e)
+        {
+            // Right-click does not move the selection; without this the menu cancels the wrong invoice.
+            if (e.Button != MouseButtons.Right || e.RowIndex < 0 || e.ColumnIndex < 0) return;
+            luoi.CurrentCell = luoi.Rows[e.RowIndex].Cells[e.ColumnIndex];
+        }
     }
 }
