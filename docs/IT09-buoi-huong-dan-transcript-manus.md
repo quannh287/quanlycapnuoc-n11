@@ -1,0 +1,1590 @@
+# Bản ghi lời thoại hoàn chỉnh
+
+**Tệp nguồn:** `2026-09-3021-27-36.mp4`  
+**Thời lượng:** 01:42:37.63  
+**Ngôn ngữ nhận diện:** Tiếng Việt  
+**Lưu ý:** Tệp âm thanh không có dữ liệu diarization (phân tách người nói). Nhãn `[Người nói không xác định]` được dùng cho từng đoạn để tránh gán nhầm danh tính.
+
+## Transcript
+
+- **[00:00.36 – 00:00.86] [Người nói không xác định]:** Tất cả ấy.
+- **[00:00.86 – 00:01.98] [Người nói không xác định]:** OK, OK.
+- **[00:01.98 – 00:10.12] [Người nói không xác định]:** Anh lại tưởng đi họp riêng lẻ nên hơi Bác Quyên ơi, tôi chưa có cái file setup ấy.
+- **[00:10.12 – 00:11.50] [Người nói không xác định]:** Bác gửi lại cho tôi với.
+- **[00:11.50 – 00:14.46] [Người nói không xác định]:** Chắc là xong buổi này em gửi lại cho anh ạ.
+- **[00:14.46 – 00:16.28] [Người nói không xác định]:** OK, OK.
+- **[00:16.28 – 00:20.14] [Người nói không xác định]:** Cái file setup hôm nay là môn gì ấy nhỉ?
+- **[00:20.14 – 00:22.46] [Người nói không xác định]:** IT09 đây anh.
+- **[00:22.46 – 00:24.70] [Người nói không xác định]:** Môn này là Hả?
+- **[00:24.70 – 00:25.90] [Người nói không xác định]:** À, IT09.
+- **[00:25.90 – 00:26.92] [Người nói không xác định]:** IT09 nó là cái môn, ờ...
+- **[00:26.92 – 00:32.22] [Người nói không xác định]:** IT09- Lập trình hướng đối tượng anh ạ.
+- **[00:32.22 – 00:33.84] [Người nói không xác định]:** Lập trình hướng đối tượng à.
+- **[00:33.84 – 00:38.68] [Người nói không xác định]:** Lập trình hướng đối tượng là sử dụng SQL Manager cộng với cả thằng, à...
+- **[00:38.68 – 00:41.24] [Người nói không xác định]:** Thằng, thằng, thằng, thằng ấy thì phải.
+- **[00:41.24 – 00:42.92] [Người nói không xác định]:** Đúng rồi, đúng rồi.
+- **[00:42.92 – 00:44.08] [Người nói không xác định]:** Ồ.
+- **[00:44.08 – 00:47.76] [Người nói không xác định]:** Cài sớm đi, tranh thủ mà cài sớm mấy cái đấy đi xong rồi test đi.
+- **[00:47.76 – 00:49.62] [Người nói không xác định]:** Bởi vì là thằng 2016 hình như không chạy đâu.
+- **[00:49.62 – 00:51.92] [Người nói không xác định]:** À nhầm, thằng 2026, ờ...
+- **[00:51.92 – 00:52.98] [Người nói không xác định]:** 2026 không chạy đâu.
+- **[00:52.98 – 00:54.48] [Người nói không xác định]:** Môn này đâu có gì.
+- **[00:54.48 – 00:55.12] [Người nói không xác định]:** Đúng rồi.
+- **[00:55.12 – 00:59.48] [Người nói không xác định]:** Nhưng mà cái này em gửi bản 2022 cho tất cả mọi người.
+- **[00:59.48 – 01:00.74] [Người nói không xác định]:** Gửi 2022 đi.
+- **[01:00.74 – 01:02.44] [Người nói không xác định]:** Tất cả theo bản đấy thôi.
+- **[01:02.44 – 01:05.54] [Người nói không xác định]:** Bản 2026 nó là cái bản, ờ...
+- **[01:05.54 – 01:09.42] [Người nói không xác định]:** kìa.
+- **[01:09.42 – 01:11.22] [Người nói không xác định]:** Tự dưng mở gì đây?
+- **[01:11.22 – 01:16.56] [Người nói không xác định]:** Bản 2026 nó là cái bản, bản 2026 hình như nó mới ra, tung ra được cái bản community hay sao ấy.
+- **[01:16.56 – 01:20.82] [Người nói không xác định]:** Nó không, nó không chạy được, nó không tương thích được với cả, cả report nữa luôn.
+- **[01:20.82 – 01:22.64] [Người nói không xác định]:** Đúng rồi, nó không hỗ trợ hết anh ạ.
+- **[01:22.64 – 01:23.58] [Người nói không xác định]:** Ừ, thôi.
+- **[01:23.58 – 01:26.60] [Người nói không xác định]:** Mỗi phiên bản lại khác nhau mà, đổi liên tục ý.
+- **[01:26.60 – 01:28.98] [Người nói không xác định]:** Ừ.
+- **[01:28.98 – 01:36.00] [Người nói không xác định]:** Hôm, hôm qua định cập nhật lên nó đang, nó đang bảo là cái bản đang sử dụng, bản của bạn đang sử dụng là Professional 2022.
+- **[01:36.00 – 01:40.18] [Người nói không xác định]:** Nâng lên 2026, 2026 nó chuyển sang bản Community phát.
+- **[01:40.18 – 01:45.16] [Người nói không xác định]:** Thì cái con kia nó chỉ hợp với cả thằng 2022 thôi.
+- **[01:45.16 – 01:47.50] [Người nói không xác định]:** Bọn em tìm mãi không được cái bản 2026 nên mới sử dụng bản đấy.
+- **[01:47.50 – 01:57.50] [Người nói không xác định]:** Nhưng mà cái quan trọng nhất ở trong này này, nó lại không phải là cái phiên bản của thằng, à, thằng, thằng Visual Studio, mà là cái phiên bản, à, cái mà củ chuối
+- **[01:57.50 – 01:57.92] [Người nói không xác định]:** nhất của nó.
+- **[01:57.92 – 01:59.96] [Người nói không xác định]:** Nó là cái thằng, à- Crystal Report.
+- **[01:59.96 – 02:00.96] [Người nói không xác định]:** Thằng Crystal Report ấy.
+- **[02:00.96 – 02:02.30] [Người nói không xác định]:** Thằng đấy nó mới là cái thằng củ chuối.
+- **[02:02.30 – 02:09.82] [Người nói không xác định]:** Bởi vì là bản chất thằng đấy nó sinh ra những cái phiên bản nó chỉ tương thích được cùng với cả một vài nền tảng thôi, chứ không phải là cái thằng nào nó cũng, cũng tương thích được hết.
+- **[02:09.82 – 02:16.40] [Người nói không xác định]:** Ví dụ mình lấy code của thằng 2022 nhé, mình chạy sang thằng 2026 nhé, vẫn lên vẫn OK nhưng mà xuất báo cáo không được.
+- **[02:16.40 – 02:17.98] [Người nói không xác định]:** Thế mới hay.
+- **[02:17.98 – 02:21.54] [Người nói không xác định]:** Thằng Crystal Report đấy còn mất tiền nữa anh ạ.
+- **[02:21.54 – 02:23.94] [Người nói không xác định]:** Bọn em tìm mãi mới được cái bản kia, chán luôn.
+- **[02:23.94 – 02:25.98] [Người nói không xác định]:** Thôi được rồi.
+- **[02:25.98 – 02:26.94] [Người nói không xác định]:** OK bỏ qua.
+- **[02:26.94 – 02:29.36] [Người nói không xác định]:** Mình chỉ phục vụ cho vấn đề về việc thi cử thôi.
+- **[02:29.36 – 02:29.72] [Người nói không xác định]:** Vâng.
+- **[02:29.72 – 02:34.26] [Người nói không xác định]:** Để xem nào.
+- **[02:34.26 – 02:37.46] [Người nói không xác định]:** Cái, cái Crystal Report.
+- **[02:37.46 – 02:41.62] [Người nói không xác định]:** Crystal Report đang sử dụng nó là bản...
+- **[02:41.62 – 02:46.80] [Người nói không xác định]:** Thằng này nó đang là của thằng này đây.
+- **[02:46.80 – 02:49.38] [Người nói không xác định]:** Net Framework.
+- **[02:49.38 – 02:54.76] [Người nói không xác định]:** À, Crystal Report đang sử dụng là bản 13.0, 13.0.34.
+- **[02:54.76 – 02:59.18] [Người nói không xác định]:** Thì đúng rồi, nó chỉ support cho thằng đấy thôi là đúng rồi.
+- **[02:59.18 – 03:06.56] [Người nói không xác định]:** IT09, IT09 đây rồi.
+- **[03:06.56 – 03:12.64] [Người nói không xác định]:** Anh em cài sớm đi.
+- **[03:12.64 – 03:15.92] [Người nói không xác định]:** Bởi hình như là trong cái file này, à, cái file của nó đây này.
+- **[03:15.92 – 03:21.76] [Người nói không xác định]:** Cái file setup ấy nó có tất cả những cái hướng dẫn liên quan đến cài đặt với cả kết nối DB rồi.
+- **[03:21.76 – 03:24.30] [Người nói không xác định]:** Có một vài cái chú ý ở trong đấy đây nên là...
+- **[03:24.30 – 03:28.06] [Người nói không xác định]:** Chắc là sau, sau em gửi lại cái file setup.
+- **[03:28.06 – 03:31.78] [Người nói không xác định]:** Tại vì đợt trước em gửi cái file, cái bản pro hay sao ấy.
+- **[03:31.78 – 03:34.82] [Người nói không xác định]:** Chắc là sẽ để em gửi lại với cái- Gửi, gửi lại đi anh ơi.
+- **[03:34.82 – 03:38.76] [Người nói không xác định]:** Cái của em hôm nay em thử cài mẹ nó nháy dialogue phát nó sập luôn.
+- **[03:38.76 – 03:39.66] [Người nói không xác định]:** Đéo cài được.
+- **[03:39.66 – 03:43.14] [Người nói không xác định]:** Chắc phải để, để xong buổi này rồi em gửi lại.
+- **[03:43.14 – 03:50.72] [Người nói không xác định]:** Tại vì cái, với lại cái Crystal Report chắc em sửa lại cái, cái, cái script để ấn, nhấn một phát để nó cài luôn ấy.
+- **[03:50.72 – 03:55.34] [Người nói không xác định]:** Có nhiều anh chị là cài nó bị thiếu, thiếu nhiều cái nên nó hơi hơi khó khăn.
+- **[03:55.34 – 03:57.66] [Người nói không xác định]:** Nên để em đang sửa lại cái đoạn đấy để gửi lại.
+- **[03:57.66 – 04:02.88] [Người nói không xác định]:** OK chắc là cũng đông đủ rồi, chắc là nhờ bạn chuyển slide luôn nha.
+- **[04:02.88 – 04:03.88] [Người nói không xác định]:** OK bạn ơi.
+- **[04:03.88 – 04:06.40] [Người nói không xác định]:** Nói từ từ cho mọi người chú ý nghe.
+- **[04:06.40 – 04:07.36] [Người nói không xác định]:** Vâng.
+- **[04:07.36 – 04:09.18] [Người nói không xác định]:** Xin chào mọi người nhé.
+- **[04:09.18 – 04:11.02] [Người nói không xác định]:** Hôm nay- À record lại đi bạn.
+- **[04:11.02 – 04:12.08] [Người nói không xác định]:** Em gì record rồi anh ơi.
+- **[04:12.08 – 04:16.14] [Người nói không xác định]:** Hôm nay buổi gọi là hướng dẫn mọi người về cái môn IT09 này.
+- **[04:16.14 – 04:17.32] [Người nói không xác định]:** Thì chắc em bắt đầu luôn.
+- **[04:17.32 – 04:20.90] [Người nói không xác định]:** Thì về phần môi trường chuẩn bị thì nó gồm bốn cái.
+- **[04:20.90 – 04:23.04] [Người nói không xác định]:** Đầu tiên là về phần- Alo, alo, alo.
+- **[04:23.04 – 04:23.86] [Người nói không xác định]:** Alo ạ.
+- **[04:23.86 – 04:24.26] [Người nói không xác định]:** Anh nghe đúng không ạ?
+- **[04:24.26 – 04:24.78] [Người nói không xác định]:** Không nghe cái gì.
+- **[04:24.78 – 04:26.58] [Người nói không xác định]:** Không nghe cái gì ạ?
+- **[04:26.58 – 04:27.70] [Người nói không xác định]:** Mọi người nghe đúng không ạ?
+- **[04:27.70 – 04:28.96] [Người nói không xác định]:** Có.
+- **[04:28.96 – 04:30.02] [Người nói không xác định]:** Mọi người vẫn nghe bình thường.
+- **[04:30.02 – 04:31.64] [Người nói không xác định]:** Có, có, em cũng nghe bình thường.
+- **[04:31.64 – 04:35.12] [Người nói không xác định]:** Vâng, em tiếp tục nhé.
+- **[04:35.12 – 04:39.22] [Người nói không xác định]:** Ờ, về phần môi trường thì cần bốn cái.
+- **[04:39.22 – 04:46.64] [Người nói không xác định]:** Đầu tiên về cái Visual Studio thì là bọn em đang dùng bản 2022 là bản, này là bản ổn định nhất của thằng liên quan này, thằng IDE này.
+- **[04:46.64 – 04:49.74] [Người nói không xác định]:** Thì tiếp theo phần thằng .NET Framework.
+- **[04:49.74 – 04:51.02] [Người nói không xác định]:** Thằng .NET Framework.
+- **[04:51.02 – 04:59.18] [Người nói không xác định]:** Thì thằng này khi mà mọi người cài ấy, chạy cái file theo file hướng dẫn ấy thì nó ra một cái nó sẽ là Visual Studio Internal.
+- **[04:59.18 – 05:05.92] [Người nói không xác định]:** Thì ở phần này nó sẽ có cái mà mọi người phải chọn để mọi người có thể chạy được cái bố code mình lên.
+- **[05:05.92 – 05:07.66] [Người nói không xác định]:** Thì nó là phần, à...
+- **[05:07.66 – 05:13.72] [Người nói không xác định]:** Nó là phần Desktop Development.
+- **[05:13.72 – 05:17.28] [Người nói không xác định]:** Thì nó sẽ phần, nó chính là cái thằng Network, à, .NET Framework này.
+- **[05:17.28 – 05:22.78] [Người nói không xác định]:** Tiếp theo là phần SQL Server thì phần này liên quan đến phần chạy dữ liệu DB cho cái dự án của mình.
+- **[05:22.78 – 05:32.90] [Người nói không xác định]:** Thì cái phần này thì em nghĩ là mọi người trước đó mọi người làm, à, môn IT, IT10 thì bọn em có gửi file hướng dẫn gọi là để mọi người
+- **[05:32.90 – 05:34.10] [Người nói không xác định]:** cài đặt và chạy rồi.
+- **[05:34.10 – 05:37.18] [Người nói không xác định]:** Thì phần SQL này em bật tạm.
+- **[05:37.18 – 05:40.74] [Người nói không xác định]:** Thì tiếp theo là phần liên quan, quan phần, à...
+- **[05:40.74 – 05:47.36] [Người nói không xác định]:** Phần Crystal Report.
+- **[05:47.36 – 05:51.68] [Người nói không xác định]:** Thì phần này phần báo cáo, thị báo cáo trên cái dự án của mình.
+- **[05:51.68 – 05:55.32] [Người nói không xác định]:** Thì phần này là phần làm thêm gọi là để ăn điểm chứ không phải là phần bắt buộc.
+- **[05:55.32 – 05:58.84] [Người nói không xác định]:** Nên mọi người gọi là muốn thêm điểm thì mọi người gọi là cài thêm.
+- **[05:58.84 – 06:07.99] [Người nói không xác định]:** Thì vào từng phần một Về phần studio-- à, về phần chạy ứng dụng ấy.
+- **[06:07.99 – 06:17.39] [Người nói không xác định]:** Thì, à, bọn em gửi cho mọi người là thuộc, à, của dự án thì nó sẽ chia thành mấy phần, à, phần setup và phần, à, source code, đây là phần SQL.
+- **[06:17.39 – 06:23.41] [Người nói không xác định]:** Thì trong phần, à, data, database nó sẽ có file là chấm SQL thì mọi người chỉ cần việc, à, gọi là mở nó lên.
+- **[06:23.41 – 06:33.61] [Người nói không xác định]:** Thì nó ra một file gồm các câu SQL rồi, thì mọi người chỉ việc, à, copy và mở cái thằng, à, SQL
+- **[06:33.61 – 06:36.15] [Người nói không xác định]:** Server của mình lên và connect với nó.
+- **[06:36.15 – 06:41.95] [Người nói không xác định]:** Chọn, à, New Query ở trên góc bên tay trái để chạy cái script này.
+- **[06:41.95 – 06:47.33] [Người nói không xác định]:** Ờ, mọi người nhấn Ctrl A rồi chạy, à, execute thì nó sẽ chạy.
+- **[06:47.33 – 06:50.95] [Người nói không xác định]:** Chạy-- đưa ra cho mình.
+- **[06:50.95 – 06:53.05] [Người nói không xác định]:** Đây, báo như này là đã, đã thành công rồi.
+- **[06:53.05 – 06:57.43] [Người nói không xác định]:** Đấy là phần, à, database.
+- **[06:57.43 – 07:02.41] [Người nói không xác định]:** À, sau khi đã chạy xong database thì mọi người vào để chạy, à, source code.
+- **[07:02.41 – 07:12.61] [Người nói không xác định]:** À, và chạy phần source code thì nó sẽ có một file là file chấm, á, chấm .sln này, thì
+- **[07:12.61 – 07:14.13] [Người nói không xác định]:** mọi người có thể click thẳng vào nó để mở lên.
+- **[07:14.13 – 07:18.37] [Người nói không xác định]:** Hoặc là mọi người có thể mở bằng, à, cách là click và tìm cái thằng Visual này.
+- **[07:18.37 – 07:22.07] [Người nói không xác định]:** Visual Studio Code 2022.
+- **[07:22.07 – 07:23.37] [Người nói không xác định]:** Mọi người chọn.
+- **[07:23.37 – 07:30.29] [Người nói không xác định]:** Ở đây nó sẽ có một phần là phần Open a Project, à, s-- à, Solution.
+- **[07:30.29 – 07:37.77] [Người nói không xác định]:** Mọi người chọn vào đó và tìm đến cái file đuôi chấm .sln này và bấm Open.
+- **[07:37.77 – 07:40.77] [Người nói không xác định]:** Thì source code-- thì nó sẽ mở source code ra.
+- **[07:40.77 – 07:46.85] [Người nói không xác định]:** Ờ, khoan, khoan, khoan cho anh, à, nhờ tí, cho anh nhờ tí.
+- **[07:46.85 – 07:47.55] [Người nói không xác định]:** Vâng anh hỏi ạ.
+- **[07:47.55 – 07:54.31] [Người nói không xác định]:** Ờ, ủa sao lại, ờ, anh Trưởng ơi, anh lại là cùng lớp với cả, cả, cả, cả K23 à?
+- **[07:54.31 – 07:58.21] [Người nói không xác định]:** Hú!
+- **[07:58.21 – 07:59.99] [Người nói không xác định]:** Ở trạm khác đi anh ạ.
+- **[07:59.99 – 08:00.67] [Người nói không xác định]:** Hả?
+- **[08:00.67 – 08:02.03] [Người nói không xác định]:** Ở trạm khác, trạm khác.
+- **[08:02.03 – 08:03.77] [Người nói không xác định]:** Ừ anh biết là ở trạm khác mà.
+- **[08:03.77 – 08:07.09] [Người nói không xác định]:** À, anh- Quân ơi, ông nhắn tin đi chứ ông có nghe gì đâu mà.
+- **[08:07.09 – 08:08.81] [Người nói không xác định]:** À ừ nhờ.
+- **[08:08.81 – 08:12.87] [Người nói không xác định]:** Ừ, ok anh, anh Thế em tiếp tục nhé.
+- **[08:12.87 – 08:14.23] [Người nói không xác định]:** Ừ, ok.
+- **[08:14.23 – 08:14.81] [Người nói không xác định]:** Vâng.
+- **[08:14.81 – 08:24.45] [Người nói không xác định]:** Thì trên source code nó có, à, gọi là chia thành hai phần, một phần là liên quan source code xử lý nghiệp vụ, à, xử lý logic các kiểu, một phần nó sẽ là liên quan đến form giao diện.
+- **[08:24.45 – 08:30.09] [Người nói không xác định]:** Thì mọi người nhìn, à, cái icon của nó ấy, như kiểu chữ C# này nó sẽ liên quan đến source code liên quan đến xử lý logic này.
+- **[08:30.09 – 08:35.41] [Người nói không xác định]:** Và phần, à, icon nó hình cái vuông vuông này thì nó sẽ là cái phần, à, giao diện.
+- **[08:35.41 – 08:41.61] [Người nói không xác định]:** Thì mọi người muốn mở giao diện mọi người chuột phải vào đó và tìm cái phần, à, View Design, Designer này, thì nó sẽ view ra phần giao diện.
+- **[08:41.61 – 08:45.59] [Người nói không xác định]:** À, em nói qua về phần, à, database thì mọi người sẽ chạy được phần này.
+- **[08:45.59 – 08:49.71] [Người nói không xác định]:** À, project này mọi người phải connect vào datab-- à, database của mình.
+- **[08:49.71 – 08:59.99] [Người nói không xác định]:** Thì mọi người, mọi người không biết nó, gọi là cái phần cấu hình, à, database nó ở đâu thì mọi người có thể Ctrl chữ S và tìm cái phần, à, tìm cái từ này, à, SQL
+- **[08:59.99 – 09:02.81] [Người nói không xác định]:** Express này, và fill all.
+- **[09:02.81 – 09:05.59] [Người nói không xác định]:** Mọi người sẽ thay thế bằng cái của mình.
+- **[09:05.59 – 09:13.23] [Người nói không xác định]:** Về phần database này mọi người sẽ lấy đâu thì mọi người có thể lấy ở, ở bằng cách là vào trong thằng, à, SQL Server này.
+- **[09:13.23 – 09:15.09] [Người nói không xác định]:** Lấy, lấy cái tên này, nó có tên localhost.
+- **[09:15.09 – 09:24.49] [Người nói không xác định]:** À, bấm Properties này thì nó cũng có, hoặc là-- đây, hiện ở tên đây này, là localhost, SQL chấm, à, Express.
+- **[09:24.49 – 09:34.59] [Người nói không xác định]:** Hoặc là mọi người có thể connect thẳng luôn ở trên thằng, à, Visual Studio này, thì nó sẽ có một, một phần để connect là mọi người chọn vào Tool này,
+- **[09:34.59 – 09:37.69] [Người nói không xác định]:** nó sẽ phần Connect to Database, mọi người chọn vào nó.
+- **[09:37.69 – 09:47.81] [Người nói không xác định]:** Ở đây mọi người chọn vào phần, à, phần nó hiện ra như này, thì mọi người chuyển đổi đến cái giống cái ở trên thằng SQL
+- **[09:47.81 – 09:50.71] [Người nói không xác định]:** Server là kiểu localhost thuộc SQL.
+- **[09:50.71 – 10:00.75] [Người nói không xác định]:** Xong rồi tick vào Trust Server và test
+- **[10:00.75 – 10:01.95] [Người nói không xác định]:** connect để xem nó có connect được chưa.
+- **[10:01.95 – 10:06.21] [Người nói không xác định]:** Nếu connect được rồi thì mọi người chọn đến cái, á, schema database của mình.
+- **[10:06.21 – 10:15.09] [Người nói không xác định]:** Thì phần tên ấy nó sẽ là cái phần này này, à, phần, à, Database, Create Database là cái tên này, nó sẽ là quản lý sản phẩm
+- **[10:21.01 – 10:21.31] [Người nói không xác định]:** Đây.
+- **[10:21.31 – 10:24.05] [Người nói không xác định]:** Và mọi người bấm OK.
+- **[10:24.05 – 10:26.63] [Người nói không xác định]:** Thì nó sẽ connect đến database của mình.
+- **[10:26.63 – 10:33.45] [Người nói không xác định]:** Thì ở đây mọi người chuột phải vào nó, ờ, nó sẽ ra phần, ờ, Pro-Properties.
+- **[10:33.45 – 10:40.69] [Người nói không xác định]:** Thì ở phần Properties bên tay phải này sẽ có phần, ờ, Connect, Connection String này, thì nó sẽ có cái Data Source, mọi người copy cái này.
+- **[10:40.69 – 10:44.55] [Người nói không xác định]:** Ờ, và, và thay thế vào cho thằng này.
+- **[10:44.55 – 10:48.93] [Người nói không xác định]:** Mọi người copy hết cái phần sau cái dấu bằng của thằng Data Source.
+- **[10:48.93 – 10:50.57] [Người nói không xác định]:** Nó sẽ là thằng này.
+- **[10:50.57 – 10:59.91] [Người nói không xác định]:** Đấy là phần liên quan đến connect database.
+- **[10:59.91 – 11:02.57] [Người nói không xác định]:** Thì phần tiếp theo là phần về phần giao diện.
+- **[11:02.57 – 11:06.95] [Người nói không xác định]:** Thì phần giao diện thì mọi người chuột phải vào xem giao diện nó.
+- **[11:06.95 – 11:16.57] [Người nói không xác định]:** Thì phần giao diện này nó sẽ có một cái, à, gọi là để view ra các cái, cái ô hoặc là cái gì đó, nút button ở trên cái giao diện của mình.
+- **[11:16.57 – 11:19.79] [Người nói không xác định]:** Thì mọi người, nếu mọi người không hiện, nó, nó một phần là phần Toolbox.
+- **[11:19.79 – 11:25.13] [Người nói không xác định]:** Nếu mọi người mà không hiện thì mọi người có thể vào phần View này, và tìm phần Toolbox để cho hiển thị ra ở đây.
+- **[11:25.13 – 11:29.93] [Người nói không xác định]:** Thì, ờ, về phần giao diện thì như kiểu như cái ô Textbox này.
+- **[11:29.93 – 11:35.89] [Người nói không xác định]:** Ở môn này quan trọng một phần gọi là hai phần, một phần là ô Textbox và một phần button thôi.
+- **[11:35.89 – 11:41.61] [Người nói không xác định]:** Thì mọi người phải gõ text để tìm ra ô đấy, ô Textbox mọi người kéo vào giao diện và sẽ hiển thị ở đây.
+- **[11:41.61 – 11:48.55] [Người nói không xác định]:** Ở phần ô này mọi người chuyển việc đổi tên ở góc bên tay phải, nó sẽ một phần là, đây, phần Name của nó.
+- **[11:48.55 – 11:55.67] [Người nói không xác định]:** Mọi người đổi tên theo, ờ, gọi là quy tắc của nó là sẽ là txt, xong rồi tên, ờ, ý nghĩa của ô đấy làm gì.
+- **[11:55.67 – 11:58.19] [Người nói không xác định]:** Ví dụ như mình test là được.
+- **[11:58.19 – 12:07.11] [Người nói không xác định]:** Ờ, tiếp theo về phần button thì nó cũng tương tự như phần text, mọi người chỉ gõ button là sẽ ra, sẽ ra ở trên đây và mọi người kéo.
+- **[12:07.11 – 12:11.15] [Người nói không xác định]:** Thao tác là chỉ cần kéo chuột xong rồi thả vào trong cái màn giao diện này của mình là được.
+- **[12:11.15 – 12:13.19] [Người nói không xác định]:** Cũng tương tự như thế.
+- **[12:13.19 – 12:23.21] [Người nói không xác định]:** Thì ví dụ như phầnsự kiện của từng ô, như nút lưu này thì nó sẽ có một cái là phần, ờ, Event ở đây, thì nó sẽ có quản lý hết
+- **[12:23.21 – 12:26.81] [Người nói không xác định]:** tất cả các cái liên quan đến gọi là sự kiện của nó, của cái button đấy.
+- **[12:26.81 – 12:33.27] [Người nói không xác định]:** Đây ví dụ như bọn em là chỉ có sự kiện click thìmọi người có thể gọi là chuột phải hoặc mọi người bấm vào nó cũng được.
+- **[12:33.27 – 12:37.35] [Người nói không xác định]:** Bấm double vào nó sẽ ra cái đoạn code liên quan đến đoạn xử lý đấy.
+- **[12:37.35 – 12:47.37] [Người nói không xác định]:** Ví dụ đoạn code đấy gọi là validate, xong bắt đầu sẽ tạo ra một thằng sản phẩm và check track để gọi là, để thực hiện update hoặc là insert
+- **[12:47.37 – 12:48.15] [Người nói không xác định]:** vào trong database.
+- **[12:48.15 – 12:54.93] [Người nói không xác định]:** Đấy phần giao diện.
+- **[12:54.93 – 13:05.09] [Người nói không xác định]:** Còn mọi người muốn xem source code, ờ, code xử lý của nó trong cái phần, ở trong màn hình đấy, thì mọi người chuột phải vào tìm phần View Code thì nó cũng sẽ ra tương tự như là mình bấm click ở kia thôi.
+- **[13:05.09 – 13:10.85] [Người nói không xác định]:** Thì sẽ ra các cái hàm, các hàm hoặc là các cái event của các loop hoặc là các ô trên giao diện.
+- **[13:10.85 – 13:13.57] [Người nói không xác định]:** Đấy là phần liên quan phần giao diện.
+- **[13:13.57 – 13:17.65] [Người nói không xác định]:** Ờ.
+- **[13:17.65 – 13:27.77] [Người nói không xác định]:** Ờ, nếu mà vào phòng thi mà các thầy, các cô muốn gọi là mọi người tạo ra một màn mới, bắt đầu code lại từ đầu, mọi người chuyển việc bấm vào cái, mọi người chuyển bấm Add, xong rồi chọn
+- **[13:27.77 – 13:28.29] [Người nói không xác định]:** New Item.
+- **[13:28.29 – 13:38.31] [Người nói không xác định]:** Ờ, mọi người sẽ tìm đến phần, ờ, nó sẽ có phần làWin Form, và chọn vào đó và thực hiện đổi
+- **[13:38.31 – 13:38.49] [Người nói không xác định]:** tên.
+- **[13:38.49 – 13:46.99] [Người nói không xác định]:** Đây, em test đây, và bấm Add thì nó sẽ tạo ra-- À, đã tồn tại.
+- **[13:46.99 – 13:52.53] [Người nói không xác định]:** Test hai, ba.
+- **[13:52.53 – 13:56.73] [Người nói không xác định]:** Tạo ra một màn như này.
+- **[13:56.73 – 13:59.03] [Người nói không xác định]:** Bây giờ mọi người sẽ gọi là thực hiện kéo thả vào.
+- **[13:59.03 – 14:01.97] [Người nói không xác định]:** Kéo thả.
+- **[14:01.97 – 14:10.51] [Người nói không xác định]:** Đấy, em ví dụ như thế.
+- **[14:10.51 – 14:14.65] [Người nói không xác định]:** Và mọi người kiểu muốn hiển thị một cái label gì đấy ở đây thì mọi người tìm cái label tương tự.
+- **[14:14.65 – 14:24.71] [Người nói không xác định]:** Và trong cái phần, ờ, Properties ở đây, góc bên tay phải này, thì nó sẽ có những cái liên quan để mọi
+- **[14:24.71 – 14:28.17] [Người nói không xác định]:** người cấu hình, như kiểu cái phần hiển thị cái name đấy nó hiện cái gì.
+- **[14:28.17 – 14:31.11] [Người nói không xác định]:** Đây, nó sẽ phần Text này, thì mọi người sửa ở đây này.
+- **[14:31.11 – 14:34.51] [Người nói không xác định]:** Test này, Enter nó sẽ ăn vào đây.
+- **[14:34.51 – 14:41.51] [Người nói không xác định]:** Ờ, khi mà đã có cái này rồi mà mọi người hiển thị lên trên cái, cái, cái chức năng của mình ấy, như hiện tại đang chạy lên này.
+- **[14:41.51 – 14:45.09] [Người nói không xác định]:** Thì nó đã-- vẫn, vẫn chưa có ạ.
+- **[14:45.09 – 14:47.79] [Người nói không xác định]:** Nhưng giờ em muốn thêm cái màn này vào trong cái phần danh mục này của em.
+- **[14:47.79 – 14:51.59] [Người nói không xác định]:** À, cái này là cái test ba hôm qua, là buổi hôm qua em có test, test ba chưa xóa.
+- **[14:51.59 – 14:53.63] [Người nói không xác định]:** Thì giờ thêm một cái nữa gọi là test.
+- **[14:53.63 – 14:57.39] [Người nói không xác định]:** Dễ hơn thật nữa.
+- **[14:57.39 – 15:02.41] [Người nói không xác định]:** Thêm một cái test hai vào đây, thì mọi người thực hiện vào tìm phần Main.
+- **[15:02.41 – 15:04.03] [Người nói không xác định]:** Nó sẽ có một cái form là form Main.
+- **[15:04.03 – 15:08.85] [Người nói không xác định]:** Mọi người view design để mọi người nhìn tìm cái màn đấy, cái màn mà khi chạy lên ấy.
+- **[15:08.85 – 15:13.65] [Người nói không xác định]:** Thì mọi người cũng gọi là chỉ cần, đây, thao tác bấm đây.
+- **[15:13.65 – 15:16.77] [Người nói không xác định]:** Đây là phần, cái thanh này nó gọi là thanh, ờ, thanh tab ba.
+- **[15:16.77 – 15:19.67] [Người nói không xác định]:** À không, Tab Control mới đúng, quên.
+- **[15:19.67 – 15:27.71] [Người nói không xác định]:** Nó gọi là cái menu, thì mọi người cần gọi là click vào cái, cái, cái chữ Tick Here, thì mọi người tick vào đấy và đặt tên cho nó là được.
+- **[15:27.71 – 15:32.33] [Người nói không xác định]:** Đây, test hai, xong click ra ngoài.
+- **[15:32.33 – 15:34.27] [Người nói không xác định]:** Bây giờ chỉ vào đó nó có rồi.
+- **[15:34.27 – 15:40.91] [Người nói không xác định]:** Nhưng mà như này thì nó vẫn chưa, khi mọi người bấm vào thì nó vẫn chưa, chưa ở trên cái sự kiện, nó vẫn chưa ra cái màn của mình cần.
+- **[15:40.91 – 15:42.45] [Người nói không xác định]:** Thì giờ mình cần gắn vào chỗ đó.
+- **[15:42.45 – 15:48.67] [Người nói không xác định]:** Gọi là mình cần gắn, gắn sự kiện vào khi mà bấm vào test hai thì sẽ phải mở ra cái màn vừa mình, mình vừa thêm vào.
+- **[15:48.67 – 15:54.19] [Người nói không xác định]:** Bằng cách là mọi người sẽ vào phần này và mọi người bấm, ờ, View, View Code này.
+- **[15:54.19 – 16:01.01] [Người nói không xác định]:** À quên, View Design, View Design xong mọi người chọn đây, xong chọn phần này.
+- **[16:01.01 – 16:11.01] [Người nói không xác định]:** Mọi người bấm double vào nó, mọi người bấm click hai lần vào cái ô đấy, thì nó sẽ ra sự kiện, ờ, click của cái thằng, ờ, nó ra sự kiện click của cái thằng đấy.
+- **[16:11.01 – 16:21.01] [Người nói không xác định]:** Thì ở đây mọi người sẽ việc, ờ, gọi đến cái, cái, cái, cái file mà mình vừa tạo ấy, là test ba này, thì mọi người gõ test ba, nó sẽ gợi ý ra đây, test ba.
+- **[16:21.01 – 16:29.19] [Người nói không xác định]:** Xong rồi nó sẽ có là Tạo mới thằng này, xong rồi triển gán sự kiện cho nó là show dialogue.
+- **[16:29.19 – 16:32.27] [Người nói không xác định]:** Như này.
+- **[16:32.27 – 16:35.97] [Người nói không xác định]:** Bây giờ mọi người bấm Ctrl S lại để lưu lại, mọi người thực hiện chạy lại.
+- **[16:35.97 – 16:39.13] [Người nói không xác định]:** Thì nó, thì nó đã hiển thị này.
+- **[16:39.13 – 16:40.15] [Người nói không xác định]:** Bấm này.
+- **[16:40.15 – 16:42.19] [Người nói không xác định]:** Đây, nó sẽ hiển thị như này.
+- **[16:42.19 – 16:52.35] [Người nói không xác định]:** Còn mọi người bấm, gọi là muốn code thêm sự kiện gì đó, mọi người có thể đọc các cái, gọi là cái hàm cũ nó viết ấy, thì mọi người có thể đọc và tham khảo ở đấy để có thể code thêm phần này.
+- **[16:52.35 – 16:54.59] [Người nói không xác định]:** Thì đấy là phần giao diện.
+- **[16:54.59 – 16:57.45] [Người nói không xác định]:** Ờ, tiếp theo phần, ờ, về báo-- phần báo cáo.
+- **[16:57.45 – 17:03.01] [Người nói không xác định]:** Về phần báo cáo này thì mọi người chỉ cần, ờ, gọi là đắp-- bấm click double vào này.
+- **[17:03.01 – 17:13.35] [Người nói không xác định]:** Nhưng mà trước khi muốn xem cái phần báo cáo này mọi người phải cài, bắt buộc phải cài cái phần, ờ, phần, phần Crystal
+- **[17:13.35 – 17:13.77] [Người nói không xác định]:** Report.
+- **[17:13.77 – 17:18.59] [Người nói không xác định]:** Thì phần này bọn em đang, gọi là đang update thêm cái file để mọi người chỉ cần click vào cái file này.
+- **[17:18.59 – 17:21.57] [Người nói không xác định]:** Mọi người chuột phải vào và Run Crystal Setup thôi.
+- **[17:21.57 – 17:26.65] [Người nói không xác định]:** Thì nó ra như này, xong rồi chuyển bấm Enter, Enter để cho nó cài thôi.
+- **[17:26.65 – 17:29.33] [Người nói không xác định]:** Nhưng mà hiện tại chỗ này em đang vẫn đang, đang, vẫn đang xử lý.
+- **[17:29.33 – 17:36.45] [Người nói không xác định]:** Tại vì gọi là máy ít, bọn em nó gọi là nhiều code sẵn rồi nên là khi mà chạy nó không gặp-- va mấy cái lỗi mà mọi người hay gặp.
+- **[17:36.45 – 17:38.03] [Người nói không xác định]:** Không, không, không tính trường hợp đấy.
+- **[17:38.03 – 17:43.87] [Người nói không xác định]:** Nên là giờ em đang gọi là tích hợp thêm mấy cái phần nó đang bị thiếu vào để có gì sẽ gửi lại cho mọi người sau một vài buổi nữa.
+- **[17:43.87 – 17:53.93] [Người nói không xác định]:** Thì mọi người khi mà cài xong ấy, thì mọi người muốn biết nó đã run hay chưa ấy, mọi người bấm vào cái phần tạo mới một file, Add này, như tạo file vừa nãy thôi, như tạo file giao diện vừa nãy.
+- **[17:53.93 – 17:59.07] [Người nói không xác định]:** Thì nó sẽ ra một phần nữa là phần reporting, thì nó ra cái phần Crystal Report này.
+- **[17:59.07 – 18:02.19] [Người nói không xác định]:** Mọi người đặt tên cho nó này.
+- **[18:02.19 – 18:07.43] [Người nói không xác định]:** Report.
+- **[18:07.43 – 18:11.07] [Người nói không xác định]:** Thì nó sẽ ra màn như này.
+- **[18:11.07 – 18:14.51] [Người nói không xác định]:** Thì ở phần này mọi người chỉ cần chọn cái mặc định của nó và bấm OK.
+- **[18:14.51 – 18:22.63] [Người nói không xác định]:** Ờ, phần này phải connect đến, đến database để nó mới lấy được cái procedure để hiển thị dữ liệu.
+- **[18:22.63 – 18:33.55] [Người nói không xác định]:** Ờ, thì ở phần này mình sẽ chọn là cái phần, ờ, OLEDB này, ADO này, và chọn phần, ờ, đây, nó chữ Pro-Provider
+- **[18:33.55 – 18:36.01] [Người nói không xác định]:** for SQL Server và mọi người bấm Next.
+- **[18:36.01 – 18:39.43] [Người nói không xác định]:** À phần này nó giống phần connect với database trước đó ạ.
+- **[18:39.43 – 18:47.61] [Người nói không xác định]:** Thì mọi người điền .sql file và chọn tick cái Security này.
+- **[18:47.61 – 18:51.53] [Người nói không xác định]:** À, và mọi người chọn cái database của mình.
+- **[18:51.53 – 18:55.31] [Người nói không xác định]:** Sản phẩm.
+- **[18:55.31 – 18:59.31] [Người nói không xác định]:** Finish này.
+- **[18:59.31 – 19:01.81] [Người nói không xác định]:** Thì nó sẽ ra cái database của mình.
+- **[19:01.81 – 19:10.63] [Người nói không xác định]:** Ở trong phần database thì mình phải chọn đến cái mà mình muốn hiển thị lên, như kiểu hiển thị dữ liệu của table này hoặc là dữ liệu của cái phần mà procedure này.
+- **[19:10.63 – 19:15.79] [Người nói không xác định]:** Thì bọn em có viết sẵn một cái hàm liên quan đến xử lý báo cáo, hiển thị báo cáo rồi, chỉ việc chọn nó.
+- **[19:15.79 – 19:20.15] [Người nói không xác định]:** Phần Report này, danh sách sản phẩm này, ta bấm mũi tên cho nó sang và bấm Next.
+- **[19:20.15 – 19:24.19] [Người nói không xác định]:** Ờ, ở đây mọi người chọn đến các-- chọn các cột mà mọi người muốn hiển thị trên báo cáo.
+- **[19:24.19 – 19:28.97] [Người nói không xác định]:** Mọi người có thể chọn All này hoặc là chọn một hai cột cũng được, rồi bấm Next.
+- **[19:28.97 – 19:36.57] [Người nói không xác định]:** Đây liên quan đến phần Group by kiểu nhóm lại hoặc là Filter thì phần này mình cũng không cần thiết lắm, thì mình bấm Finish thôi.
+- **[19:36.57 – 19:40.57] [Người nói không xác định]:** Đấy, nó sẽ ra phần báo cáo như này.
+- **[19:40.57 – 19:46.99] [Người nói không xác định]:** Thì phần báo cáo như này thì mọi người gọi là muốn thêm cái header hay gì đó vào.
+- **[19:46.99 – 19:54.69] [Người nói không xác định]:** Tại vì khi mà ở đây nó chỉ hiện ra, hiển thị ra bốn cái gọi là dữ liệu thôi, nó chưa hiển thị ra kiểu các cột đấy nó là cái gì hay là cái gì.
+- **[19:54.69 – 19:57.89] [Người nói không xác định]:** Thì mọi người phải thêm các cái gọi là...
+- **[19:57.89 – 20:14.93] [Người nói không xác định]:** Text
+- **[20:14.93 – 20:15.29] [Người nói không xác định]:** box.
+- **[20:15.29 – 20:25.33] [Người nói không xác định]:** Đây, nó vẫn ở bên phần Toolbox thì mọi người bấm ra phần Toolbox này, nó vẫn ở phần View, bấm ra
+- **[20:25.33 – 20:29.77] [Người nói không xác định]:** thôi và kéo vào ô cái và để cho nó hiển thị thêm cái ô mà mọi người mong muốn.
+- **[20:29.77 – 20:31.51] [Người nói không xác định]:** Như kiểu hiển thị đây nó là tên sản phẩm
+- **[20:32.13 – 20:32.99] [Người nói không xác định]:** Mã sản phẩm đây cũng được.
+- **[20:32.99 – 20:34.91] [Người nói không xác định]:** Mã sản phẩm.
+- **[20:34.91 – 20:42.05] [Người nói không xác định]:** Tích ra nó sẽ hiển thị và cũng, cũng kéo thả nó giống thằng, ờ, màn hình diễn của thằng kéo thả thôi.
+- **[20:42.05 – 20:44.37] [Người nói không xác định]:** Thì nó sẽ ra phần báo cáo.
+- **[20:44.37 – 20:49.45] [Người nói không xác định]:** Còn bọn em đã tạo sẵn cho mọi người rồi, mọi người nếu mà chạy không được ấy thì mọi người chỉ cần, ờ, mở vào này.
+- **[20:49.45 – 21:00.09] [Người nói không xác định]:** Thì ở bên phần Documents Outline, nếu mọi người không có phần này thì mọi người vào phần View này, phần Other Window thì mọi người sẽ thấy phần Documents
+- **[21:00.09 – 21:00.45] [Người nói không xác định]:** Outline.
+- **[21:00.45 – 21:02.39] [Người nói không xác định]:** Mọi người tick vào thì nó sẽ ra.
+- **[21:02.39 – 21:05.63] [Người nói không xác định]:** Ờ, đây, phần Data, Data View.
+- **[21:05.63 – 21:15.67] [Người nói không xác định]:** Nếu mọi người đang không có, nó đang chưa connect được thì mọi người chỉ cần việc chuột phải vào đó và chọn phần Data và chọn đến-- nó, nó tương tự như, như lúc
+- **[21:15.67 – 21:16.93] [Người nói không xác định]:** mình tạo lúc nãy thôi.
+- **[21:16.93 – 21:19.27] [Người nói không xác định]:** Và chọn đến cái mà mình muốn.
+- **[21:19.27 – 21:20.29] [Người nói không xác định]:** Cho anh, cho anh hỏi chút nhớ.
+- **[21:20.29 – 21:25.75] [Người nói không xác định]:** Ờ, là sao anh thấy cái, cái báo cáo này anh nhìn sao nó chẳng-- anh chả hiểu nó hiển thị kiểu gì ấy nhỉ?
+- **[21:25.75 – 21:29.29] [Người nói không xác định]:** Này thì cô giáo có hỏi là tại sao nó nát như này thì trả lời sao em?
+- **[21:29.29 – 21:32.09] [Người nói không xác định]:** Bình thường kéo thả thôi mà anh, nó chỉ là mình kéo thả thôi.
+- **[21:32.09 – 21:33.33] [Người nói không xác định]:** Anh có thể sửa lại mà.
+- **[21:33.33 – 21:38.01] [Người nói không xác định]:** Nó-- đây là nó mặc định của cái thằng Crystal kia, khi nó tạo ra nó sẽ gọi là fill hết ra như này.
+- **[21:38.01 – 21:40.85] [Người nói không xác định]:** Ờ, không biết mọi người có giống mình không?
+- **[21:40.85 – 21:44.17] [Người nói không xác định]:** Thì mình thấy chả biết là báo cáo này đang hiển thị kiểu gì để, để hiểu nó.
+- **[21:44.17 – 21:46.99] [Người nói không xác định]:** Nó hiển thị các bản ghi mà table của anh ấy.
+- **[21:46.99 – 21:51.39] [Người nói không xác định]:** Khi nào nó ra file RTP khi mà xuất file nó mới đẹp.
+- **[21:51.39 – 21:52.43] [Người nói không xác định]:** Còn như này nó...
+- **[21:52.43 – 21:54.35] [Người nói không xác định]:** À, xuất ra nó mới đẹp đúng không?
+- **[21:54.35 – 21:55.55] [Người nói không xác định]:** Xuất, xuất ra mới đẹp đúng không?
+- **[21:55.55 – 21:56.39] [Người nói không xác định]:** Còn hiển thị như này- Nó hiển thị lên mới đẹp.
+- **[21:56.39 – 21:58.81] [Người nói không xác định]:** Cái này nó xuất ra kiểu dạng word đấy em.
+- **[21:58.81 – 22:04.33] [Người nói không xác định]:** Còn đây là đang thiết kế báo cáo thì nó phải có các section head các thứ để cho- À ok, ok.
+- **[22:04.33 – 22:05.67] [Người nói không xác định]:** Người ta nhìn.
+- **[22:05.67 – 22:07.81] [Người nói không xác định]:** Khi mà chạy lên nó sẽ ra như này.
+- **[22:07.81 – 22:08.53] [Người nói không xác định]:** Ok.
+- **[22:08.53 – 22:09.41] [Người nói không xác định]:** Nhìn nó sẽ đẹp hơn.
+- **[22:09.41 – 22:10.53] [Người nói không xác định]:** Ok, ok, mình hiểu.
+- **[22:10.53 – 22:13.33] [Người nói không xác định]:** Còn kia nó chỉ là hiển thị ra một dòng thôi, kiểu nó sẽ lặp lại dữ liệu ấy.
+- **[22:13.33 – 22:16.47] [Người nói không xác định]:** Dữ liệu mà anh đang có sẽ lặp lại để nó hiển thị ra một cái bảng như này.
+- **[22:16.47 – 22:18.91] [Người nói không xác định]:** Chứ không phải là nó hiển thị thẳng như này.
+- **[22:18.91 – 22:22.57] [Người nói không xác định]:** Nó là như thế anh ạ.
+- **[22:22.57 – 22:24.27] [Người nói không xác định]:** Cái này hiểu report em.
+- **[22:24.27 – 22:25.93] [Người nói không xác định]:** Vâng.
+- **[22:25.93 – 22:36.11] [Người nói không xác định]:** Đây, phần này mọi người bấm, nếu mà không có thì bấm connect lại
+- **[22:36.11 – 22:37.11] [Người nói không xác định]:** với cái database của mình.
+- **[22:37.11 – 22:38.65] [Người nói không xác định]:** Tạo mới cũng được.
+- **[22:38.65 – 22:40.03] [Người nói không xác định]:** Make new connection này.
+- **[22:40.03 – 22:42.27] [Người nói không xác định]:** Tạo mới các bước giống y như, như vừa nãy thôi.
+- **[22:42.27 – 22:46.41] [Người nói không xác định]:** Và chọn lại, ờ, đến cái phần procedure của nó.
+- **[22:46.41 – 22:49.09] [Người nói không xác định]:** Bấm sang để nó hiển thị lên thôi.
+- **[22:49.09 – 22:57.53] [Người nói không xác định]:** Thế đấy, toàn bộ phần, phần, phần chạy code.
+- **[22:57.53 – 23:03.65] [Người nói không xác định]:** Tiếp theo đến phần, phần tiêu chí của cái môn học này.
+- **[23:03.65 – 23:08.83] [Người nói không xác định]:** Thì phần tiêu chí môn học này thì nó có, gọi là, cũng nhiều phết đấy.
+- **[23:08.83 – 23:14.97] [Người nói không xác định]:** Thì, phần, à, chia thành bốn phần này, phần thiết kế giao diện chương trình, report là phần em hướng dẫn này.
+- **[23:14.97 – 23:15.71] [Người nói không xác định]:** Dạ.
+- **[23:15.71 – 23:21.65] [Người nói không xác định]:** Đại ý là cái report này cô sẽ yêu cầu lấy ra hay như thế nào?
+- **[23:21.65 – 23:26.83] [Người nói không xác định]:** Theo yêu cầu cô hay là, như bạn Nam cũng lấy ra một cái form giống nhau mà thiết kế.
+- **[23:26.83 – 23:28.79] [Người nói không xác định]:** Không, đấy, đấy là form chung đấy anh ạ.
+- **[23:28.79 – 23:30.95] [Người nói không xác định]:** Nó là form chung ấy chứ không phải là ấy đâu.
+- **[23:30.95 – 23:37.07] [Người nói không xác định]:** Mọi người có thể kéo thả lại gọi là trông khác nhau tí nhưng nó đi form chung của nó rồi nên là thầy cô cũng không phải phần, về phần hiển thị này đâu anh ạ.
+- **[23:37.07 – 23:41.01] [Người nói không xác định]:** Tức là thầy cô chỉ hỏi sâu xa là được đúng không?
+- **[23:41.01 – 23:42.11] [Người nói không xác định]:** Vâng.
+- **[23:42.11 – 23:47.85] [Người nói không xác định]:** Thầy cô hỏi là em làm cái này ra từ kiểu gì hay kiểu gì thôi thì anh cứ thao tác lại như em vừa làm cũng được.
+- **[23:47.85 – 23:50.97] [Người nói không xác định]:** Gọi là tạo mới các kiểu để gắn nó vào.
+- **[23:50.97 – 23:53.99] [Người nói không xác định]:** Tức là mình biết cách tạo cái báo cáo là được rồi.
+- **[23:53.99 – 23:56.39] [Người nói không xác định]:** Thầy cô cũng chả quan tâm đâu.
+- **[23:56.39 – 23:57.93] [Người nói không xác định]:** Mong, mong là biết cách thôi.
+- **[23:57.93 – 24:00.25] [Người nói không xác định]:** Bởi vì là bản chất mọi người hiểu như này này.
+- **[24:00.25 – 24:05.79] [Người nói không xác định]:** Cái thằng Crystal Report nó là, mình cứ hiểu đơn giản nó là một nền để tạo báo cáo.
+- **[24:05.79 – 24:15.05] [Người nói không xác định]:** Còn việc mà chỉnh sửa báo cáo hoặc là báo cáo nó có form như thế nào ấy, thì đấy là việc khi mà mình đưa ra và mình có một cái cơ sở để mình thiết kế thôi.
+- **[24:15.05 – 24:17.21] [Người nói không xác định]:** Nó như kiểu mình kéo thả, kéo thả.
+- **[24:17.21 – 24:27.31] [Người nói không xác định]:** Bây giờ ví dụ mọi người cần bao nhiêu cột, ví dụ là ở bên hàng này tôi đều là số thứ tự này, bên hàng này nó là dòng A, dòng B, dòng C, dòng D, dòng E, dòng F cái gì đấy thì đấy là do cái, mình, mình cứ hiểu
+- **[24:27.31 – 24:30.99] [Người nói không xác định]:** đơn giản là do cái tư tưởng của mình hoặc là cái, cái mà mình muốn làm thôi.
+- **[24:30.99 – 24:36.75] [Người nói không xác định]:** Còn bây giờ, còn cái thằng Crystal Report nó chỉ là một cái base thôi.
+- **[24:36.75 – 24:38.39] [Người nói không xác định]:** Anh hiểu em không?
+- **[24:38.39 – 24:44.09] [Người nói không xác định]:** Vấn đề là ông Tuấn đang bảo mọi người là mở cái procedure ra là xong thì em đã hỏi là cô có yêu cầu chỉnh thêm gì không?
+- **[24:44.09 – 24:45.85] [Người nói không xác định]:** Hay cô chỉ yêu cầu mở cái đó ra là xong?
+- **[24:45.85 – 24:49.05] [Người nói không xác định]:** Nói gì cũng phải biết.
+- **[24:49.05 – 24:53.07] [Người nói không xác định]:** Cái này là xây sau thôi chứ cái này nó đã có gì đâu ra mà mở.
+- **[24:53.07 – 24:55.91] [Người nói không xác định]:** Không, thằng Tuấn nó có sẵn cho mình một cái...
+- **[24:55.91 – 24:57.19] [Người nói không xác định]:** Đúng rồi.
+- **[24:57.19 – 25:00.87] [Người nói không xác định]:** Không, nhưng mà bây giờ nhé, bản chất bây giờ mình phải hiểu một cái câu chuyện là như thế này này.
+- **[25:00.87 – 25:10.43] [Người nói không xác định]:** Ví dụ nhé, ở trong một cái bài, bài của mình nhé, ví dụ bây giờ mình làm xong một cái bản báo cáo, à, mình làm xong một cái thao tác gì đấy mà bây giờ thầy cô yêu cầu này chẳng hạn này.
+- **[25:10.43 – 25:13.11] [Người nói không xác định]:** Xong thầy cô ví dụ bảo rằng là bây giờ em xuất cho tôi một cái bản báo cáo.
+- **[25:13.11 – 25:14.93] [Người nói không xác định]:** Ok, rồi, xuất ra cái bản báo cáo đấy.
+- **[25:14.93 – 25:19.11] [Người nói không xác định]:** Nhìn như thế rồi thì bây giờ câu hỏi là làm thế nào tự dưng em lại ra được cái bản báo cáo như này?
+- **[25:19.11 – 25:28.01] [Người nói không xác định]:** Thì anh nghĩ rằng là khả năng là ở đây là cái bước này nó là cái bước để mà, mà, mà, mà gọi là mình tạo ra hoặc là mình định hướng ra một cái bản báo cáo đấy.
+- **[25:28.01 – 25:30.07] [Người nói không xác định]:** Chứ còn bản báo cáo này thực ra là nó đã có rồi đúng không?
+- **[25:30.07 – 25:33.33] [Người nói không xác định]:** Đúng rồi anh ạ, nó chỉ, nó có sẵn rồi gọi là mình chỉ cần bấm vào đây thôi.
+- **[25:33.33 – 25:40.89] [Người nói không xác định]:** Nó có sẵn rồi, còn đây nó chỉ là cái bước để mình hiểu được rằng là cái cách để mình tạo ra được một cái bản báo cáo dựa trên cái nền tảng của thằng Crystal Report nó là như nào thôi.
+- **[25:40.89 – 25:46.05] [Người nói không xác định]:** Để tránh trường hợp lỡ đâu tự dưng cô quay ra cô bảo: "Ơ tại sao tự dưng em cho tôi ra được một cái bản báo cáo như thế này?
+- **[25:46.05 – 25:50.67] [Người nói không xác định]:** Tôi, tôi không thích như thế này, em tạo ra cho tôi một cái bản báo cáo khác nó ngắn gọn hơn.
+- **[25:50.67 – 25:58.01] [Người nói không xác định]:** Tôi không thích có cái cột này." Ví dụ như vậy chẳng hạn, thì là mình cũng có một cái gọi là mình cũng hiểu được là cách tạo ra được một cái bản báo cáo nó là như nào.
+- **[25:58.01 – 26:04.25] [Người nói không xác định]:** Hoặc là mọi người muốn sửa, thêm, thêm sửa cột các kiểu, vào đây bấm xóa đi cũng được, bấm tí tí đi là mất, sẽ mất cái dòng đấy.
+- **[26:04.25 – 26:09.25] [Người nói không xác định]:** Thầy cô bảo là bây giờ cô không muốn cái cột tên, name, tên sản phẩm này nữa thì các em làm thế nào?
+- **[26:09.25 – 26:11.63] [Người nói không xác định]:** Mình vào đây mình chỉ việc xóa đi nó không hiển thị nữa rồi.
+- **[26:11.63 – 26:14.71] [Người nói không xác định]:** Xóa đi như này nó không hiển thị nữa rồi.
+- **[26:14.71 – 26:19.65] [Người nói không xác định]:** Thầy cô chỉ biết mọi người làm, làm cách nào thôi chứ mọi người không, không hỏi sâu quá đâu.
+- **[26:19.65 – 26:29.83] [Người nói không xác định]:** À nhưng mà, nhưng mà anh, anh muốn hỏi một tí là tức là đại ý là đã có cái khóa nào, đã có cái khóa nào hoặc là đã, đã, đã từng có một bạn nào,
+- **[26:29.83 – 26:32.99] [Người nói không xác định]:** ờ, đã được cô yêu cầu là tạo ra một cái báo cáo như thế này chưa?
+- **[26:32.99 – 26:35.16] [Người nói không xác định]:** Ừm, cái này- Chưa đâu anh ạ.
+- **[26:35.16 – 26:36.44] [Người nói không xác định]:** À chưa ạ?
+- **[26:36.44 – 26:42.92] [Người nói không xác định]:** Tại vì, à, thế cô chỉ cần biết quan tâm mỗi là anh chị có biết thao tác ở trên này không chứ?
+- **[26:42.92 – 26:46.16] [Người nói không xác định]:** Mấy cái, cái phần, à, cái môn này chủ yếu là thao tác trên giao diện ấy.
+- **[26:46.16 – 26:50.14] [Người nói không xác định]:** Thì ít nhất là mọi, mọi người phải biết cách chạy các thứ, các thứ gì của nó.
+- **[26:50.14 – 26:52.86] [Người nói không xác định]:** Và bản chất nó vẫn kiểu giống kiểu là bảo vệ.
+- **[26:52.86 – 27:00.40] [Người nói không xác định]:** Ý là không, không, mình, mình phải hiểu được là cái báo cáo nó nằm ở chỗ nào các thứ ấy, kiểu thế đó.
+- **[27:00.40 – 27:02.10] [Người nói không xác định]:** Mình kéo thả nó như nào.
+- **[27:02.10 – 27:07.82] [Người nói không xác định]:** Nếu mà để mà-- tại vì cái này, cái môn này thao tác code hay là các thứ kéo thả các thứ nó cũng khá là lâu.
+- **[27:07.82 – 27:16.46] [Người nói không xác định]:** Hiểu-- cho dù là mình hiểu nhé, mình hiểu, mình biết làm đấy nhé, nhưng mà thao tác các thứ nó cũng khá là lâu ấy nên các cô chắc cũng không làm khó đâu.
+- **[27:16.46 – 27:18.62] [Người nói không xác định]:** Thầy cô cũng không có thời gian đợi đâu anh ạ.
+- **[27:18.62 – 27:25.92] [Người nói không xác định]:** Một lớp nhiều người phết đấy nên là mỗi thầy cô, à, mỗi người thầy cô cho khoảng năm mười phút, thì ngồi năm mười phút đấy ngồi kéo thả cũng mất thời gian lắm.
+- **[27:25.92 – 27:28.40] [Người nói không xác định]:** Còn ngồi code nữa thì không đủ được.
+- **[27:28.40 – 27:38.44] [Người nói không xác định]:** Bởi vì là thực ra là trung bình như theo anh được biết thì là một nhóm ấy thì, à, nó sẽ có thời gian, thời, thời gian để mà nhóm chuẩn bị cũng như là làm ấy là nó chỉ có rơi
+- **[27:38.44 – 27:42.06] [Người nói không xác định]:** vào tầm khoảng hai mươi lăm phút đến ba mươi phút cho một nhóm sáu người.
+- **[27:42.06 – 27:47.92] [Người nói không xác định]:** Tức là mỗi người chỉ trung bình đâu đó chỉ có được bốn năm phút thôi chứ.
+- **[27:47.92 – 27:50.40] [Người nói không xác định]:** Chứ, chứ không có, không có nhiều ấy đâu.
+- **[27:50.40 – 27:54.38] [Người nói không xác định]:** Thường là coi như mà cô sẽ hỏi những phần nào là chính vậy?
+- **[27:54.38 – 27:56.78] [Người nói không xác định]:** Thì phần giao diện đi anh.
+- **[27:56.78 – 28:01.08] [Người nói không xác định]:** Về phần giao diện gọi là thầy cô- À, bạn, bạn show lại cái chỗ tiêu chí ấy bạn.
+- **[28:01.08 – 28:03.86] [Người nói không xác định]:** Phần tiêu chí này.
+- **[28:03.86 – 28:05.74] [Người nói không xác định]:** Bốn cái này.
+- **[28:05.74 – 28:13.38] [Người nói không xác định]:** Phần thiết kế giao diện này, à, khai thác cơ sở dữ liệu này, làm việc với cả Crystal, tích hợp vào ứng dụng.
+- **[28:13.38 – 28:23.38] [Người nói không xác định]:** Ờ, chỗ này em, để em nói lại chỗ này là yêu-- kiểu tiêu chí đầu ra của môn học ấy, thì là mình sẽ biết cách là tạo cái giao diện bằng, à, cái
+- **[28:23.38 – 28:26.72] [Người nói không xác định]:** Winform, tức là cái đoạn kéo thả mà lúc nãy bạn hướng dẫn ấy.
+- **[28:26.72 – 28:37.64] [Người nói không xác định]:** Thứ hai là mình sẽ biết cách kết nối từ cái Winform đấy kết nối với cơ sở dữ liệu làm sao để show được cái dữ, cái dữ liệu từ, ờ, database của mình lên là
+- **[28:37.64 – 28:37.90] [Người nói không xác định]:** được.
+- **[28:37.90 – 28:47.30] [Người nói không xác định]:** Cái thứ ba là cái, á, cái report thì mình sẽ biết cách để xuất cái, tạo cái report đấy và tích hợp vào cái package ứng dụng của mình.
+- **[28:47.30 – 28:51.60] [Người nói không xác định]:** Thứ tư, ờ, cái thứ tư thì là nó về cái làm việc nhóm.
+- **[28:51.60 – 28:58.68] [Người nói không xác định]:** Và cái thang điểm của nó là ba ba một.
+- **[28:58.68 – 29:05.26] [Người nói không xác định]:** Còn cái, tức là nghĩa là cái, á, ba yêu cầu đầu tiên ấy thì nó là mỗi cái thì là ba điểm.
+- **[29:05.26 – 29:13.56] [Người nói không xác định]:** Còn cái mà làm việc nhóm thì auto một điểm thì cái đấy chắc là có rồi, hầu hết hình như là có rồi, không cần phải, không cần phải quan tâm cái đấy.
+- **[29:13.56 – 29:20.48] [Người nói không xác định]:** Thì, ờ, về, à, về cái câu hỏi thi- Thấy chưa cái phần mà cái phần mà mục...
+- **[29:20.48 – 29:23.40] [Người nói không xác định]:** Vâng anh nói đi.
+- **[29:23.40 – 29:29.44] [Người nói không xác định]:** Anh hỏi thêm tí cái, cái phần ví dụ như cái phần mà coi như là cái tiêu chí hai với tiêu chí ba tôi thấy gần gần giống nhau đó.
+- **[29:29.44 – 29:35.96] [Người nói không xác định]:** Vì coi như thực tế là coi như khai thác cơ sở dữ liệu với, à, với thư viện Adobe nó cũng t-- gọi là từ thằng Crystal report.
+- **[29:35.96 – 29:38.04] [Người nói không xác định]:** Không anh, khác, khác nhau lắm.
+- **[29:38.04 – 29:41.40] [Người nói không xác định]:** Ứng dụng thì mình cũng là, à, trừ khi là gọi view...
+- **[29:41.40 – 29:51.02] [Người nói không xác định]:** À, chắc là bạn show thêm cái chỗ mà tạo cái, á, data, data grid ấy, cái, cái chỗ bảng ấy.
+- **[29:51.02 – 29:52.66] [Người nói không xác định]:** Data grid.
+- **[29:52.66 – 29:58.60] [Người nói không xác định]:** Kiểu tức là cái chỗ này thao tác được cơ sở dữ liệu là mình có thể thêm sửa xóa vào trong database luôn ấy.
+- **[29:58.60 – 30:03.70] [Người nói không xác định]:** À, thao tác ở trên giao diện là mình có thể, à, thêm dữ liệu vào trong database.
+- **[30:03.70 – 30:05.58] [Người nói không xác định]:** Đây, nó như này anh ạ.
+- **[30:05.58 – 30:07.70] [Người nói không xác định]:** Thêm mới.
+- **[30:07.70 – 30:16.22] [Người nói không xác định]:** Thêm mới vào database.
+- **[30:16.22 – 30:19.18] [Người nói không xác định]:** Phần này phần liên quan đến phần gọi là thao tác với cơ sở dữ liệu anh ạ.
+- **[30:19.18 – 30:29.28] [Người nói không xác định]:** Còn phần kia gọi là mình chỉ, gọi là phần kết tích hợp và tích hợp mà thằng Crystal thì import vào thôi và mình sẽ gọi là nối thằng Crystal đấy với database của mình và mình hiển thị lên trên
+- **[30:29.28 – 30:31.46] [Người nói không xác định]:** cái phần hiển thị, à, phần giao diện của mình thôi.
+- **[30:31.46 – 30:35.82] [Người nói không xác định]:** Chứ không hẳn nó là phần ấy, phần thao tác với dữ liệu của mình.
+- **[30:35.82 – 30:45.06] [Người nói không xác định]:** Cái gì cơ anh?
+- **[30:45.06 – 30:46.30] [Người nói không xác định]:** Anh nói lại cho em đi, em không nghe rõ.
+- **[30:47.49 – 30:57.37] [Người nói không xác định]:** Vẫn làm được tiêu chí là để kết nối được với database và một tiêu chí nữa là mình có thể lấy được dữ liệu là- Thao tác ấy anh Quân Thêm, thêm sửa xóa.
+- **[30:57.37 – 30:58.53] [Người nói không xác định]:** Đúng rồi.
+- **[30:58.53 – 31:00.23] [Người nói không xác định]:** Đúng rồi, đúng rồi.
+- **[31:00.23 – 31:04.33] [Người nói không xác định]:** Phần kia là phần phục vụ hiển thị thôi, phần báo cáo là phần phục vụ hiển thị thôi.
+- **[31:04.33 – 31:12.77] [Người nói không xác định]:** Còn đây phần, gọi là mình thao tác với database này nó mới phần ấy này, phần thao tác với cả dữ liệu, dữ liệu ấy.
+- **[31:12.77 – 31:18.45] [Người nói không xác định]:** Vì nó chia thành hai như thế chứ không phải hai cái giống nhau anh ạ.
+- **[31:18.45 – 31:20.93] [Người nói không xác định]:** Em nghĩ là như này là cũng khá lâu đấy.
+- **[31:20.93 – 31:22.79] [Người nói không xác định]:** Bấm được như này là cũng mất khá lâu đấy.
+- **[31:22.79 – 31:26.09] [Người nói không xác định]:** Chắc là cô cũng không chờ được thế đâu .
+- **[31:26.09 – 31:33.25] [Người nói không xác định]:** Em nghĩ là kiểu gì thầy cô cũng gọi là phân ra nhóm sáu người, gọi là chỉ hỏi là phần em, dự án em làm phần nào thôi, thì mọi người cứ tập trung mọi người muốn, mỗi người một phần.
+- **[31:33.25 – 31:37.43] [Người nói không xác định]:** Cái, cái này lớp một thi trước chứ lớp hai chắc là phải vài tháng mới thi.
+- **[31:37.43 – 31:38.41] [Người nói không xác định]:** Đúng rồi anh ạ.
+- **[31:38.41 – 31:42.23] [Người nói không xác định]:** Lớp một chẳng biết khi nào.
+- **[31:42.23 – 31:50.11] [Người nói không xác định]:** À, ai, ai mà đợt cái môn IT09 này mà nộp cái đợt này nộp cái bài tập lớn ý, thì là chắc là tháng Mười này, giữa tháng Mười gì đấy sẽ thi.
+- **[31:50.11 – 31:56.33] [Người nói không xác định]:** Còn đâu mà bây giờ mới học, như kiểu bây giờ mới nộp bài tập nhóm thì còn lâu còn khướt.
+- **[31:56.33 – 31:57.49] [Người nói không xác định]:** Đầu năm sau.
+- **[31:57.49 – 32:07.49] [Người nói không xác định]:** Chưa, còn phải nộp, nộp lại cái bài tập lớn- Anh Quân cho hỏi vài đề hai cái môn mà vẫn đáp IT10 với cả môn
+- **[32:07.49 – 32:08.35] [Người nói không xác định]:** kia bao giờ thi nhỉ?
+- **[32:08.35 – 32:11.83] [Người nói không xác định]:** Cũng tầm tháng Mười ạ, giữa tháng Mười đấy anh ạ.
+- **[32:11.83 – 32:14.05] [Người nói không xác định]:** Hai môn đấy- Kế hoạch là như này nhá.
+- **[32:14.05 – 32:21.43] [Người nói không xác định]:** Là, tức là, ừm, bởi vì là hôm qua anh đã đọc lại cái tài liệu của bên phía, à tức là đại ý là cái timeline của bên phía nhà trường rồi.
+- **[32:21.43 – 32:31.45] [Người nói không xác định]:** Thì, ờ, thứ nhất là cái khoảng thời gian, cái khoảng thời gian để mà mình chuẩn bị thi online cho,
+- **[32:31.45 – 32:38.97] [Người nói không xác định]:** cho năm 2026, cuối năm 2026, đầu năm 2027 á, là chúng ta sẽ có hai đợt thi.
+- **[32:38.97 – 32:40.41] [Người nói không xác định]:** OK chưa?
+- **[32:40.41 – 32:41.61] [Người nói không xác định]:** Chúng ta sẽ có hai đợt thi.
+- **[32:41.61 – 32:47.53] [Người nói không xác định]:** Cái đợt đầu tiên là đợt môn mới đây này, là của môn mới này này, là giữa tháng Mười.
+- **[32:47.53 – 32:48.97] [Người nói không xác định]:** OK chưa ạ?
+- **[32:48.97 – 32:58.11] [Người nói không xác định]:** Giữa tháng Mười, tức là tối thiểu là tầm khoảng ngày mùng mười tháng Mười đến ngày mười hai tháng Mười là chúng ta có lịch thi và có khả năng là chúng ta sẽ thi vào ngày 15.
+- **[32:58.11 – 33:00.05] [Người nói không xác định]:** OK chưa?
+- **[33:00.05 – 33:02.19] [Người nói không xác định]:** Để hoàn thành kỳ cũ nha, để hoàn thành kỳ cũ nha.
+- **[33:02.19 – 33:03.21] [Người nói không xác định]:** Anh chưa nói đến kỳ mới nha.
+- **[33:03.21 – 33:08.03] [Người nói không xác định]:** Bởi vì là cái kỳ mới của mình là cái kỳ mà mình đang học ấy, thì anh cứ tạm thời anh gọi là, anh gọi nó là kỳ mới.
+- **[33:08.03 – 33:08.89] [Người nói không xác định]:** OK chưa?
+- **[33:08.89 – 33:18.95] [Người nói không xác định]:** Là cái kỳ cũ mà hiện tại bây giờ là mình đã học rồi và mình đã thi các cái bộ môn tập trung rồi ấy, thì cụ thể là chúng ta sẽ thi vào giữa tháng Mười và nếu như cùng lắm là tuần
+- **[33:18.95 – 33:29.01] [Người nói không xác định]:** thứ ba, tuần thứ ba của tháng Mười là chúng ta đã phải thi xong rồi và lúc đấy là chúng ta đã phải có bảng, ờ, và gần như là tầm khoảng tháng Mười Một là chúng ta đã phải
+- **[33:29.01 – 33:29.75] [Người nói không xác định]:** có bảng điểm rồi.
+- **[33:29.75 – 33:39.77] [Người nói không xác định]:** Và tầm khoảng đâu đấy nếu như không lầm, tháng Mười Hai, tháng Mười Hai sẽ là tháng để kết thúc cho kỳ này, cho kỳ của
+- **[33:39.77 – 33:41.11] [Người nói không xác định]:** đầu năm 2027 này.
+- **[33:41.11 – 33:43.93] [Người nói không xác định]:** Của, của, ừ đúng rồi, của năm 2027 này.
+- **[33:43.93 – 33:54.15] [Người nói không xác định]:** Thì anh nhớ không lầm thì khả năng là đầu tháng Một của năm 2027 thì chúng ta sẽ có lịch thi, sẽ có lịch thi của,
+- **[33:55.91 – 33:58.39] [Người nói không xác định]:** của, của, của, của cái kỳ cuối năm 2026 này.
+- **[33:58.39 – 34:00.61] [Người nói không xác định]:** Tức là đại ý đó là học kỳ một của năm 2027.
+- **[34:00.61 – 34:10.61] [Người nói không xác định]:** Đâu, hình như em nhớ là cái a, cái, cái, cái, các cái môn mà hiện tại đang học ấy, thì có khả năng là tầm
+- **[34:10.61 – 34:12.39] [Người nói không xác định]:** tháng Mười Một sẽ thi.
+- **[34:12.39 – 34:13.97] [Người nói không xác định]:** Có thể là- Sao thi sớm thế?
+- **[34:13.97 – 34:17.73] [Người nói không xác định]:** Và sau đấy, ừ đúng, là thi offline.
+- **[34:17.73 – 34:21.99] [Người nói không xác định]:** Còn sau tháng Một hình như lại đóng tiền lại môn mới luôn ấy.
+- **[34:21.99 – 34:24.67] [Người nói không xác định]:** Tháng Mười Hai thi có 1 dat luôn à?
+- **[34:24.67 – 34:25.67] [Người nói không xác định]:** Của cái kỳ mới à?
+- **[34:25.67 – 34:29.67] [Người nói không xác định]:** Vâng, em hình như em đợt trước em thấy timeline là như thế.
+- **[34:29.67 – 34:34.27] [Người nói không xác định]:** Thôi mình cứ hỏi cái thứ để mình, để mình học thôi.
+- **[34:34.27 – 34:37.03] [Người nói không xác định]:** Nếu như mà thế thì bị nhanh quá đấy.
+- **[34:37.03 – 34:41.79] [Người nói không xác định]:** Nếu mà thế bị nhanh quá đấy, bởi vì là anh thấy là hình như là kết thúc của kỳ này nó là tận tháng Mười Hai cơ mà.
+- **[34:41.79 – 34:46.67] [Người nói không xác định]:** Vâng anh, ừm, thì, ờ, đợt này em cũng chả không, không hiểu sao trường nó đẩy nhanh.
+- **[34:46.67 – 34:50.03] [Người nói không xác định]:** Như kiểu anh không thấy đợt này cũng nhanh đúng không?
+- **[34:50.03 – 34:54.53] [Người nói không xác định]:** Đợt này thi cử các thứ cũng và bài tập lớn các thứ cũng dồn nhanh đúng không?
+- **[34:54.53 – 34:57.47] [Người nói không xác định]:** Hỏi luôn cái môn IT09 phải không?
+- **[34:57.47 – 34:58.19] [Người nói không xác định]:** Đúng rồi ạ.
+- **[34:58.19 – 35:00.57] [Người nói không xác định]:** À không, từ, từ, từ, từ, từ.
+- **[35:00.57 – 35:02.13] [Người nói không xác định]:** Đây, đây, cho, đây cho anh xin vài giây.
+- **[35:02.13 – 35:12.15] [Người nói không xác định]:** Bởi vì là hôm trước anh có một cái tài liệu anh đã đọc qua cái thằng đấy rồi thì nó cho-- đây chờ anh một tí, anh tìm lại, anh tìm ra được cái timeline, à anh tìm ra được cái tài liệu nó nói về cái
+- **[35:12.15 – 35:12.31] [Người nói không xác định]:** đấy.
+- **[35:12.31 – 35:12.77] [Người nói không xác định]:** Đây, gửi anh Đạt.
+- **[35:12.77 – 35:19.51] [Người nói không xác định]:** À, lớp trưởng ơi, lớp, lớp trưởng ơi em có ý kiến là thôi để kết thúc cái phần mà giải đáp về môn học đã, sau đó thì mình mới trao đổi thêm sau.
+- **[35:19.51 – 35:21.49] [Người nói không xác định]:** OK chưa anh, anh lớp trưởng?
+- **[35:21.49 – 35:27.23] [Người nói không xác định]:** OK, OK mọi người, rồi thế thì mọi người tập trung bây giờ nhá là chốt hạ là mình cứ tập trung vào cái bộ môn IT09 nhá.
+- **[35:27.23 – 35:32.95] [Người nói không xác định]:** Mọi người cứ hỏi trước nhá, xong rồi lát nữa mà có ai muốn hỏi gì về chủ đề, chủ đề sau thì ra sau nhá.
+- **[35:32.95 – 35:33.83] [Người nói không xác định]:** OK chưa?
+- **[35:33.83 – 35:34.47] [Người nói không xác định]:** OK, OK anh.
+- **[35:34.47 – 35:36.89] [Người nói không xác định]:** Thế, thế này tôi hỏi cái.
+- **[35:36.89 – 35:41.35] [Người nói không xác định]:** Môn này tôi tưởng theo như ông nói tháng Mười Hai mới thi cơ mà, sao đã có 1 dat sớm thế?
+- **[35:41.35 – 35:45.87] [Người nói không xác định]:** Ờm, môn này á anh?
+- **[35:45.87 – 35:46.61] [Người nói không xác định]:** Ừ.
+- **[35:46.61 – 35:53.37] [Người nói không xác định]:** Môn, không, môn này anh là anh bây, bây giờ mới a, bây giờ mới học đúng không?
+- **[35:53.37 – 35:57.91] [Người nói không xác định]:** Bộ, bộ bài tập lớn này xong đấy.
+- **[35:57.91 – 36:00.95] [Người nói không xác định]:** Dạ, lớp hai thì chưa thi đâu, đây là dạy cả lớp một.
+- **[36:00.95 – 36:02.93] [Người nói không xác định]:** Đây là em đang gộp chung ấy anh.
+- **[36:02.93 – 36:07.49] [Người nói không xác định]:** Còn a, sau này kiểu gì em cũng a, cũng, cũng a, hướng dẫn lại mà.
+- **[36:07.49 – 36:11.19] [Người nói không xác định]:** Kiểu đây là em đang hướng dẫn cho các cái lớp được một ấy.
+- **[36:11.19 – 36:12.87] [Người nói không xác định]:** OK.
+- **[36:12.87 – 36:14.75] [Người nói không xác định]:** Còn được hai còn lâu anh ạ.
+- **[36:14.75 – 36:16.95] [Người nói không xác định]:** Tức là đại ý là anh, anh em đang bị nhầm ở một cái chỗ này.
+- **[36:16.95 – 36:18.59] [Người nói không xác định]:** Tức là mọi người đang bị nhầm ở một cái chỗ này.
+- **[36:18.59 – 36:28.15] [Người nói không xác định]:** Đó là, thứ nhất là cái bộ môn Lập trình hướng sự kiện IT09 ý, chúng ta có một bài tập tổng, à chúng ta có một bài tập là gọi là bài tập nhóm đúng không?
+- **[36:28.15 – 36:34.01] [Người nói không xác định]:** Thì là nộp bài tập nhóm rồi nhưng chúng ta chưa có lịch thi.
+- **[36:34.01 – 36:35.45] [Người nói không xác định]:** OK chưa?
+- **[36:35.45 – 36:39.53] [Người nói không xác định]:** Bởi vì là cái này là mình đang mới học cơ mà, mình đang học cơ mà, thì mình làm gì đã thi đâu.
+- **[36:39.53 – 36:41.13] [Người nói không xác định]:** Đây nó là cái bài tập nhóm thôi.
+- **[36:41.13 – 36:50.55] [Người nói không xác định]:** Còn đây nó là một cái hướng dẫn chung để cho cả đội thi đằng sau, đội thi chuẩn bị tới đây, mình sẽ thi sau này chứ mình không phải là mình thi đợt tới đây.
+- **[36:50.55 – 36:51.53] [Người nói không xác định]:** Đúng rồi, đúng rồi.
+- **[36:51.53 – 36:54.52] [Người nói không xác định]:** Anh em đăng bị nhầm timeline thôi.
+- **[36:54.52 – 36:56.66] [Người nói không xác định]:** Anh em đăng bị nhầm timeline thôi.
+- **[36:56.66 – 36:58.34] [Người nói không xác định]:** Lớp một thì?
+- **[36:58.34 – 37:00.48] [Người nói không xác định]:** Ờ, lớp một là chuẩn bị thi.
+- **[37:00.48 – 37:01.98] [Người nói không xác định]:** 1A3 là chuẩn bị thi đấy.
+- **[37:01.98 – 37:03.00] [Người nói không xác định]:** 1A3 là chuẩn bị thi đấy.
+- **[37:03.00 – 37:06.98] [Người nói không xác định]:** 223 thì là đang học, còn 323 và 423 thì tôi không biết lắm bởi vì là.
+- **[37:06.98 – 37:12.60] [Người nói không xác định]:** À đâu, 323 với cả 223 là học cùng với cả nhau, sẽ thi cùng một khoảng thời gian, còn 423 thì không biết.
+- **[37:12.60 – 37:22.60] [Người nói không xác định]:** Nói chung là mọi người cứ kỳ này mới bắt đầu, ờ, nộp lần một thì mọi người vẫn
+- **[37:22.60 – 37:25.02] [Người nói không xác định]:** là chưa, chưa phải lo đoạn thi.
+- **[37:25.02 – 37:31.64] [Người nói không xác định]:** Còn ai mà nộp kỳ này mà đang nộp bài tập lớn và tức là nghĩa là nộp lần hai rồi ấy là sắp thi.
+- **[37:31.64 – 37:33.24] [Người nói không xác định]:** Thế thôi.
+- **[37:33.24 – 37:40.88] [Người nói không xác định]:** Anh ơi, ờ, rồi em là lớp 1A3 ấy thì em xin phép là, ờ, bây giờ thì bọn em cũng sắp thi rồi.
+- **[37:40.88 – 37:43.30] [Người nói không xác định]:** Thì em xin phép là anh hỗ trợ em nhé.
+- **[37:43.30 – 37:49.04] [Người nói không xác định]:** Thì em nghĩ là có nhiều anh chị 1A3 ở đây thì chắc là cũng chưa rõ các cái thao tác đâu.
+- **[37:49.04 – 37:52.92] [Người nói không xác định]:** Em tham gia cả buổi hôm qua và buổi hôm nay rồi thì em thấy là cái hướng dẫn của mình khá nhanh ý.
+- **[37:52.92 – 37:55.40] [Người nói không xác định]:** Thì sau đây em xin phép là anh có thể hỗ trợ em nhé.
+- **[37:55.40 – 37:57.84] [Người nói không xác định]:** Thì sau đấy em cũng xem màn hình để các anh chị cùng thao tác.
+- **[37:57.84 – 38:02.42] [Người nói không xác định]:** Bởi vì có thể là, có thể là có anh chị biết code nhưng mà em thì em sẽ không biết nên là sẽ thao tác.
+- **[38:02.42 – 38:06.84] [Người nói không xác định]:** Nhưng mà một người không biết gì thì các anh chị có thể, có thể nó sẽ ra nhiều cái.
+- **[38:06.84 – 38:07.80] [Người nói không xác định]:** Em xin phép.
+- **[38:07.80 – 38:08.36] [Người nói không xác định]:** Ok, ok.
+- **[38:08.36 – 38:10.42] [Người nói không xác định]:** Bạn click sau lên rồi.
+- **[38:10.42 – 38:12.88] [Người nói không xác định]:** À đây, [không rõ] bên này lại nhé.
+- **[38:12.88 – 38:21.20] [Người nói không xác định]:** Rồi mọi người nhìn, mọi người nhìn thấy chưa ạ?
+- **[38:21.20 – 38:21.94] [Người nói không xác định]:** Thấy rồi bạn ơi.
+- **[38:21.94 – 38:26.76] [Người nói không xác định]:** Rồi ạ.
+- **[38:26.76 – 38:29.96] [Người nói không xác định]:** Rồi OK ạ.
+- **[38:29.96 – 38:31.76] [Người nói không xác định]:** Bây giờ anh có thể hướng dẫn em được rồi đấy.
+- **[38:31.76 – 38:34.48] [Người nói không xác định]:** Bạn quay lại cái phần bài, bài chính của bạn đi.
+- **[38:34.48 – 38:35.88] [Người nói không xác định]:** Quay, quay, quay lại bạn.
+- **[38:35.88 – 38:37.64] [Người nói không xác định]:** Đây không phải số ba đấy.
+- **[38:37.64 – 38:39.74] [Người nói không xác định]:** Nhóm bạn, nhóm số ba đúng không?
+- **[38:39.74 – 38:42.64] [Người nói không xác định]:** Đây, đây, đây, đây là cái file, đây là cái file ấy đây.
+- **[38:42.64 – 38:44.80] [Người nói không xác định]:** Đây là cái file demo thôi, file demo thôi bạn.
+- **[38:44.80 – 38:48.72] [Người nói không xác định]:** Còn, còn dự án bạn ấy phần đấy, phía trên ấy, phần code này.
+- **[38:48.72 – 38:50.42] [Người nói không xác định]:** Đấy có file SQL bạn thấy không?
+- **[38:50.42 – 38:51.26] [Người nói không xác định]:** Ở dưới.
+- **[38:51.26 – 38:52.48] [Người nói không xác định]:** Đấy, bạn mở lên.
+- **[38:52.48 – 39:04.46] [Người nói không xác định]:** Đấy,
+- **[39:04.46 – 39:06.30] [Người nói không xác định]:** bạn copy luôn tên kia tí có gì bạn sửa luôn này.
+- **[39:06.30 – 39:08.96] [Người nói không xác định]:** Bạn bấm đấy.
+- **[39:08.96 – 39:09.82] [Người nói không xác định]:** From đây.
+- **[39:09.82 – 39:10.52] [Người nói không xác định]:** Từ từ, từ từ.
+- **[39:10.52 – 39:11.80] [Người nói không xác định]:** Chưa nhìn thấy chút.
+- **[39:11.80 – 39:15.74] [Người nói không xác định]:** Đây.
+- **[39:15.74 – 39:21.46] [Người nói không xác định]:** Này thì bây giờ mình cần chạy cái này đúng không?
+- **[39:21.46 – 39:21.90] [Người nói không xác định]:** Đúng rồi.
+- **[39:21.90 – 39:23.46] [Người nói không xác định]:** Ctrl A xong bạn bấm Execute là được.
+- **[39:23.46 – 39:24.50] [Người nói không xác định]:** A nhá.
+- **[39:24.50 – 39:27.78] [Người nói không xác định]:** Mình nhấn Ctrl A này, Execute này.
+- **[39:27.78 – 39:28.60] [Người nói không xác định]:** Đấy, đấy.
+- **[39:28.60 – 39:29.64] [Người nói không xác định]:** Được chạy thành công rồi này.
+- **[39:29.64 – 39:31.78] [Người nói không xác định]:** Rồi bạn mở đến phần Source code.
+- **[39:31.78 – 39:34.08] [Người nói không xác định]:** Rồi Source code.
+- **[39:34.08 – 39:35.98] [Người nói không xác định]:** Đấy, nó file cuối cùng đấy.
+- **[39:35.98 – 39:36.64] [Người nói không xác định]:** Bạn thấy file cuối cùng không?
+- **[39:36.64 – 39:38.64] [Người nói không xác định]:** Bạn bấm double vào đó để mở ra.
+- **[39:38.64 – 39:39.96] [Người nói không xác định]:** Đấy, open cũng được.
+- **[39:39.96 – 40:03.28] [Người nói không xác định]:** Rồi.
+- **[40:03.28 – 40:04.32] [Người nói không xác định]:** Rồi.
+- **[40:04.32 – 40:10.80] [Người nói không xác định]:** Phần này bạn tìm, ờ, gọi là bạn bấm Ctrl Shift F để bạn tìm đến cái phần link, gọi là connect đến cái phần database ấy.
+- **[40:10.80 – 40:13.16] [Người nói không xác định]:** Bạn bấm Ctrl Shift F.
+- **[40:13.16 – 40:15.72] [Người nói không xác định]:** Cái này là nó mở sẵn rồi phải không?
+- **[40:15.72 – 40:16.94] [Người nói không xác định]:** Đúng rồi, nó mở sẵn rồi.
+- **[40:16.94 – 40:18.52] [Người nói không xác định]:** Bạn tắt hết đi, bạn tắt hết đi cũng được.
+- **[40:18.52 – 40:22.34] [Người nói không xác định]:** Tắt đi nhá.
+- **[40:22.34 – 40:25.00] [Người nói không xác định]:** Bạn chuột phải nó có c-clone đấy.
+- **[40:25.00 – 40:30.14] [Người nói không xác định]:** Rồi.
+- **[40:30.14 – 40:31.60] [Người nói không xác định]:** Bạn bấm Ctrl Shift.
+- **[40:31.60 – 40:32.24] [Người nói không xác định]:** À, Close.
+- **[40:32.24 – 40:35.12] [Người nói không xác định]:** F.
+- **[40:35.12 – 40:35.68] [Người nói không xác định]:** Sao nó có bắn...
+- **[40:35.68 – 40:38.84] [Người nói không xác định]:** Đấy bạn, màn, màn, màn vẫn bên kia, màn, màn, màn chính.
+- **[40:38.84 – 40:40.20] [Người nói không xác định]:** À ở trên.
+- **[40:40.20 – 40:41.64] [Người nói không xác định]:** Để đang để màn chính bên kia.
+- **[40:41.64 – 40:49.64] [Người nói không xác định]:** Bạn tìm, tìm đến cái gọi là chấm này, thuộc này, SQL Express.
+- **[40:49.64 – 40:50.26] [Người nói không xác định]:** Express.
+- **[40:50.26 – 40:51.42] [Người nói không xác định]:** Rồi.
+- **[40:51.42 – 40:52.04] [Người nói không xác định]:** Đúng không?
+- **[40:52.04 – 40:52.50] [Người nói không xác định]:** Cái này đúng không?
+- **[40:52.50 – 40:53.18] [Người nói không xác định]:** Đúng rồi, đúng rồi.
+- **[40:53.18 – 40:54.50] [Người nói không xác định]:** Manual này.
+- **[40:54.50 – 40:55.58] [Người nói không xác định]:** Đó.
+- **[40:55.58 – 40:57.90] [Người nói không xác định]:** Giờ bạn sẽ thay, thay cái tên của bạn.
+- **[40:57.90 – 40:58.72] [Người nói không xác định]:** Đấy.
+- **[40:58.72 – 41:02.50] [Người nói không xác định]:** Bạn dí vào kia.
+- **[41:02.50 – 41:02.68] [Người nói không xác định]:** Đấy.
+- **[41:06.57 – 41:06.91] [Người nói không xác định]:** Đây đúng không?
+- **[41:06.91 – 41:07.51] [Người nói không xác định]:** Đúng rồi.
+- **[41:07.51 – 41:11.65] [Người nói không xác định]:** Rồi bạn thay cái, cái, cái đấy thành cái tên của bạn ở bên phần SQL Server kìa.
+- **[41:11.65 – 41:13.65] [Người nói không xác định]:** Bạn mở cái SQL Server ra.
+- **[41:13.65 – 41:16.85] [Người nói không xác định]:** SQL Server.
+- **[41:16.85 – 41:18.93] [Người nói không xác định]:** Đấy, đấy bạn thấy tên bạn không?
+- **[41:18.93 – 41:20.81] [Người nói không xác định]:** Đúng rồi, QD chung xong là xuồng.
+- **[41:20.81 – 41:21.33] [Người nói không xác định]:** Đấy.
+- **[41:21.33 – 41:23.25] [Người nói không xác định]:** Rồi.
+- **[41:23.25 – 41:25.67] [Người nói không xác định]:** Bạn thay thế bằng cái tên đấy.
+- **[41:25.67 – 41:31.33] [Người nói không xác định]:** Sửa ở đây à?
+- **[41:31.33 – 41:32.27] [Người nói không xác định]:** Cái này không phải để sửa đâu.
+- **[41:32.27 – 41:33.95] [Người nói không xác định]:** À đây, đây, đây đúng không?
+- **[41:33.95 – 41:34.49] [Người nói không xác định]:** Đúng không?
+- **[41:34.49 – 41:36.01] [Người nói không xác định]:** Thay ở đoạn này thôi đúng không?
+- **[41:36.01 – 41:36.45] [Người nói không xác định]:** Đúng không?
+- **[41:36.45 – 41:40.81] [Người nói không xác định]:** Cái chuỗi- Bạn, bạn chuột phải vào, bạn chuột phải vào đó.
+- **[41:40.81 – 41:46.59] [Người nói không xác định]:** Bạn chuột phải vào đấy, xong bấm Connect, bấm Connect đi để copy cái tên, đấy, copy cái tên nó vào.
+- **[41:46.59 – 41:52.35] [Người nói không xác định]:** Đây đúng không?
+- **[41:52.35 – 41:53.75] [Người nói không xác định]:** Xóa cái ấy đằng trước đi, xóa, xóa cái đằng trước đi.
+- **[41:53.75 – 41:56.25] [Người nói không xác định]:** Xóa cái dấu chấm đi, dấu chấm đi, dấu chấm đằng trước đi.
+- **[41:56.25 – 41:57.63] [Người nói không xác định]:** Không, không, xóa dấu chấm đằng trước đi.
+- **[41:57.63 – 41:59.39] [Người nói không xác định]:** Chấm với xuồng à?
+- **[41:59.39 – 42:00.03] [Người nói không xác định]:** Hay là chấm thôi?
+- **[42:00.03 – 42:00.99] [Người nói không xác định]:** Chấm, chấm với xuồng, chấm với xuồng.
+- **[42:00.99 – 42:02.29] [Người nói không xác định]:** Chấm với xuồng.
+- **[42:02.29 – 42:02.61] [Người nói không xác định]:** Ok.
+- **[42:02.61 – 42:05.07] [Người nói không xác định]:** Rồi, giờ bạn chạy thử lên đi.
+- **[42:05.07 – 42:08.67] [Người nói không xác định]:** Start ở đây đúng không?
+- **[42:08.67 – 42:09.51] [Người nói không xác định]:** Vâng, thử start đi.
+- **[42:09.51 – 42:23.21] [Người nói không xác định]:** Tìm
+- **[42:23.21 – 42:24.63] [Người nói không xác định]:** thấy tà crystal.
+- **[42:24.63 – 42:26.37] [Người nói không xác định]:** À, mình chưa có cái crystal đâu.
+- **[42:26.37 – 42:28.97] [Người nói không xác định]:** Không có crystal vẫn chạy được mà.
+- **[42:28.97 – 42:30.03] [Người nói không xác định]:** Đây là tí nó chạy lên rồi đấy.
+- **[42:30.03 – 42:31.71] [Người nói không xác định]:** Ờ.
+- **[42:31.71 – 42:36.65] [Người nói không xác định]:** Nhưng mà mình chưa có crystal đó mình thấy vừa nãy nó báo cái lỗi gì liên quan crystal mình chưa có.
+- **[42:36.65 – 42:37.79] [Người nói không xác định]:** Phần đấy mình đang sửa rồi.
+- **[42:37.79 – 42:42.43] [Người nói không xác định]:** Rồi, đây mình thấy cửa sổ rồi đây.
+- **[42:42.43 – 42:47.27] [Người nói không xác định]:** Giờ bạn nhập cái, bạn quay lại cái SQL đi, bạn quay lại cái bên SQL của bạn đi.
+- **[42:47.27 – 42:53.43] [Người nói không xác định]:** Đấy, xong rồi bạn tìm Ctrl A, à, Ctrl, Ctrl F bạn tìm đến cái admin xem có không.
+- **[42:53.43 – 42:55.83] [Người nói không xác định]:** Nó sẽ phần user hay gì đó.
+- **[42:55.83 – 42:57.91] [Người nói không xác định]:** Vào bảng select luôn.
+- **[42:57.91 – 43:02.41] [Người nói không xác định]:** À đúng .
+- **[43:02.41 – 43:02.95] [Người nói không xác định]:** Cái gì ấy nhở?
+- **[43:02.95 – 43:04.93] [Người nói không xác định]:** Ờ, xem nào, xem nào.
+- **[43:04.93 – 43:06.47] [Người nói không xác định]:** Bảng nhân viên hay gì ấy.
+- **[43:06.47 – 43:08.81] [Người nói không xác định]:** Hay tìm rồi, rồi chuyển đi.
+- **[43:08.81 – 43:13.19] [Người nói không xác định]:** Không phải, phải diễn lại bấm chuột phải không diễn lại, bấm chuột phải không diễn lại.
+- **[43:13.19 – 43:13.65] [Người nói không xác định]:** Chuột phải vào đó.
+- **[43:13.65 – 43:14.81] [Người nói không xác định]:** Đấy giờ bấm lại.
+- **[43:14.81 – 43:17.79] [Người nói không xác định]:** Đấy table.
+- **[43:17.79 – 43:23.39] [Người nói không xác định]:** Tài khoản kìa, TBL là tài khoản này.
+- **[43:23.39 – 43:24.65] [Người nói không xác định]:** Bạn chuột phải vào đó.
+- **[43:24.65 – 43:28.21] [Người nói không xác định]:** À, ý lấy, lấy, lấy, lấy, lấy ra cái, cái tài khoản đúng không?
+- **[43:28.21 – 43:28.95] [Người nói không xác định]:** Đúng rồi, đúng rồi.
+- **[43:28.95 – 43:33.63] [Người nói không xác định]:** Form cái gì?
+- **[43:33.63 – 43:34.45] [Người nói không xác định]:** TBL à?
+- **[43:34.45 – 43:35.39] [Người nói không xác định]:** Tài khoản à?
+- **[43:35.39 – 43:36.23] [Người nói không xác định]:** Đúng rồi.
+- **[43:36.23 – 43:41.39] [Người nói không xác định]:** Đó, admin có một hai bốn năm.
+- **[43:41.39 – 43:42.97] [Người nói không xác định]:** Đăng nhập bằng cái này đúng không?
+- **[43:42.97 – 43:43.45] [Người nói không xác định]:** Đúng rồi.
+- **[43:43.45 – 43:45.45] [Người nói không xác định]:** Một hai bốn năm đúng không?
+- **[43:45.45 – 43:56.29] [Người nói không xác định]:** Đó, đấy
+- **[43:56.29 – 43:56.73] [Người nói không xác định]:** là được rồi.
+- **[43:56.73 – 44:01.79] [Người nói không xác định]:** Còn cái phần báo cáo thì mình sẽ, bọn mình sẽ gửi lại sau cái phần liên quan đến phần crypto report kia gửi lại sau.
+- **[44:01.79 – 44:05.47] [Người nói không xác định]:** Ông anh thử cài, cài thử đi xem nó có lỗi.
+- **[44:05.47 – 44:08.23] [Người nói không xác định]:** Cái, cái lỗi đấy cũng tùy máy.
+- **[44:08.23 – 44:17.21] [Người nói không xác định]:** Cái, cái này của mình là lỗi đấy, nó cũng, nó cũng bị cái tình trạng là nó nháy dialogue lên một phát xong rồi, xong rồi nó chỉ chạy thôi.
+- **[44:17.21 – 44:17.89] [Người nói không xác định]:** Anh, anh mở lại.
+- **[44:17.89 – 44:20.65] [Người nói không xác định]:** Setup, setup.
+- **[44:20.65 – 44:25.41] [Người nói không xác định]:** Em thử setup bằng tay đi em- Chạy, chạy file dưới.
+- **[44:25.41 – 44:26.43] [Người nói không xác định]:** Anh chạy file dưới trước đi.
+- **[44:26.43 – 44:28.39] [Người nói không xác định]:** Em, em chạy thử tay bằng tay đi.
+- **[44:28.39 – 44:29.41] [Người nói không xác định]:** Đúng rồi, em chạy thử bằng tay đi.
+- **[44:29.41 – 44:31.55] [Người nói không xác định]:** Em đừng có chạy bằng, bằng, bằng cái script của mọi người.
+- **[44:31.55 – 44:39.05] [Người nói không xác định]:** Bởi vì là như, như anh bảo như này này, mọi người phải hiểu là cái thằng PS1 đấy nó là cái của thằng Powershell đúng không?
+- **[44:39.05 – 44:44.35] [Người nói không xác định]:** Là về mặt bản chất á là nó sẽ sử dụng script để mà nó chạy thì nó khá là hên xui.
+- **[44:44.35 – 44:45.07] [Người nói không xác định]:** Tại sao?
+- **[44:45.07 – 44:53.61] [Người nói không xác định]:** Bởi vì là nó sẽ liên quan đến việc mà các bản cập nhật hoặc là những cái library của cái máy vi tính ấy của mình nó phải đúng và nó phải đủ thì nó chạy một phát là nó chả sao.
+- **[44:53.61 – 45:02.19] [Người nói không xác định]:** Nhưng nếu như mà trong trường hợp nó không đủ là nó không được cập nhật một cái gì đấy, một cái library gì đấy nó thiếu ấy, thì cái việc mà mọi người chạy cái đấy thì nó vẫn bị ra lỗi như bình thường.
+- **[45:02.19 – 45:03.99] [Người nói không xác định]:** Nó sẽ ra một đống lỗi luôn.
+- **[45:03.99 – 45:14.03] [Người nói không xác định]:** Thế nên là thôi tốt hơn hết là nếu mà trong trường hợp mà anh em ấy thì, thì anh bảo thôi tốt hơn hết là mở thêm AI lên xong rồi là chịu khó vừa cài xong rồi vừa, vừa, vừa, vừa sửa
+- **[45:14.03 – 45:14.59] [Người nói không xác định]:** cho nó nhanh.
+- **[45:14.59 – 45:18.03] [Người nói không xác định]:** Ok anh ơi, anh cứ chạy file đi, bạn cứ chạy file đi.
+- **[45:18.03 – 45:22.59] [Người nói không xác định]:** Vừa nãy mình chạy cái file này rồi đấy, xong rồi nó như nào đấy mình cũng chả biết đâu.
+- **[45:22.59 – 45:23.99] [Người nói không xác định]:** Bạn bấm lại file đi.
+- **[45:23.99 – 45:26.57] [Người nói không xác định]:** Làm quả nữa đi em.
+- **[45:26.57 – 45:27.81] [Người nói không xác định]:** Dân quyền admin mà.
+- **[45:27.81 – 45:30.63] [Người nói không xác định]:** Mạnh, mạnh dạn vào.
+- **[45:30.63 – 45:32.67] [Người nói không xác định]:** Cái này là extra file thôi chứ.
+- **[45:32.67 – 45:38.79] [Người nói không xác định]:** Ừm, rồi xong rồi nó ra cái gì nữa?
+- **[45:38.79 – 45:44.71] [Người nói không xác định]:** Ờ, à, anh hỏi thêm là coi như là-- ờ, alo, anh hỏi thêm tí.
+- **[45:44.71 – 45:45.43] [Người nói không xác định]:** Vâng, anh hỏi đi.
+- **[45:45.43 – 45:47.43] [Người nói không xác định]:** Ơ đúng rồi, đúng rồi, đúng rồi.
+- **[45:47.43 – 45:53.11] [Người nói không xác định]:** Như cái máy trang của mình ví dụ như là trang- Ơ anh nói tiếp đi ạ.
+- **[45:53.11 – 45:55.85] [Người nói không xác định]:** Cái, cái trang mà, các trang dữ liệu đó.
+- **[45:55.85 – 46:06.19] [Người nói không xác định]:** Ví dụ như là em hướng dẫn cách mà, mà cái phần mà call cái dữ liệu từ SQL qua vào trong cái trang mình báo cáo hay là cái trang xuất báo cáo, cái trang số liệu đó là
+- **[46:06.19 – 46:09.37] [Người nói không xác định]:** em view lại giùm, giùm anh là cách làm thế nào để anh còn biết được nha.
+- **[46:09.37 – 46:13.45] [Người nói không xác định]:** Vâng để lát nữa em show, show, bên em show lại cho.
+- **[46:13.45 – 46:15.89] [Người nói không xác định]:** Ừm, Trung ơi, gửi cho anh cái Ultra đi.
+- **[46:15.89 – 46:18.07] [Người nói không xác định]:** Gửi cho anh Ultra anh cài luôn cho, cho nhanh.
+- **[46:18.07 – 46:19.45] [Người nói không xác định]:** Trung ơi, gửi cho anh cái Ultra đi.
+- **[46:19.45 – 46:20.59] [Người nói không xác định]:** Gửi cho anh Ultra.
+- **[46:20.59 – 46:22.77] [Người nói không xác định]:** Ơ.
+- **[46:22.77 – 46:26.09] [Người nói không xác định]:** Mở Ultra View lên.
+- **[46:26.09 – 46:26.99] [Người nói không xác định]:** Ui giời ế.
+- **[46:26.99 – 46:36.61] [Người nói không xác định]:** Yên tâm không có ai mà hack vào đây thì yên tâm là anh, anh, anh ở bên đấy, anh anh quen với PC05 không phải lo.
+- **[46:36.61 – 46:39.17] [Người nói không xác định]:** Không sợ anh Quân đọc tin nhắn của chú với anh đâu.
+- **[46:39.17 – 46:41.65] [Người nói không xác định]:** Trời ơi không có đâu anh gì anh.
+- **[46:41.65 – 46:43.33] [Người nói không xác định]:** Em có mỗi TeamViewer thôi.
+- **[46:43.33 – 46:45.59] [Người nói không xác định]:** Nhưng mà, nhưng mà thôi cái này em nghĩ là để sau đi.
+- **[46:45.59 – 46:48.11] [Người nói không xác định]:** Hôm nay cho lớp một ngày- Nhưng mà cái này đang chạy được rồi mà.
+- **[46:48.11 – 46:51.43] [Người nói không xác định]:** Gọi là chuyên phân- Em restore lại cho anh, em restore lại cho anh.
+- **[46:51.43 – 46:54.29] [Người nói không xác định]:** Đúng rồi, em create cái đằng kia cho anh.
+- **[46:54.29 – 46:59.99] [Người nói không xác định]:** Trời ơi mẹ tôi system admin mười mấy năm rồi, cái lỗi này tôi chắc tôi không fix được cho các bạn.
+- **[46:59.99 – 47:07.51] [Người nói không xác định]:** Khi nào bác fix này, để bác gửi lại cái, cut share lại cái video này cho mọi người nha.
+- **[47:07.51 – 47:12.30] [Người nói không xác định]:** Đây cái này em cũng có quay riêng cái phần của em.
+- **[47:12.30 – 47:13.36] [Người nói không xác định]:** Ok.
+- **[47:13.36 – 47:17.70] [Người nói không xác định]:** Ờ, thế thôi, em nghĩ là cứ chờ nó chạy đi.
+- **[47:17.70 – 47:21.72] [Người nói không xác định]:** Xong rồi anh Easy có thể hỗ trợ một số cái thao tác hồi nãy ấy anh.
+- **[47:21.72 – 47:24.80] [Người nói không xác định]:** Để cho các anh chị lớp một hai ba có thể là cùng, à...
+- **[47:24.80 – 47:34.86] [Người nói không xác định]:** Cái
+- **[47:34.86 – 47:36.34] [Người nói không xác định]:** này là lỗi thiếu library em ạ.
+- **[47:36.34 – 47:39.16] [Người nói không xác định]:** Lại dọn sạch luôn.
+- **[47:39.16 – 47:42.84] [Người nói không xác định]:** Thôi em nghĩ là để cái này em sẽ xử sau.
+- **[47:42.84 – 47:47.08] [Người nói không xác định]:** Hôm nay em nghĩ là cứ các cái thao tác hồi trước đi, phần báo cáo chắc là để sau.
+- **[47:47.08 – 47:52.24] [Người nói không xác định]:** Bởi vì em thấy anh Easy vừa bảo là nó cũng là phần thêm thôi, thì mình tập trung vào những cái chính trước đã.
+- **[47:52.24 – 47:54.48] [Người nói không xác định]:** Bởi vì bọn em sắp thi rồi, tập trung vào những cái chính nhé.
+- **[47:54.48 – 47:55.12] [Người nói không xác định]:** Anh ơi.
+- **[47:55.12 – 47:55.96] [Người nói không xác định]:** Ok.
+- **[47:55.96 – 47:56.94] [Người nói không xác định]:** Bạn cứ nói đi bạn.
+- **[47:56.94 – 47:57.44] [Người nói không xác định]:** Rồi ok.
+- **[47:57.44 – 48:01.18] [Người nói không xác định]:** Anh, anh, anh, anh, anh có thể hướng dẫn lại em một số cái thao tác như vừa nãy.
+- **[48:01.18 – 48:02.82] [Người nói không xác định]:** Ví dụ như là cái gì nhở?
+- **[48:02.82 – 48:05.70] [Người nói không xác định]:** Chỉnh sửa kéo thả đúng không?
+- **[48:05.70 – 48:05.92] [Người nói không xác định]:** OK.
+- **[48:05.92 – 48:07.04] [Người nói không xác định]:** Đúng rồi, đúng rồi, đúng rồi.
+- **[48:07.04 – 48:08.68] [Người nói không xác định]:** Bạn stop tab nó đi đã.
+- **[48:08.68 – 48:11.98] [Người nói không xác định]:** Nó đang có cái nút đỏ ở trên, ở trên góc, ở giữa màn hình ấy.
+- **[48:11.98 – 48:12.76] [Người nói không xác định]:** Đấy.
+- **[48:12.76 – 48:13.34] [Người nói không xác định]:** Stop đi.
+- **[48:13.34 – 48:15.32] [Người nói không xác định]:** Rồi.
+- **[48:15.32 – 48:18.32] [Người nói không xác định]:** Giờ quay lại thao tác từ mới được.
+- **[48:18.32 – 48:20.42] [Người nói không xác định]:** Bạn tạo một cái form mới đi cho dễ.
+- **[48:20.42 – 48:24.00] [Người nói không xác định]:** Thì bạn chuột phải vào cái phần quản lý hàng cho công ty kìa.
+- **[48:24.00 – 48:27.26] [Người nói không xác định]:** Đó.
+- **[48:27.26 – 48:27.80] [Người nói không xác định]:** Rồi.
+- **[48:27.80 – 48:30.30] [Người nói không xác định]:** Đấy add new, new item.
+- **[48:30.30 – 48:33.12] [Người nói không xác định]:** New item.
+- **[48:33.12 – 48:34.66] [Người nói không xác định]:** Cho add, add trước.
+- **[48:34.66 – 48:37.36] [Người nói không xác định]:** Add new item.
+- **[48:37.36 – 48:37.64] [Người nói không xác định]:** Này.
+- **[48:37.64 – 48:39.00] [Người nói không xác định]:** Rồi.
+- **[48:39.00 – 48:40.20] [Người nói không xác định]:** Show all template.
+- **[48:40.20 – 48:41.80] [Người nói không xác định]:** Đây là tên cái form à?
+- **[48:41.80 – 48:45.38] [Người nói không xác định]:** Hay là tên của- Bạn cứ show all cái template ra đã.
+- **[48:45.38 – 48:48.96] [Người nói không xác định]:** Không, cứ show- À à biết rồi.
+- **[48:48.96 – 48:50.20] [Người nói không xác định]:** Đấy.
+- **[48:50.20 – 48:52.44] [Người nói không xác định]:** Thì nó sẽ ra cái, cái phần đấy, form này.
+- **[48:52.44 – 48:53.10] [Người nói không xác định]:** Nó ra phần form.
+- **[48:53.10 – 48:53.96] [Người nói không xác định]:** Bạn chuột, chuột vào nó.
+- **[48:53.96 – 48:55.20] [Người nói không xác định]:** Tùy bạn đổi tên.
+- **[48:55.20 – 48:56.76] [Người nói không xác định]:** Tên cho form đấy đây.
+- **[48:56.76 – 48:58.48] [Người nói không xác định]:** Rồi.
+- **[48:58.48 – 48:59.24] [Người nói không xác định]:** Bạn bấm add.
+- **[48:59.24 – 49:00.48] [Người nói không xác định]:** Add đây.
+- **[49:00.48 – 49:02.60] [Người nói không xác định]:** Giờ sẽ tạo ra cho mình một cái form.
+- **[49:02.60 – 49:04.04] [Người nói không xác định]:** Đây.
+- **[49:04.04 – 49:07.02] [Người nói không xác định]:** Nhưng máy bạn nó đang không có tool, toolbox nên là không kéo thả được này.
+- **[49:07.02 – 49:08.14] [Người nói không xác định]:** Thì bạn bấm vào view này.
+- **[49:08.14 – 49:10.72] [Người nói không xác định]:** View.
+- **[49:10.72 – 49:13.12] [Người nói không xác định]:** Đấy, cái thứ ba ở bên tay trái.
+- **[49:13.12 – 49:14.02] [Người nói không xác định]:** Đây.
+- **[49:14.02 – 49:15.46] [Người nói không xác định]:** Đấy, có toolbox.
+- **[49:15.46 – 49:19.06] [Người nói không xác định]:** Bạn kéo xuống cái toolbox này.
+- **[49:19.06 – 49:20.00] [Người nói không xác định]:** Đúng rồi.
+- **[49:20.00 – 49:22.34] [Người nói không xác định]:** Bạn bấm vào cái gim đi để gim lại màn hình.
+- **[49:22.34 – 49:24.48] [Người nói không xác định]:** Đấy, rồi.
+- **[49:24.48 – 49:27.88] [Người nói không xác định]:** Đấy, thì ý mình là những cái thao tác như này những anh chị khác sẽ không biết đâu.
+- **[49:27.88 – 49:29.26] [Người nói không xác định]:** Kéo dĩ nhiên biết rồi.
+- **[49:29.26 – 49:30.74] [Người nói không xác định]:** Ok.
+- **[49:30.74 – 49:33.68] [Người nói không xác định]:** Đấy bây giờ bạn, gọi là bạn muốn thêm một cái ô textbook vào.
+- **[49:33.68 – 49:34.88] [Người nói không xác định]:** Đấy, bạn bấm text kia.
+- **[49:34.88 – 49:35.38] [Người nói không xác định]:** Textbook.
+- **[49:35.38 – 49:35.80] [Người nói không xác định]:** Vâng.
+- **[49:35.80 – 49:36.52] [Người nói không xác định]:** Đúng không?
+- **[49:36.52 – 49:41.30] [Người nói không xác định]:** Đấy bạn kéo, bạn tự kéo chuột vào bấm giữ kéo thả, thả ra.
+- **[49:41.30 – 49:47.32] [Người nói không xác định]:** Tạo instance trước à?
+- **[49:47.32 – 49:47.98] [Người nói không xác định]:** Hay là cái gì?
+- **[49:47.98 – 49:52.88] [Người nói không xác định]:** Chắc không tạo được chỗ này nhỉ?
+- **[49:52.88 – 49:54.84] [Người nói không xác định]:** Bạn vô kênh.
+- **[49:54.84 – 49:56.98] [Người nói không xác định]:** Ừm, bạn...
+- **[49:56.98 – 50:00.36] [Người nói không xác định]:** À, như này à?
+- **[50:00.36 – 50:03.16] [Người nói không xác định]:** Không.
+- **[50:03.16 – 50:07.82] [Người nói không xác định]:** Hình như máy bạn bị-- à vừa chắc khả năng là vừa nó chưa kịp load ra cái class đấy nên nó bị ấy.
+- **[50:07.82 – 50:09.22] [Người nói không xác định]:** Bạn kéo lại xem nào.
+- **[50:09.22 – 50:10.62] [Người nói không xác định]:** Ừm.
+- **[50:10.62 – 50:13.34] [Người nói không xác định]:** Kéo vào.
+- **[50:13.34 – 50:14.30] [Người nói không xác định]:** Không.
+- **[50:14.30 – 50:16.70] [Người nói không xác định]:** Hay là bạn chỉ cần bấm vào chuột.
+- **[50:16.70 – 50:18.74] [Người nói không xác định]:** Bạn bấm vào cái đấy xong rồi bấm chuột vào màn hình xem nào.
+- **[50:18.74 – 50:19.84] [Người nói không xác định]:** Bấm vào đây xong bấm vào, bấm.
+- **[50:19.84 – 50:20.38] [Người nói không xác định]:** Nhả ra.
+- **[50:20.38 – 50:20.84] [Người nói không xác định]:** Đây, như này á.
+- **[50:20.84 – 50:21.48] [Người nói không xác định]:** Nhả ra đúng không?
+- **[50:21.48 – 50:24.40] [Người nói không xác định]:** À, trên đây bạn nó bị thao tác khác à.
+- **[50:24.40 – 50:27.74] [Người nói không xác định]:** Thường thường chỉ bị kéo, kéo vào là được.
+- **[50:27.74 – 50:32.62] [Người nói không xác định]:** Đấy, nên là mình không biết là các máy khác có bị như thế này không nha.
+- **[50:32.62 – 50:35.76] [Người nói không xác định]:** Không bạn bấm, từ từ bạn bấm cancel hết này đi.
+- **[50:35.76 – 50:36.48] [Người nói không xác định]:** Cancel new này đi.
+- **[50:36.48 – 50:37.46] [Người nói không xác định]:** Xong bạn bấm chữ build này.
+- **[50:37.46 – 50:40.02] [Người nói không xác định]:** Build.
+- **[50:40.02 – 50:42.10] [Người nói không xác định]:** Bấm vào build ấy, cạnh gõ text ở trên đấy.
+- **[50:42.10 – 50:43.64] [Người nói không xác định]:** Trên, trên, trên cùng này.
+- **[50:43.64 – 50:45.16] [Người nói không xác định]:** Trên.
+- **[50:45.16 – 50:45.60] [Người nói không xác định]:** Đấy.
+- **[50:45.60 – 50:47.52] [Người nói không xác định]:** Build ấy, chữ build cạnh debug đấy.
+- **[50:47.52 – 50:51.20] [Người nói không xác định]:** Góc trái, góc trái, trên.
+- **[50:51.20 – 50:53.52] [Người nói không xác định]:** Kìa, cái chữ build.
+- **[50:53.52 – 50:55.44] [Người nói không xác định]:** Trên tab, trên tab em ơi, trên tab em ơi.
+- **[50:55.44 – 50:56.88] [Người nói không xác định]:** Đúng rồi đấy, đúng rồi.
+- **[50:56.88 – 50:57.34] [Người nói không xác định]:** Ui giời ui.
+- **[50:57.34 – 51:00.86] [Người nói không xác định]:** Clear solution đi.
+- **[51:00.86 – 51:02.40] [Người nói không xác định]:** Clear trước xong mới build sau.
+- **[51:02.40 – 51:04.98] [Người nói không xác định]:** Clear hay clean?
+- **[51:04.98 – 51:05.58] [Người nói không xác định]:** Clean đây đúng không?
+- **[51:05.58 – 51:06.26] [Người nói không xác định]:** Clean, clean, clean.
+- **[51:06.26 – 51:08.08] [Người nói không xác định]:** Sorry tiếng Anh em hơi kém.
+- **[51:08.08 – 51:10.60] [Người nói không xác định]:** Ờ thôi không sao, ý là mình chỉ...
+- **[51:10.60 – 51:12.90] [Người nói không xác định]:** Rồi, xong rồi- Rồi bấm build.
+- **[51:12.90 – 51:13.56] [Người nói không xác định]:** Bấm build này.
+- **[51:13.56 – 51:15.18] [Người nói không xác định]:** Build đây đúng không?
+- **[51:15.18 – 51:15.66] [Người nói không xác định]:** Đúng rồi.
+- **[51:19.37 – 51:20.19] [Người nói không xác định]:** New gate chưa có à?
+- **[51:20.19 – 51:23.53] [Người nói không xác định]:** Ờ, bạn bấm vào cái-- đợi chút.
+- **[51:23.53 – 51:27.77] [Người nói không xác định]:** Đâu, cái này vẫn là cái Crystal Report đấy chứ.
+- **[51:27.77 – 51:30.19] [Người nói không xác định]:** À, ừm.
+- **[51:30.19 – 51:32.75] [Người nói không xác định]:** À, đúng, đúng, đúng, đúng.
+- **[51:32.75 – 51:34.37] [Người nói không xác định]:** OK.
+- **[51:34.37 – 51:36.83] [Người nói không xác định]:** Này nó báo thiếu thư viện mà.
+- **[51:36.83 – 51:38.55] [Người nói không xác định]:** Ừm.
+- **[51:38.55 – 51:42.37] [Người nói không xác định]:** Bây giờ bạn, ờ, tắt đi bạn bật lại cái, a, Visual đi.
+- **[51:42.37 – 51:43.37] [Người nói không xác định]:** Bạn tắt đi bạn bật lại.
+- **[51:43.37 – 51:51.93] [Người nói không xác định]:** Tại vì chỗ này build không được tại vì đang, a, cái, cái source code này này, nó tích hợp cái report rồi nhưng mà chưa cài được ấy, thì build nó lỗi là đúng rồi.
+- **[51:51.93 – 51:56.55] [Người nói không xác định]:** Xong bạn tắt đi bạn bật lại, xong rồi bạn vào bạn kéo thả lại xem được không.
+- **[51:56.55 – 52:00.05] [Người nói không xác định]:** Tắt cả cái- Đúng rồi, tắt cả, tắt cả đi.
+- **[52:00.05 – 52:09.17] [Người nói không xác định]:** Tại nhiều cái nó thỉnh thoảng nó-- khi mà bạn sửa giao diện ấy, thì nó chưa kịp load lên ấy thì mình phải gọi là clean xong rồi build lại, xong bạn mở lại thì nó mới gọi là hiển thị được cái giao diện.
+- **[52:09.17 – 52:11.01] [Người nói không xác định]:** Nó sẽ bị nhiều lỗi liên quan kiểu, kiểu thế.
+- **[52:11.01 – 52:15.99] [Người nói không xác định]:** Là vào bấm vào cái giao diện mà nó không hiện ấy, thì bạn phải hiện như thế thì nó mới hiển thị được cái giao diện lên.
+- **[52:15.99 – 52:17.59] [Người nói không xác định]:** Ừm.
+- **[52:17.59 – 52:41.05] [Người nói không xác định]:** Trong
+- **[52:41.05 – 52:45.01] [Người nói không xác định]:** lúc chờ lên thì anh nghĩ rằng là khả năng là Trung nên cài lại Win anh em ạ.
+- **[52:45.01 – 52:47.83] [Người nói không xác định]:** Anh nghĩ chắc cũng khắc phục được nhiều lỗi đấy.
+- **[52:47.83 – 52:54.25] [Người nói không xác định]:** Chứ, chứ anh, đây này- A, ví dụ này còn có cả một, một, một dàn lỗi mới đây này.
+- **[52:54.25 – 52:56.51] [Người nói không xác định]:** Có khi Không, đi win luôn đi.
+- **[52:56.51 – 52:58.69] [Người nói không xác định]:** Cài win mười vào, cài win mười vào.
+- **[52:58.69 – 52:59.77] [Người nói không xác định]:** Win cũng sợ.
+- **[52:59.77 – 53:01.39] [Người nói không xác định]:** Cài win mười một lỗi lắm.
+- **[53:01.39 – 53:06.51] [Người nói không xác định]:** Cài win mười giờ nó có support c-có không, chạy được cái library của nó không?
+- **[53:06.51 – 53:07.73] [Người nói không xác định]:** Cài win mười.
+- **[53:07.73 – 53:10.23] [Người nói không xác định]:** Bạn kéo lại thử nào bạn ơi.
+- **[53:10.23 – 53:11.27] [Người nói không xác định]:** Bạn kéo thả lại xem.
+- **[53:11.27 – 53:21.69] [Người nói không xác định]:** Nó,
+- **[53:21.69 – 53:28.47] [Người nói không xác định]:** nó vẫn là cáiii-- chắc là cái thao tác nó khác, nhưng mà cái output như này là đã, đã, đã đúng chưa bạn?
+- **[53:28.47 – 53:29.27] [Người nói không xác định]:** Đúng rồi, đúng rồi, đúng rồi.
+- **[53:29.27 – 53:32.43] [Người nói không xác định]:** Ờ.
+- **[53:32.43 – 53:34.05] [Người nói không xác định]:** Ờ.
+- **[53:34.05 – 53:36.51] [Người nói không xác định]:** Xong, xong rồi lại là, lại là- Không, không, không cần đâu, không cần đâu.
+- **[53:36.51 – 53:38.63] [Người nói không xác định]:** Bạn bấm ra chỗ khác xem nào.
+- **[53:38.63 – 53:46.57] [Người nói không xác định]:** Hình như của bạn là do cái setting của cái thằng Visual này ấy chứ không phải là do ấy đâu.
+- **[53:46.57 – 53:50.37] [Người nói không xác định]:** Không phải, không phải do, do, do cái, do máy đâu.
+- **[53:50.37 – 53:51.59] [Người nói không xác định]:** Đấy.
+- **[53:51.59 – 53:52.95] [Người nói không xác định]:** Ừm, có thể.
+- **[53:52.95 – 54:01.93] [Người nói không xác định]:** Rồi chắc là setting đấy chỉ về thao tác thôi, nhưng mà về, về, về cái output thì như này đúng không?
+- **[54:01.93 – 54:02.49] [Người nói không xác định]:** Vẫn đúng, vẫn đúng.
+- **[54:02.49 – 54:07.03] [Người nói không xác định]:** Đấy, bạn ơi, chuột phải vào đó để bạn xem cái property của nó.
+- **[54:07.03 – 54:09.17] [Người nói không xác định]:** Đấy.
+- **[54:09.17 – 54:12.19] [Người nói không xác định]:** Máy hơi bé nhỉ?
+- **[54:12.19 – 54:13.17] [Người nói không xác định]:** Yeah.
+- **[54:13.17 – 54:16.69] [Người nói không xác định]:** Đó.
+- **[54:16.69 – 54:21.01] [Người nói không xác định]:** Ở phần dưới, phần đổi tên cho cái, gọi là cái, kìa, cái name đấy.
+- **[54:21.01 – 54:22.73] [Người nói không xác định]:** Tên nó là chỗ nào nhở bạn?
+- **[54:22.73 – 54:23.21] [Người nói không xác định]:** Ở dưới, dưới.
+- **[54:23.21 – 54:24.07] [Người nói không xác định]:** Dưới, dưới.
+- **[54:24.07 – 54:27.37] [Người nói không xác định]:** Đấy, nó text box một kìa.
+- **[54:27.37 – 54:32.95] [Người nói không xác định]:** Bạn đổi tên, bạn đổi tên cho nó để sau mà bạn tận dụng đến nó thì bạn phải gọi vào theo, theo tên của nó.
+- **[54:32.95 – 54:36.93] [Người nói không xác định]:** Không, viết đấy thôi, viết không dấu bạn ơi, không dấu cũng cách.
+- **[54:36.93 – 54:38.01] [Người nói không xác định]:** À, à, dấu thôi đúng không?
+- **[54:38.01 – 54:45.43] [Người nói không xác định]:** Gọi là nó có quy tắc đặt tên, nó sẽ là TXT, như kiểu là nút, à, như kiểu cái ô text box sẽ là TXT, xong là viết hoa chữ đầu đấy, text.
+- **[54:45.43 – 54:46.65] [Người nói không xác định]:** Kiểu kiểu thế.
+- **[54:46.65 – 54:48.15] [Người nói không xác định]:** Đấy, cái này đúng không?
+- **[54:48.15 – 54:50.35] [Người nói không xác định]:** Đúng rồi, xong enter phát cho nó lưu lại.
+- **[54:50.35 – 54:55.09] [Người nói không xác định]:** Rồi.
+- **[54:55.09 – 54:56.53] [Người nói không xác định]:** Rồi được chưa, được chưa?
+- **[54:56.53 – 54:57.43] [Người nói không xác định]:** Được, được rồi đấy.
+- **[54:57.43 – 55:02.21] [Người nói không xác định]:** Đâu rồi nhỉ?
+- **[55:02.21 – 55:08.57] [Người nói không xác định]:** Đấy, đấy là phần, à, phần text box.
+- **[55:08.57 – 55:11.01] [Người nói không xác định]:** Còn đâu bạn kéo thêm cái button nữa vào đi cho dễ.
+- **[55:11.01 – 55:11.47] [Người nói không xác định]:** Ừm.
+- **[55:11.47 – 55:15.67] [Người nói không xác định]:** Button.
+- **[55:15.67 – 55:19.63] [Người nói không xác định]:** Ơ mình hỏi chút.
+- **[55:19.63 – 55:22.51] [Người nói không xác định]:** Này là cứ kéo đâu nó thả đấy luôn đúng không?
+- **[55:22.51 – 55:23.37] [Người nói không xác định]:** Đúng rồi, đúng rồi anh ạ.
+- **[55:23.37 – 55:25.17] [Người nói không xác định]:** Có cần phải, có phải constrain gì không?
+- **[55:25.17 – 55:27.41] [Người nói không xác định]:** Constrain là sao anh nhỉ?
+- **[55:27.41 – 55:31.73] [Người nói không xác định]:** Có cần set con-constrain set, ư, top, left, right các kiểu.
+- **[55:31.73 – 55:33.51] [Người nói không xác định]:** Không anh, anh kéo thả như bình thường ấy.
+- **[55:33.51 – 55:37.51] [Người nói không xác định]:** Nó có các góc ấy- Tất cả các, tất cả các UI mà có adapt được hết không?
+- **[55:37.51 – 55:38.43] [Người nói không xác định]:** Được hết anh ạ.
+- **[55:38.43 – 55:41.23] [Người nói không xác định]:** Ví dụ mở ra to mà nó tự auto layout à?
+- **[55:41.23 – 55:43.63] [Người nói không xác định]:** Không, không anh ạ.
+- **[55:43.63 – 55:45.47] [Người nói không xác định]:** Nó ấy đấy, cái đấy phải code thêm.
+- **[55:45.47 – 55:46.85] [Người nói không xác định]:** Không thể nào auto layout đâu anh ạ.
+- **[55:46.85 – 55:47.91] [Người nói không xác định]:** Em kéo linh tinh này.
+- **[55:47.91 – 55:52.75] [Người nói không xác định]:** Anh muốn auto layout anh phải gọi là code thêm, nó mới có, có cái phần code để xử lý đấy.
+- **[55:52.75 – 55:56.07] [Người nói không xác định]:** Thường thường là các cô có hỏi về auto layout không?
+- **[55:56.07 – 55:57.87] [Người nói không xác định]:** Không, không anh ơi, cái đấy cao siêu quá rồi anh ơi.
+- **[55:57.87 – 56:05.89] [Người nói không xác định]:** Hay là cái đoạn mà bạn vừa vào đặt tên ấy, các cô có chấm mấy cái naming convention các kiểu đấy không?
+- **[56:05.89 – 56:08.79] [Người nói không xác định]:** Cái đấy thì cũng hên, hên xui anh ạ.
+- **[56:08.79 – 56:13.03] [Người nói không xác định]:** Thường thường các khóa khác thì có chấm mấy cái naming đấy không?
+- **[56:13.03 – 56:23.15] [Người nói không xác định]:** À, cái đặt tên này chủ yếu là mình đặt tên chuẩn thì mình sau kiểu là ví dụ thao tác các thứ, kiểu để code, kiểu là các cái sự kiện cho nó ấy anh,
+- **[56:23.15 – 56:26.33] [Người nói không xác định]:** thì mình sẽ nhớ được và, và dễ, dễ tìm nó hơn ấy.
+- **[56:26.33 – 56:32.95] [Người nói không xác định]:** Ví dụ đặt mà không có cái, cái thứ tự gì hay là có cái, cái quy tắc nào ấy thì lúc tìm thì nó khó.
+- **[56:32.95 – 56:42.95] [Người nói không xác định]:** Hoặc là thầy cô hỏi là cái, cái, cái nút này em đang xử lý code đâu thì mở ra, mọi người không biết nó ở đâu thì mọi người sẽ mở vào xem tên nó là gì, xong rồi tìm ở trong cái, cái màn hình đấy, đoạn code đấy của nó để tìm ra cho dễ.
+- **[56:42.95 – 56:47.69] [Người nói không xác định]:** Ví dụ nếu mà hai cái text box kia mình đặt trùng tên thì nó báo lỗi à?
+- **[56:47.69 – 56:48.77] [Người nói không xác định]:** Báo lỗi- Vâng.
+- **[56:48.77 – 56:50.27] [Người nói không xác định]:** ...build hay là run à?
+- **[56:50.27 – 56:50.61] [Người nói không xác định]:** Đúng rồi.
+- **[56:50.61 – 56:52.83] [Người nói không xác định]:** Nếu mà làm trùng tên thì- Build nó báo lỗi à?
+- **[56:52.83 – 56:53.09] [Người nói không xác định]:** Đúng ạ.
+- **[56:53.09 – 56:53.83] [Người nói không xác định]:** Nó không cho đặt ạ.
+- **[56:53.83 – 56:56.87] [Người nói không xác định]:** À, thế, thế, thế là nó chỉ báo lỗi ở runtime thôi đúng không?
+- **[56:56.87 – 56:59.29] [Người nói không xác định]:** Đúng rồi anh, nó báo luôn ấy anh.
+- **[56:59.29 – 57:00.89] [Người nói không xác định]:** Anh đặt tên là nó báo luôn- Báo luôn anh ạ.
+- **[57:00.89 – 57:02.25] [Người nói không xác định]:** Có, có tên là- À báo luôn ấy nhỉ.
+- **[57:02.25 – 57:03.15] [Người nói không xác định]:** Vâng.
+- **[57:03.15 – 57:05.19] [Người nói không xác định]:** Thôi cần bao lâu nó cũng sẽ báo luôn đúng không?
+- **[57:05.19 – 57:07.89] [Người nói không xác định]:** Vâng, nó không cho đặt trùng tên luôn anh.
+- **[57:07.89 – 57:09.19] [Người nói không xác định]:** À OK.
+- **[57:09.19 – 57:15.09] [Người nói không xác định]:** Tiện, tiện thì, à, em à, tiện, tiện thì lúc Trung đang thao tác thì Trung đặt luôn hai cái nó cùng tên đi.
+- **[57:15.09 – 57:16.95] [Người nói không xác định]:** Cho, cho anh em thử một cái em.
+- **[57:16.95 – 57:23.81] [Người nói không xác định]:** Cứ, cứ làm cái để-- ý như kiểu như là để nó ra cái lỗi ý, thì đấy mọi người có thể gọi là trực quan được luôn.
+- **[57:23.81 – 57:27.65] [Người nói không xác định]:** Ví dụ như là nó báo repair hoặc là nó phải báo một cái, cái, cái bị trùng tên gì đấy.
+- **[57:27.65 – 57:30.09] [Người nói không xác định]:** Đấy, bây giờ thằng kia em đặt là text box một rồi đúng không?
+- **[57:30.09 – 57:32.75] [Người nói không xác định]:** Bây giờ em đặt thằng này box hai, à, thằng này cũng box một nha.
+- **[57:32.75 – 57:33.27] [Người nói không xác định]:** Box một.
+- **[57:33.27 – 57:35.59] [Người nói không xác định]:** Ừm, ừ ok.
+- **[57:35.59 – 57:39.79] [Người nói không xác định]:** Đó, đấy, nó báo là cái thằng tt test một kìa nó đã được sử dụng rồi kìa.
+- **[57:39.79 – 57:40.59] [Người nói không xác định]:** Đó, xong.
+- **[57:40.59 – 57:44.27] [Người nói không xác định]:** May quá vẫn đúng.
+- **[57:44.27 – 57:46.15] [Người nói không xác định]:** May thế .
+- **[57:46.15 – 57:46.89] [Người nói không xác định]:** Nó lại chạy lại.
+- **[57:46.89 – 57:52.67] [Người nói không xác định]:** Cái name này, cái name này để, để, để, để nó hiện lên trên cái label của cái...
+- **[57:52.67 – 57:56.47] [Người nói không xác định]:** Không, label này bạn phải kéo thêm, bạn phải kéo thêm cái label nữa vào thì nó mới hiện thị lên trên đấy.
+- **[57:56.47 – 58:00.07] [Người nói không xác định]:** Ờ, cái name này là giống kiểu là cái, cái ID của nó ấy.
+- **[58:00.07 – 58:01.67] [Người nói không xác định]:** Anh cứ hiểu nó là cái ID ý.
+- **[58:01.67 – 58:04.49] [Người nói không xác định]:** Rồi, rồi, rồi em hiểu rồi.
+- **[58:04.49 – 58:06.53] [Người nói không xác định]:** Bấm phát xong là- Mình hỏi thêm một chút thôi.
+- **[58:06.53 – 58:12.43] [Người nói không xác định]:** Mỗi cái thằng kéo thả này nó sẽ có thêm một cái file code mà anh xả luôn vào cho mình đúng không?
+- **[58:12.43 – 58:14.47] [Người nói không xác định]:** Như kiểu nó sẽ gen ra cái đoạn- Đúng, đúng rồi.
+- **[58:14.47 – 58:15.31] [Người nói không xác định]:** Code đúng không?
+- **[58:15.31 – 58:19.57] [Người nói không xác định]:** Thế từ cái mã code đấy nó có gen được ra cái thằng giao diện này không?
+- **[58:19.57 – 58:20.21] [Người nói không xác định]:** Có.
+- **[58:20.21 – 58:21.61] [Người nói không xác định]:** Được đúng không?
+- **[58:21.61 – 58:24.81] [Người nói không xác định]:** Ý anh đang muốn hỏi là AI nó có vẽ được cho mình hay không đúng không?
+- **[58:24.81 – 58:27.83] [Người nói không xác định]:** À thì AI chắc chắn là nó chỉ viết code thôi.
+- **[58:27.83 – 58:32.29] [Người nói không xác định]:** Xong đến lúc các cô hỏi giao diện thôi mình có share được cái giao diện này lên không?
+- **[58:32.29 – 58:35.95] [Người nói không xác định]:** Được, AI nó vẫn kiểu là từ code nó vẫn ra được hình.
+- **[58:35.95 – 58:41.67] [Người nói không xác định]:** Thì ý em a, cái buổi này bọn em vẫn là hướng dẫn về các cái thao tác chủ.
+- **[58:41.67 – 58:44.79] [Người nói không xác định]:** Tại vì, tại vì thầy cô sẽ xem mấy cái thao tác này là chính thôi.
+- **[58:44.79 – 58:49.47] [Người nói không xác định]:** Đợt trước mình thi môn IT09 các cô có xem gì đâu.
+- **[58:49.47 – 58:53.01] [Người nói không xác định]:** Mình để cái AI code luôn thì copy vào là xong mà.
+- **[58:53.01 – 58:56.55] [Người nói không xác định]:** Tại vì à, cái môn đấy thì nó khác anh ạ.
+- **[58:56.55 – 59:01.65] [Người nói không xác định]:** Môn này là liên quan đến cái Winform thì thầy cô sẽ xem về cái đấy nhiều.
+- **[59:01.65 – 59:04.13] [Người nói không xác định]:** Phần text thì viết được dấu bạn ạ.
+- **[59:04.13 – 59:07.69] [Người nói không xác định]:** Phần text cái ô label kia thì bạn, phần text bạn vẫn viết được dấu ấy.
+- **[59:07.69 – 59:09.79] [Người nói không xác định]:** Nhưng không phải là- Cái này nó kết nối.
+- **[59:09.79 – 59:11.91] [Người nói không xác định]:** Ờ, phần name kia mới không được cái ấy thôi.
+- **[59:11.91 – 59:15.53] [Người nói không xác định]:** Mà bạn viết dấu phát nó báo lỗi luôn mà, cái phần dưới báo lỗi luôn mà.
+- **[59:15.53 – 59:24.45] [Người nói không xác định]:** Cái phần dưới này cũng, cái phần name này cũng có thể cái label cũng đổi tên được, đổi tên để cho à, có thể control.
+- **[59:24.45 – 59:25.01] [Người nói không xác định]:** Tương đương thôi.
+- **[59:25.01 – 59:28.27] [Người nói không xác định]:** Đó.
+- **[59:28.27 – 59:30.45] [Người nói không xác định]:** Còn gì nữa không nhở bạn chị ạ?
+- **[59:30.45 – 59:33.39] [Người nói không xác định]:** Đấy, bạn bấm double vào nó sẽ ra cái sự kiện của cái nút button đấy.
+- **[59:33.39 – 59:34.77] [Người nói không xác định]:** Bạn bấm vào đi.
+- **[59:34.77 – 59:35.79] [Người nói không xác định]:** Đấy.
+- **[59:35.79 – 59:37.25] [Người nói không xác định]:** Đó.
+- **[59:37.25 – 59:39.81] [Người nói không xác định]:** Nhưng bạn- Không, ở đây là không phải là button đâu.
+- **[59:39.81 – 59:40.59] [Người nói không xác định]:** Cái này của label.
+- **[59:40.59 – 59:41.27] [Người nói không xác định]:** Label, label.
+- **[59:41.27 – 59:42.43] [Người nói không xác định]:** Sự kiện của label.
+- **[59:42.43 – 59:45.37] [Người nói không xác định]:** Bạn quay lại cái design, click lại, double lại.
+- **[59:45.37 – 59:48.33] [Người nói không xác định]:** Đúng rồi, tên đấy, tên nó đấy.
+- **[59:48.33 – 59:50.53] [Người nói không xác định]:** À phần này xem nào, ví dụ như nào được nhỉ?
+- **[59:50.53 – 59:54.85] [Người nói không xác định]:** Bạn thử tìm, bạn thử gõ cái, cái, cái, cái, cái text box đi.
+- **[59:54.85 – 59:56.83] [Người nói không xác định]:** Text box đi.
+- **[59:56.83 – 59:59.47] [Người nói không xác định]:** Bạn thử xem là txt rồi xem nó hiện ra không.
+- **[59:59.47 – 01:00:01.69] [Người nói không xác định]:** Bạn gõ txt thử xem.
+- **[01:00:01.69 – 01:00:05.33] [Người nói không xác định]:** Đó, nó sẽ ra cái ô mà bạn vừa ấy.
+- **[01:00:05.33 – 01:00:06.73] [Người nói không xác định]:** Ừm, ừm.
+- **[01:00:06.73 – 01:00:08.71] [Người nói không xác định]:** Xong bạn kéo vào, xong bạn chọn thử một cái đi.
+- **[01:00:08.71 – 01:00:10.99] [Người nói không xác định]:** Bạn chọn đi.
+- **[01:00:10.99 – 01:00:13.71] [Người nói không xác định]:** Xong chấm đi.
+- **[01:00:13.71 – 01:00:16.65] [Người nói không xác định]:** Nó có thực hiện như là fill dữ liệu lên thì phải nếu mình nhớ không nhầm.
+- **[01:00:16.65 – 01:00:18.59] [Người nói không xác định]:** Lại lâu cũng không code nhiều lắm.
+- **[01:00:18.59 – 01:00:20.89] [Người nói không xác định]:** Có thể là set nữa đấy.
+- **[01:00:20.89 – 01:00:25.21] [Người nói không xác định]:** Kiểu set, set data value cho nó hay các thứ gì đấy.
+- **[01:00:25.21 – 01:00:28.85] [Người nói không xác định]:** Chữ S đi Trung ơi, chữ S.
+- **[01:00:28.85 – 01:00:30.91] [Người nói không xác định]:** Cái gì hả anh?
+- **[01:00:30.91 – 01:00:33.03] [Người nói không xác định]:** Chữ S đấy, đừng, đừng tìm cái này lâu lắm.
+- **[01:00:33.03 – 01:00:34.55] [Người nói không xác định]:** Thế à?
+- **[01:00:34.55 – 01:00:36.23] [Người nói không xác định]:** À đây đúng rồi còn chữ S không.
+- **[01:00:36.23 – 01:00:39.69] [Người nói không xác định]:** Không, anh nhấn chữ set thử xem nào.
+- **[01:00:39.69 – 01:00:43.65] [Người nói không xác định]:** Set, ờ ok.
+- **[01:00:43.65 – 01:00:45.87] [Người nói không xác định]:** Set text.
+- **[01:00:45.87 – 01:00:46.97] [Người nói không xác định]:** Ừ anh chọn reset text được.
+- **[01:00:46.97 – 01:00:47.41] [Người nói không xác định]:** Đấy.
+- **[01:00:47.41 – 01:00:49.57] [Người nói không xác định]:** Anh bấm Tab luôn được.
+- **[01:00:49.57 – 01:00:50.13] [Người nói không xác định]:** Tab, Tab.
+- **[01:00:50.13 – 01:00:52.51] [Người nói không xác định]:** Bấm Tab.
+- **[01:00:52.51 – 01:00:52.89] [Người nói không xác định]:** Đấy rồi.
+- **[01:00:52.89 – 01:00:54.75] [Người nói không xác định]:** Rồi anh chạy lại, anh chạy thử.
+- **[01:00:54.75 – 01:00:56.81] [Người nói không xác định]:** Ừ, chạy nhưng chưa lên, mình phải gán vào nữa, quên.
+- **[01:00:56.81 – 01:01:02.67] [Người nói không xác định]:** Thì bạn sẽ thấy khi mà anh bấm vào cái nút button đấy nó sẽ ăn cái sự kiện là anh sẽ reset cái ô đấy.
+- **[01:01:02.67 – 01:01:09.53] [Người nói không xác định]:** Như bên giao diện ấy, anh bấm sang bên giao diện ấy, khi mà anh bấm vào cái nút đấy, thì khi mà anh đang gõ, gõ linh tinh hay gì ở trên cái ô đấy thì nó sẽ reset lại.
+- **[01:01:09.53 – 01:01:11.19] [Người nói không xác định]:** Nó xóa hết dữ liệu ở ô đấy đi.
+- **[01:01:11.19 – 01:01:12.39] [Người nói không xác định]:** Kiểu như thế.
+- **[01:01:12.39 – 01:01:16.31] [Người nói không xác định]:** Thì nó tương tự như kiểu thêm, thêm mới, sửa xóa các kiểu nó cũng như thế.
+- **[01:01:16.31 – 01:01:18.23] [Người nói không xác định]:** Rồi.
+- **[01:01:18.23 – 01:01:25.27] [Người nói không xác định]:** Thế thì ví, ví dụ như là ở đây là mình để cái là set text này.
+- **[01:01:25.27 – 01:01:25.83] [Người nói không xác định]:** Đúng rồi.
+- **[01:01:25.83 – 01:01:34.57] [Người nói không xác định]:** Xong rồi mình đãaa thêm một cái sự kiện ở phần click này là
+- **[01:01:34.77 – 01:01:36.73] [Người nói không xác định]:** Sẽ reset của cái ô text này.
+- **[01:01:36.73 – 01:01:37.25] [Người nói không xác định]:** Đúng rồi.
+- **[01:01:37.25 – 01:01:40.51] [Người nói không xác định]:** Thì ví dụ là mình-- À, ô này, ô này là test một.
+- **[01:01:40.51 – 01:01:44.57] [Người nói không xác định]:** Thì ví dụ là mình đang có text ở trong này, mình bấm cái này nó sẽ để clear.
+- **[01:01:44.57 – 01:01:46.75] [Người nói không xác định]:** À, đúng rồi.
+- **[01:01:46.75 – 01:01:56.25] [Người nói không xác định]:** Ok, chắc là mình, chắc là, chắc là mình nghĩ là có thể là thi thì các thầy cô cũng sẽ yêu cầu một cái đấy nữa.
+- **[01:01:56.25 – 01:01:59.19] [Người nói không xác định]:** Vâng, nó có đấy.
+- **[01:01:59.19 – 01:02:09.27] [Người nói không xác định]:** Kiểu em bảo là thầy cô có thể yêu cầu, ờ, thêm tạo một cái màn hình mới chẳng hạn, rồi kéo thả các thứ vào đấy, rồi làm mấy cái sự kiện click, lủng gì đấy,
+- **[01:02:09.27 – 01:02:10.43] [Người nói không xác định]:** show data các thứ đấy.
+- **[01:02:10.43 – 01:02:12.91] [Người nói không xác định]:** Đúng.
+- **[01:02:12.91 – 01:02:17.61] [Người nói không xác định]:** Nhưng mà mình, mình, mình, mình cần, cái này cần phải code thêm cái gì nữa để, để, để mình...
+- **[01:02:17.61 – 01:02:26.29] [Người nói không xác định]:** Ờ, thường thì mấy cái code thì nó sẽ cơ bản là CRUD thì anh có thể xem lại những cái, cái màn khác ấy.
+- **[01:02:26.29 – 01:02:30.03] [Người nói không xác định]:** Thì anh copy, à, copy từ cái màn khác sang rồi anh sửa thôi.
+- **[01:02:30.03 – 01:02:33.45] [Người nói không xác định]:** Chứ không, không ai gõ, đi gõ tay như này lâu lắm.
+- **[01:02:33.45 – 01:02:39.31] [Người nói không xác định]:** Thế anh có con git, con git kia rồi anh bấm, anh comment là tự viết, nó code hết cho anh luôn đấy.
+- **[01:02:39.31 – 01:02:47.83] [Người nói không xác định]:** Không thì anh tích hợp vào cái codelod git ấy, thì nó code cho, sửa luôn.
+- **[01:02:47.83 – 01:02:51.85] [Người nói không xác định]:** Chủ yếu là thầy, thầy cô xem, à, xem cách mình thao tác giao diện như nào.
+- **[01:02:51.85 – 01:02:54.69] [Người nói không xác định]:** Ờ chứ code như này thì lâu lắm.
+- **[01:02:54.69 – 01:02:57.37] [Người nói không xác định]:** Ờ chứ, chứ nếu mà đi ấy lâu lắm.
+- **[01:02:57.37 – 01:03:03.79] [Người nói không xác định]:** Hoặc là bạn chỉ cho xem cái, cái chỗ show mà bảng ấy, bảng dữ liệu ấy.
+- **[01:03:03.79 – 01:03:04.55] [Người nói không xác định]:** À đúng rồi đấy.
+- **[01:03:04.55 – 01:03:06.07] [Người nói không xác định]:** Chưa, chưa chỉ cái đấy đúng không?
+- **[01:03:06.07 – 01:03:08.79] [Người nói không xác định]:** Đây, để bạn, để bạn ấy thao tác luôn.
+- **[01:03:08.79 – 01:03:10.31] [Người nói không xác định]:** Bạn sang lại cái phần design đi.
+- **[01:03:10.31 – 01:03:13.73] [Người nói không xác định]:** Design.
+- **[01:03:13.73 – 01:03:16.25] [Người nói không xác định]:** Ừ, phần bên giao diện ấy, phần giao diện bạn vừa tạo ấy.
+- **[01:03:16.25 – 01:03:17.57] [Người nói không xác định]:** Đây.
+- **[01:03:17.57 – 01:03:21.71] [Người nói không xác định]:** Ở đây nó, bạn tìm ở trên cái ô text-- Tool box ấy, thì nó một cái là Data grid.
+- **[01:03:21.71 – 01:03:23.07] [Người nói không xác định]:** Bạn ghim đi.
+- **[01:03:23.07 – 01:03:23.55] [Người nói không xác định]:** Data.
+- **[01:03:23.55 – 01:03:25.17] [Người nói không xác định]:** Đấy, nó ra Grid view ấy.
+- **[01:03:25.17 – 01:03:26.57] [Người nói không xác định]:** Bạn kéo vào nó, bạn kéo nó vào.
+- **[01:03:26.57 – 01:03:29.03] [Người nói không xác định]:** Đấy, nhả ra.
+- **[01:03:29.03 – 01:03:32.17] [Người nói không xác định]:** Nó có cái phần Show data source ấy, bạn chọn vào nó.
+- **[01:03:32.17 – 01:03:33.09] [Người nói không xác định]:** Chọn mũi tên.
+- **[01:03:33.09 – 01:03:36.77] [Người nói không xác định]:** Bạn, bạn vừa connect database rồi thì nó sẽ ở đấy, nó sẽ hiện.
+- **[01:03:36.77 – 01:03:38.51] [Người nói không xác định]:** Đấy, bạn chọn tiếp đi.
+- **[01:03:38.51 – 01:03:39.49] [Người nói không xác định]:** Mũi tên sổ.
+- **[01:03:39.49 – 01:03:40.43] [Người nói không xác định]:** Đấy, nó ra, ra đấy.
+- **[01:03:40.43 – 01:03:40.91] [Người nói không xác định]:** Tiếp đi.
+- **[01:03:40.91 – 01:03:43.33] [Người nói không xác định]:** Mũi tên kìa, bình tĩnh.
+- **[01:03:43.33 – 01:03:44.13] [Người nói không xác định]:** Bấm lại.
+- **[01:03:44.13 – 01:03:44.43] [Người nói không xác định]:** Nữa.
+- **[01:03:44.43 – 01:03:45.25] [Người nói không xác định]:** Nữa, nữa.
+- **[01:03:45.25 – 01:03:49.87] [Người nói không xác định]:** Đấy, nó sẽ ra thêm Table thông tin việc đấy.
+- **[01:03:49.87 – 01:03:51.09] [Người nói không xác định]:** Rồi OK.
+- **[01:03:51.09 – 01:03:54.73] [Người nói không xác định]:** Thì ở đây nó sẽ ra, hiện ra luôn tất cả các, các cột trong cái bảng đấy.
+- **[01:03:54.73 – 01:03:58.03] [Người nói không xác định]:** Thì, thì data lên luôn cho bạn chứ không cần phải code gì cả nữa.
+- **[01:03:58.03 – 01:04:00.63] [Người nói không xác định]:** Đây, cái phần này tiện lợi của nó.
+- **[01:04:00.63 – 01:04:05.71] [Người nói không xác định]:** Rồi bạn chạy lại, giờ nó sẽ-- À thì, cái này chưa ấy bạn, chưa nhấn vào cái thằng kia.
+- **[01:04:05.71 – 01:04:08.25] [Người nói không xác định]:** Thử, anh, anh, anh thử click đúp vào cái chỗ bảng đấy thử xem.
+- **[01:04:08.25 – 01:04:11.03] [Người nói không xác định]:** Nó có sự kiện để load cái, cái, cái này đấy.
+- **[01:04:11.03 – 01:04:13.77] [Người nói không xác định]:** Đấy, test load kìa.
+- **[01:04:13.77 – 01:04:16.67] [Người nói không xác định]:** Đây, nó có cái test một load, nó cái đấy.
+- **[01:04:16.67 – 01:04:20.53] [Người nói không xác định]:** Nó sẽ lấy hết thông tin trong cái bảng, ờ, table thông tin kia ra và nó fill hết lên trên đấy luôn.
+- **[01:04:20.53 – 01:04:21.99] [Người nói không xác định]:** Là mình không cần phải code thêm gì cả.
+- **[01:04:21.99 – 01:04:27.81] [Người nói không xác định]:** Và thầy cô nếu ví dụ mà bỏ lấy, lấy tất cả sản phẩm ở trong cái bảng này, bảng kia ra thì mình có thể làm như thế.
+- **[01:04:27.81 – 01:04:31.01] [Người nói không xác định]:** Ừm, nó tiện.
+- **[01:04:31.01 – 01:04:35.41] [Người nói không xác định]:** Tại bình thường là em code là phải code, fill từng thông tin một vào từng ô một ấy.
+- **[01:04:35.41 – 01:04:38.57] [Người nói không xác định]:** Bình thường là code fill từng thông tin một.
+- **[01:04:38.57 – 01:04:42.19] [Người nói không xác định]:** Nhưng mà giờ chỉ cần bấm thao tác như này là sẽ được.
+- **[01:04:42.19 – 01:04:46.65] [Người nói không xác định]:** Ừm, vâng.
+- **[01:04:46.65 – 01:04:56.73] [Người nói không xác định]:** Mà mình muốn hỏi thêm là coi như ví dụ như là nếu mà cái trường hợp mà, ờ, cô, cô yêu cầu là coi như là, ờ, tôi muốn tìm, à, anh thiết kế
+- **[01:04:56.73 – 01:05:00.41] [Người nói không xác định]:** một cái, cái menu là tìm, à, trên một cái bảng dữ liệu.
+- **[01:05:00.41 – 01:05:10.25] [Người nói không xác định]:** Thì, à, như thế thường là coi như cái bảng của mình là có thể là link, link đến tới hai hoặc là ba cái table.
+- **[01:05:10.25 – 01:05:13.83] [Người nói không xác định]:** Ờ, thì lúc đó là coi như là thường cái này thì có không?
+- **[01:05:13.83 – 01:05:15.35] [Người nói không xác định]:** Khó anh ạ.
+- **[01:05:15.35 – 01:05:17.21] [Người nói không xác định]:** Tại vì nếu mà làm như thế rất mất nhiều thời gian.
+- **[01:05:17.21 – 01:05:20.01] [Người nói không xác định]:** Em nghĩ thầy cô không có thời gian để chờ mình như thế đâu.
+- **[01:05:20.01 – 01:05:24.15] [Người nói không xác định]:** Cái đấy một thì anh có thể viết cái, cái view ở trong cái SQL hay sao.
+- **[01:05:24.15 – 01:05:31.87] [Người nói không xác định]:** Anh cũng kéo thả từ-- Anh chọn giống kiểu lúc nãy từ cái bảng kia ra xong anh chọn đến cái view mà anh tạo là được.
+- **[01:05:31.87 – 01:05:32.87] [Người nói không xác định]:** Kiểu kiểu vậy.
+- **[01:05:32.87 – 01:05:37.41] [Người nói không xác định]:** Mà cái đấy thì em nghĩ là nó-- Thầy cô từ trước đến giờ em chưa gặp bao giờ.
+- **[01:05:37.41 – 01:05:38.47] [Người nói không xác định]:** Tại vì nó mất thời gian lắm.
+- **[01:05:38.47 – 01:05:42.73] [Người nói không xác định]:** Có sửa được cái source của cái, data source của cái này không?
+- **[01:05:42.73 – 01:05:45.45] [Người nói không xác định]:** Trỏ nó sang cái view hoặc là cái table khác được không?
+- **[01:05:45.45 – 01:05:46.35] [Người nói không xác định]:** Được anh.
+- **[01:05:46.35 – 01:05:47.65] [Người nói không xác định]:** Hình như được ấy.
+- **[01:05:47.65 – 01:05:51.31] [Người nói không xác định]:** Hoặc sửa bên code cũng được.
+- **[01:05:51.31 – 01:05:54.49] [Người nói không xác định]:** Thay vì gọi là mình select ra cái bảng kia, mình có thể chọn ra bảng khác luôn.
+- **[01:05:54.49 – 01:05:56.43] [Người nói không xác định]:** Nó có ở phía dưới đấy.
+- **[01:05:56.43 – 01:05:59.87] [Người nói không xác định]:** Đấy, đấy, có table thông tin ấy, ở dòng ba ba ấy, ở cuối ấy.
+- **[01:05:59.87 – 01:06:04.31] [Người nói không xác định]:** Không nhưng mà ở phía thao tác ở trên giao diện nó không có đấy.
+- **[01:06:04.31 – 01:06:05.57] [Người nói không xác định]:** Nó có đoạn sửa ấy.
+- **[01:06:05.57 – 01:06:08.19] [Người nói không xác định]:** Trong property anh kéo xuống nó có cái đoạn source ấy.
+- **[01:06:08.19 – 01:06:12.21] [Người nói không xác định]:** Anh kéo từ từ.
+- **[01:06:12.21 – 01:06:13.35] [Người nói không xác định]:** Đây, đây, đây, đây, đây source.
+- **[01:06:13.35 – 01:06:14.41] [Người nói không xác định]:** Đây đấy, chỗ đấy.
+- **[01:06:14.41 – 01:06:16.01] [Người nói không xác định]:** Thế anh có thể chọn lại cái khác.
+- **[01:06:16.01 – 01:06:18.33] [Người nói không xác định]:** Tức là mình tạo thêm một cái view gì đấy chẳng hạn.
+- **[01:06:18.33 – 01:06:19.01] [Người nói không xác định]:** Vâng.
+- **[01:06:19.01 – 01:06:21.17] [Người nói không xác định]:** View thì mình view view như nào là do mình.
+- **[01:06:21.17 – 01:06:22.95] [Người nói không xác định]:** Mình chỉ cần nó hiện ở đây đúng không?
+- **[01:06:22.95 – 01:06:24.61] [Người nói không xác định]:** Vâng, để chọn nó.
+- **[01:06:24.61 – 01:06:25.83] [Người nói không xác định]:** Ok, ok, ok.
+- **[01:06:25.83 – 01:06:27.15] [Người nói không xác định]:** Ok.
+- **[01:06:27.15 – 01:06:32.95] [Người nói không xác định]:** Rồi còn cái gì nữa nhở?
+- **[01:06:32.95 – 01:06:40.35] [Người nói không xác định]:** Nhưng, nhưng mà để, để mà, để mà chạy được cái này ý thì phải đủ cả các cái thư viện này này à?
+- **[01:06:40.35 – 01:06:40.91] [Người nói không xác định]:** Đúng không?
+- **[01:06:40.91 – 01:06:41.15] [Người nói không xác định]:** Vâng.
+- **[01:06:41.15 – 01:06:46.09] [Người nói không xác định]:** Tại vì, tại vì cái, cái, cái project này nó đã tích hợp vào rồi ý.
+- **[01:06:46.09 – 01:06:51.63] [Người nói không xác định]:** Nó đã tích hợp cái thư viện rồi nên là bây giờ nếu mà không có thì nó sẽ báo lỗi, không chạy được.
+- **[01:06:51.63 – 01:06:52.47] [Người nói không xác định]:** Ừm.
+- **[01:06:52.47 – 01:07:00.15] [Người nói không xác định]:** Thế thì mình nghĩ, mình, mình nghĩ là bạn, ờ, có gì bạn sửa lại cái file đấy xong rồi bạn gửi lên cho các nhóm ấy.
+- **[01:07:00.15 – 01:07:05.53] [Người nói không xác định]:** Xong rồi là nếu mà có thể, có thể là gần thi bạn sắp xếp một buổi nữa chẳng hạn.
+- **[01:07:05.53 – 01:07:12.35] [Người nói không xác định]:** Vâng em, nếu mà ai cứ chọn ít nhất là phải trước lúc thi bọn em phải hỗ trợ mọi người phải chạy được bài trước đã.
+- **[01:07:12.35 – 01:07:18.41] [Người nói không xác định]:** Không thì Ok.
+- **[01:07:18.41 – 01:07:19.59] [Người nói không xác định]:** Chạy được bài là được ba điểm nhỉ?
+- **[01:07:19.59 – 01:07:21.13] [Người nói không xác định]:** Năm điểm rồi anh.
+- **[01:07:21.13 – 01:07:21.63] [Người nói không xác định]:** Vâng.
+- **[01:07:21.63 – 01:07:25.59] [Người nói không xác định]:** Không, chạy được bài nó vẫn nhiều một phần đấy anh.
+- **[01:07:25.59 – 01:07:29.13] [Người nói không xác định]:** Đấy là chạy được bài nhưng mà không hiểu bài thì cũng dở đấy.
+- **[01:07:29.13 – 01:07:32.85] [Người nói không xác định]:** Chạy bài ít nhất thì mình cũng lên show, show các thứ được.
+- **[01:07:32.85 – 01:07:35.89] [Người nói không xác định]:** Thầy cô hỏi mấy phần thì mình cũng trả lời được là được.
+- **[01:07:35.89 – 01:07:42.51] [Người nói không xác định]:** Hỏi những kiểu mấy cái cơ bản em chạy như nào rồi là cái, cái, cái nút này kéo như nào, thao tác như nào ấy.
+- **[01:07:42.51 – 01:07:43.21] [Người nói không xác định]:** Kiểu kiểu thế.
+- **[01:07:43.21 – 01:07:50.44] [Người nói không xác định]:** Rồi tạm thời em hết câu hỏi nên có thể em dừng lại để cho các anh chị khác hỏi nhé.
+- **[01:07:50.44 – 01:07:59.34] [Người nói không xác định]:** Kê-- chắc là buổi này em đang sợ là không, a, không có nhiều người hỏi tại vì hầu hết mọi người chưa, chưa cài cắm được ấy.
+- **[01:07:59.34 – 01:08:01.66] [Người nói không xác định]:** Chắc là để bọn em sửa lại- Đúng rồi, đúng rồi, đúng rồi.
+- **[01:08:01.66 – 01:08:04.22] [Người nói không xác định]:** Buổi hôm qua mình tham gia mình cũng nghe xong rồi mình có biết gì đâu.
+- **[01:08:04.22 – 01:08:05.68] [Người nói không xác định]:** Nghe chứ tay này chưa có tay kia.
+- **[01:08:05.68 – 01:08:08.54] [Người nói không xác định]:** Hôm nay mình cài cắm tí mình load lên thì có cái để hỏi.
+- **[01:08:08.54 – 01:08:11.36] [Người nói không xác định]:** Quả thật mình thao tác thì mới ấy được, mới ngẫm ra được.
+- **[01:08:11.36 – 01:08:13.60] [Người nói không xác định]:** Đúng rồi, mình, mình tự thao tác cơ.
+- **[01:08:13.60 – 01:08:21.26] [Người nói không xác định]:** Kiểu là chắc là để bọn em, a, sau buổi này bọn em gửi lại file cài của cái report kia cho nó chuẩn chuẩn tí.
+- **[01:08:21.26 – 01:08:24.46] [Người nói không xác định]:** Tại vì- Với, với, với cả thằng vi, vi, visual Studio nữa anh ơi.
+- **[01:08:24.46 – 01:08:26.10] [Người nói không xác định]:** Vâng, cả cái visual.
+- **[01:08:26.10 – 01:08:29.86] [Người nói không xác định]:** Cái visual thì nó hết hạn, cái, cái cũ thì nó hết hạn mất rồi.
+- **[01:08:29.86 – 01:08:31.90] [Người nói không xác định]:** Để em gửi lại cái bản khác.
+- **[01:08:31.90 – 01:08:32.60] [Người nói không xác định]:** Bản...
+- **[01:08:32.60 – 01:08:42.38] [Người nói không xác định]:** Oke, còn mọi người còn thắc mắc cái gì về cái, mấy cái chỗ tiêu chí hay là cái làm sao qua môn các thứ, mấy cái cơ bản nhất ấy.
+- **[01:08:42.38 – 01:08:44.88] [Người nói không xác định]:** Mọi người còn có đoạn chỗ nào thắc mắc.
+- **[01:08:44.88 – 01:08:51.38] [Người nói không xác định]:** Còn về cài đặt hay là các thứ thì chắc là bọn em hỗ trợ sau cho người.
+- **[01:08:51.38 – 01:08:54.78] [Người nói không xác định]:** Nếu mà kiểu là mọi người khó quá không cài được thì bọn em team view vào.
+- **[01:08:54.78 – 01:09:02.06] [Người nói không xác định]:** Còn ai mà máy Mac hay Linux các thứ thì chắc cũng phải mượn, cố gắng mượn cái Win đấy.
+- **[01:09:02.06 – 01:09:12.06] [Người nói không xác định]:** Tại vì sợ là có thể là Linux hoặc là cái Mac thì có thể là cài máy ảo nhưng mà em vẫn đang lo, lo ngại đoạn máy ảo có thể nó trục trặc các thứ
+- **[01:09:12.06 – 01:09:12.06] [Người nói không xác định]:** ấy.
+- **[01:09:12.06 – 01:09:22.40] [Người nói không xác định]:** Tại vì môi trường nó không, nó không phải là cái chính thống ấy, nên cũng đang hơi sợ, lo, lo ngại về vấn đề ấy và cũng chưa biết được thầy
+- **[01:09:22.40 – 01:09:23.68] [Người nói không xác định]:** cô có chấp nhận hay không ấy.
+- **[01:09:23.68 – 01:09:29.56] [Người nói không xác định]:** Đấy thì mọi người cố gắng là chuẩn bị trước cái, cái phần đấy trước đã.
+- **[01:09:29.56 – 01:09:36.76] [Người nói không xác định]:** Các bạn có tổng hợp được kiểu những câu hỏi thường hỏi hay là những cái đề thi hay thi?
+- **[01:09:36.76 – 01:09:43.92] [Người nói không xác định]:** Không đề thì nó sẽ tùy thuộc vào từng, từng, từng- Đáo viên ...từng thầy cô và từng nhóm ấy anh.
+- **[01:09:43.92 – 01:09:47.96] [Người nói không xác định]:** Thì em chỉ tổng hợp lại những cái, các cái phần mà thầy cô có thể yêu cầu ấy.
+- **[01:09:47.96 – 01:09:50.46] [Người nói không xác định]:** Như kiểu ở trong cái chỗ bản đăng sau này.
+- **[01:09:50.46 – 01:09:53.18] [Người nói không xác định]:** Đấy kiểu, kiểu, kiểu như thế.
+- **[01:09:53.18 – 01:10:01.30] [Người nói không xác định]:** Chứ không, không có những kiểu là mấy cái như kiểu là câu hỏi giống kiểu mấy cái môn trước ấy anh.
+- **[01:10:01.30 – 01:10:04.64] [Người nói không xác định]:** Nó không có các cái câu hỏi mà cố định đâu.
+- **[01:10:04.64 – 01:10:15.34] [Người nói không xác định]:** Mọi người cứ chạy được bài là gọi, biết
+- **[01:10:15.34 – 01:10:20.98] [Người nói không xác định]:** cách chạy, biết cách chạy bài, thao-- biết cách thao tác các thứ ổn ổn là ok.
+- **[01:10:20.98 – 01:10:31.12] [Người nói không xác định]:** Còn đâu mà mọi người mà vừa mới vào mà thầy cô bảo là cho đề hay các thứ mà đang kiểu thao tác lóng ngóng là thầy cô biết, biết ngay là kiểu mình không, không biết gì rồi,
+- **[01:10:31.14 – 01:10:32.72] [Người nói không xác định]:** thầy cô cũng khó chịu.
+- **[01:10:32.72 – 01:10:42.80] [Người nói không xác định]:** Có thể là lấy như kiểu là đợt trước có mấy anh chị mà kiểu cái môn SQL hay là môn code gì đấy mà bật cái Firefox lên để
+- **[01:10:42.80 – 01:10:45.74] [Người nói không xác định]:** code thì cũng chịu thôi, bị thầy cô đuổi luôn là đúng rồi.
+- **[01:10:45.74 – 01:10:55.62] [Người nói không xác định]:** Ờ, thì em, em nghĩ là thế thì mọi người ít nhất là phải, à, chuẩn bị được, à, bộ đồ nghề này, các thứ đấy rồi sau lên trước.
+- **[01:10:55.62 – 01:11:02.64] [Người nói không xác định]:** Mà nói chung là trước khi vào phòng thi mọi người chuẩn bị sẵn sàng, ờ, có thể là chạy trước đi chẳng hạn, chạy trước để cho nó lên đi.
+- **[01:11:02.64 – 01:11:11.40] [Người nói không xác định]:** Để tránh cái trường hợp mà vào đến lúc mình vào mình mới bắt đầu chạy ấy, thì có thể là nó phát sinh cái gì đấy, không may, may rủi gì đấy.
+- **[01:11:11.40 – 01:11:16.56] [Người nói không xác định]:** Thực ra mấy cái phần này nó cũng, ờ, nhiều lúc nó bị dở chứng lắm.
+- **[01:11:16.56 – 01:11:23.84] [Người nói không xác định]:** Như kiểu là có-- đợt trước có nhóm gì đấy mà làm cái giống kiểu là, ờ, liên quan đến dữ liệu thôi.
+- **[01:11:23.84 – 01:11:27.72] [Người nói không xác định]:** Sau đến, a, muốn test và làm thử cái Big data.
+- **[01:11:27.72 – 01:11:31.06] [Người nói không xác định]:** Kiểu đầu tiên hôm nay test thử các thứ, các thứ ngon hết rồi.
+- **[01:11:31.06 – 01:11:39.02] [Người nói không xác định]:** Tối thì mấy anh chị nghịch quả Big data phát đến sáng mai database sập luôn tại vì, à, data nhiều quá.
+- **[01:11:39.02 – 01:11:45.08] [Người nói không xác định]:** Thế thôi, là phải xin thầy thêm, a, để demo buổi sau kiểu vậy.
+- **[01:11:45.08 – 01:11:50.24] [Người nói không xác định]:** Mọi người cố gắng là test trước, a, buổi thi lại
+- **[01:11:54.93 – 01:11:57.65] [Người nói không xác định]:** OK, còn, à, ai có câu hỏi gì nữa không nhỉ?
+- **[01:11:57.65 – 01:12:04.63] [Người nói không xác định]:** Em quý đây cho anh hỏi cái.
+- **[01:12:04.63 – 01:12:07.15] [Người nói không xác định]:** Ờ, vâng anh hỏi đi ạ.
+- **[01:12:07.15 – 01:12:11.29] [Người nói không xác định]:** Ờ, cái này có cần phải dùng bản Pro không hay là dùng bản thường cũng được?
+- **[01:12:11.29 – 01:12:13.35] [Người nói không xác định]:** À dùng bản thường cũng được anh ạ.
+- **[01:12:13.35 – 01:12:14.89] [Người nói không xác định]:** Tí em gửi lại bản thường cho.
+- **[01:12:14.89 – 01:12:18.87] [Người nói không xác định]:** Thế cài rồi thì- Ờ.
+- **[01:12:18.87 – 01:12:19.35] [Người nói không xác định]:** Gỡ thì cài lại.
+- **[01:12:19.35 – 01:12:21.45] [Người nói không xác định]:** Vâng gỡ tí xong cài lại.
+- **[01:12:21.45 – 01:12:27.87] [Người nói không xác định]:** Tại vì bản Pro nó sợ không, không có-- tại vì không có license nó dùng mỗi tháng một tháng thôi anh.
+- **[01:12:27.87 – 01:12:29.57] [Người nói không xác định]:** Hình như là thế, một tháng hay sao ấy.
+- **[01:12:29.57 – 01:12:30.41] [Người nói không xác định]:** OK, cảm ơn.
+- **[01:12:30.41 – 01:12:38.91] [Người nói không xác định]:** Như thế là cài cái gì cũng được, miễn sao nếu như mà trong trường hợp mà nó có thể tích hợp được cái thằng Crystal Report mà nó không bị lỗi thì cứ dùng thôi.
+- **[01:12:38.91 – 01:12:48.99] [Người nói không xác định]:** Vâng, à, thôi thì, à, tại vì, à, em đang sợ là cái, a, bản Pro thì đến lúc mà-- bây giờ nó có thể ngon, bây giờ chạy được, đến lúc thi nó hết
+- **[01:12:48.99 – 01:12:50.45] [Người nói không xác định]:** hạn mất thì anh chị không biết ấy.
+- **[01:12:50.45 – 01:12:52.25] [Người nói không xác định]:** Đúng rồi, cũng nghe cũng hợp lý đấy anh ạ.
+- **[01:12:52.25 – 01:12:53.07] [Người nói không xác định]:** Hợp lý đấy, hợp lý.
+- **[01:12:53.07 – 01:12:54.01] [Người nói không xác định]:** Xem xem thôi.
+- **[01:12:54.01 – 01:12:55.43] [Người nói không xác định]:** Chẳng có đâu.
+- **[01:12:55.43 – 01:13:04.03] [Người nói không xác định]:** Nhiều người không biết thật mà, nhiều người không- Thực ra là nói chung là, là, là, ừm, anh, anh thì anh cũng đã nói khá là nhiều cùng với tất cả mọi người rồi.
+- **[01:13:04.03 – 01:13:14.09] [Người nói không xác định]:** Tức là trước khi mà cái thời điểm mà diễn ra cái buổi thi á, từ một đến hai hôm mà mọi người cứ phải mở ra mà kiểm tra lại mọi thứ đi, rồi kể cả
+- **[01:13:14.09 – 01:13:24.11] [Người nói không xác định]:** là mở sẵn cái gì lên cũng được hoặc là test trước cái gì đấy một hai lần cho nó trơn tru đi chứ mọi người đừng để đến cái thời điểm mà bắt đầu vào phòng thi rồi mới bắt đầu mở cái này cái nọ
+- **[01:13:24.11 – 01:13:28.77] [Người nói không xác định]:** cái lọ cái chai là, là, là bốc đấy, đến lúc đấy rồi không kịp xử lý đâu.
+- **[01:13:28.77 – 01:13:33.73] [Người nói không xác định]:** À, anh Toàn ơi, anh phải cài cái bản, à, 2022 em gửi anh ạ.
+- **[01:13:33.73 – 01:13:36.71] [Người nói không xác định]:** Còn bản 2026 là không, không dùng được đâu nhé.
+- **[01:13:36.71 – 01:13:39.27] [Người nói không xác định]:** Tại vì nó không, không, à, không tương thích.
+- **[01:13:39.27 – 01:13:42.43] [Người nói không xác định]:** Nó, nó chạy- Test cái bản 2026 rồi mà anh đã bảo rồi mà.
+- **[01:13:42.43 – 01:13:47.49] [Người nói không xác định]:** Bản 2026 chạy, chạy được code nhưng mà không xây-- hình như không xây dựng được cái, ờ, thằng Crystal Report.
+- **[01:13:47.49 – 01:13:55.07] [Người nói không xác định]:** Đúng rồi, bản 2026 nó chưa hỗ trợ cái- Nó không-- Crystal Report nó không lên, nó không chạy được, nó không xuất ra được báo cáo đâu.
+- **[01:13:55.07 – 01:13:57.69] [Người nói không xác định]:** Chạy- Không phải là nó không chạy được nhá.
+- **[01:13:57.69 – 01:14:00.45] [Người nói không xác định]:** Nó-- tức là, ừm, mọi người hiểu đơn giản như này nhé.
+- **[01:14:00.45 – 01:14:05.27] [Người nói không xác định]:** Cái thằng Visual Studio, à, cái thằng, thằng, thằng, thằng, ờ, ui mẹ, tự dưng mình cứ lỡ mồm.
+- **[01:14:05.27 – 01:14:12.91] [Người nói không xác định]:** Cái thằng Visual Studio ấy, bản 2022 và bản 2026 Professional hay là Community á, nó không quan trọng.
+- **[01:14:12.91 – 01:14:14.23] [Người nói không xác định]:** OK chưa?
+- **[01:14:14.23 – 01:14:19.11] [Người nói không xác định]:** Nó không quan trọng, nó vẫn chạy được code, nó vẫn chạy được cái này cái nọ cái lọ cái chai, mọi người vẫn ra test được.
+- **[01:14:19.11 – 01:14:25.55] [Người nói không xác định]:** Tuy nhiên thì bởi vì là trong cái này nó có thêm một cái yêu cầu là mọi người sẽ phải biết làm việc với cả thằng Crystal Report nữa.
+- **[01:14:25.55 – 01:14:34.11] [Người nói không xác định]:** Mà thằng Crystal Report nó rất là củ chuối, là không phải thằng nào nó cũng tương thích, cũng không phải thằng nào nó cũng có thể xây dựng nên được cái, cái, cái kiểu báo cáo.
+- **[01:14:34.11 – 01:14:43.09] [Người nói không xác định]:** Vậy thì lý do tại sao mà tự dưng một bản setup khi mà, mà gửi ấy, nó lại vừa có Crystal Report vừa có thằng Visual Studio 2022 Professional ấy?
+- **[01:14:43.09 – 01:14:44.75] [Người nói không xác định]:** Bởi vì là các bạn ấy đã test rồi.
+- **[01:14:44.75 – 01:14:49.87] [Người nói không xác định]:** Nếu như mọi người muốn sử dụng thằng khác thì OK thoải mái nha, không có một vấn đề gì cả.
+- **[01:14:49.87 – 01:14:58.41] [Người nói không xác định]:** Miễn sao cố gắng mà test ra được cái thằng Crystal Report ấy, xây dựng ra được bản báo cáo và xuất ra được một cái bản báo cáo đẹp quá rồi còn gì nữa.
+- **[01:14:58.41 – 01:15:08.31] [Người nói không xác định]:** Các ông nhắn lên một câu ông bảo: "Ê tôi vừa mới test quả này cái tôi thấy thằng 2026 chạy được, tôi ra được cái bản báo cáo tôi cho anh em mượn cái thằng Crystal Report này anh em test thử cái".
+- **[01:15:08.31 – 01:15:10.91] [Người nói không xác định]:** Thế nó lại còn, nó lại còn hay nữa cơ.
+- **[01:15:10.91 – 01:15:15.89] [Người nói không xác định]:** Ơ nói chung là, ừm, nó không, không, không, không phải là cái bài toán đâu anh em thích test như nào test.
+- **[01:15:15.89 – 01:15:17.75] [Người nói không xác định]:** Chưa thi ăn chứ lo.
+- **[01:15:17.75 – 01:15:23.85] [Người nói không xác định]:** Mình hỏi cái thằng, thằng Crystal Report à?
+- **[01:15:23.85 – 01:15:24.97] [Người nói không xác định]:** Thằng đấy nó có phải là một open source không?
+- **[01:15:24.97 – 01:15:26.59] [Người nói không xác định]:** À, anh, anh Trọng có trong này không nhỉ?
+- **[01:15:26.59 – 01:15:29.19] [Người nói không xác định]:** Để bảo anh Trọng share, share màn hình cái.
+- **[01:15:29.19 – 01:15:29.63] [Người nói không xác định]:** Alo, alo.
+- **[01:15:29.63 – 01:15:32.19] [Người nói không xác định]:** Vâng anh hỏi lại, anh nói lại, em, em bị nghe rồi.
+- **[01:15:32.19 – 01:15:36.07] [Người nói không xác định]:** Cái thằng, à, Crystal Report này nó có phải là một open source không?
+- **[01:15:36.07 – 01:15:38.17] [Người nói không xác định]:** Open source à?
+- **[01:15:38.17 – 01:15:39.99] [Người nói không xác định]:** Thằng đấy là thằng mất phí cơ, mới phải.
+- **[01:15:39.99 – 01:15:42.87] [Người nói không xác định]:** Nó, nó, nó open source trên GitHub hay gì không?
+- **[01:15:42.87 – 01:15:51.53] [Người nói không xác định]:** Dạ không, cái thằng Crystal Report này nó là một cái, ờ, nó, nó là một cái thằng app, nó-- đại ý là nền tảng thì là nó khá giống như kiểu thằng Windows á.
+- **[01:15:51.53 – 01:15:55.21] [Người nói không xác định]:** Tức là nó là một cái app, a, app đóng kín chứ nó lại không phải là open source.
+- **[01:15:55.21 – 01:16:00.59] [Người nói không xác định]:** Nó cũng không phải là, là, là, là, à, như kiểu nền Linux hoặc là ấy gì để mình phát triển ra được đâu ạ.
+- **[01:16:00.59 – 01:16:02.41] [Người nói không xác định]:** À OK, OK.
+- **[01:16:02.41 – 01:16:04.67] [Người nói không xác định]:** Còn anh muốn kiểu mua bản mới thì anh có thể mua.
+- **[01:16:04.67 – 01:16:08.29] [Người nói không xác định]:** Mất, mất tiền anh ạ, bản mất tiền thì mới mua mới tích hợp với bản 2026 kia.
+- **[01:16:08.29 – 01:16:09.93] [Người nói không xác định]:** Nó có rất nhiều bản.
+- **[01:16:09.93 – 01:16:12.39] [Người nói không xác định]:** Nên là tìm hiểu mấy bản 2026 thì anh...
+- **[01:16:12.39 – 01:16:14.99] [Người nói không xác định]:** Vâng, đi thi mỗi buổi thôi mất tiền làm gì đâu.
+- **[01:16:14.99 – 01:16:23.83] [Người nói không xác định]:** Thì, à, ví dụ như là giả sử như là Quân cũng chia sẻ với cả mọi người là em đã từng làm việc cùng cả các cái bản-- phiên bản Crystal Report rồi chứ không phải là không.
+- **[01:16:23.83 – 01:16:33.25] [Người nói không xác định]:** Tức là đại ý là kiểu, à, bên phía đối tác á, họ phát triển ra các cái phần mềm core của công ty chứng khoán á, thường là họ sẽ, họ sẽ-- tức là họ sẽ đưa ra cho các công ty chứng khoán là gì?
+- **[01:16:33.25 – 01:16:39.67] [Người nói không xác định]:** Là bây giờ là tôi sẽ cho các bạn là xuất ra những cái bản báo cáo, báo cáo ngày, báo cáo tháng, báo cáo năm, rồi là báo cáo giao dịch vân vân và vân vân.
+- **[01:16:39.67 – 01:16:41.71] [Người nói không xác định]:** Thì, thì có nghĩa là gì ạ?
+- **[01:16:41.71 – 01:16:44.67] [Người nói không xác định]:** Có nghĩa là họ-- bên nhà cung cấp là họ cung cấp.
+- **[01:16:44.67 – 01:16:53.83] [Người nói không xác định]:** Tuy nhiên cũng nói luôn cùng cả mọi người nhé, mặc dù nó là một nhà cung cấp to, nó là kiểu như gọi là cái, á, gọi là gì, nó đi cung cấp solution cho các công ty khác đúng không ạ?
+- **[01:16:53.83 – 01:16:56.43] [Người nói không xác định]:** Nhưng nó vẫn dùng crack.
+- **[01:16:56.43 – 01:17:00.57] [Người nói không xác định]:** Nó dùng crack luôn ạ, chứ không phải là nó bán key nữa luôn cơ.
+- **[01:17:00.57 – 01:17:10.89] [Người nói không xác định]:** Tức là đến, đến dạng, đến, đến mấy cái thằng mà gọi là, là, là, là công ty tiền tỷ, ngàn tỷ nó còn, còn, còn, còn crack nữa thì thôi anh em cứ free hoặc là
+- **[01:17:10.89 – 01:17:12.71] [Người nói không xác định]:** kiếm được cái key nào đấy thì dùng thôi.
+- **[01:17:12.71 – 01:17:16.05] [Người nói không xác định]:** Ai ấy, thì thôi mấy, mấy triệu, mấy triệu thôi.
+- **[01:17:16.05 – 01:17:26.13] [Người nói không xác định]:** Anh làm việc ở bên F, FSS suốt, ừm, à, ngày nó đổi đến chục bản Crystal Report
+- **[01:17:26.13 – 01:17:30.63] [Người nói không xác định]:** xong rồi thì nó bảo là: "Ê có cái key này anh dùng đi, bằng nhau".
+- **[01:17:30.63 – 01:17:36.79] [Người nói không xác định]:** Vâng anh em có còn câu hỏi gì không ạ?
+- **[01:17:36.79 – 01:17:44.77] [Người nói không xác định]:** Cái quan trọng nhất là cái đội mà chúng ta chuẩn bị thi nhé, mọi người cố gắng mà có những cái câu hỏi gì hoặc là có những cái băn khoăn, thắc mắc gì thì mọi người cứ hỏi nhiệt tình nhé.
+- **[01:17:44.77 – 01:17:54.89] [Người nói không xác định]:** Thế còn mấy anh em mà, mà chúng ta chưa thi á, mọi người còn có thời gian để mà chúng ta test, nghiệm thu, nghiệm thử hoặc là pen test hoặc là vân vân a, b, c, x, z
+- **[01:17:54.89 – 01:17:58.11] [Người nói không xác định]:** thì mọi người, ừm, mọi người cố gắng túc tắc thời gian một chút.
+- **[01:17:58.11 – 01:18:06.68] [Người nói không xác định]:** Còn trọng tâm là những cái anh em mà đợt tới chúng ta chuẩn bị thi ạ, mọi người có câu hỏi gì, có những cái gì thì mọi người cố gắng là cứ Cứ hỏi đi ạ.
+- **[01:18:06.68 – 01:18:13.02] [Người nói không xác định]:** Mình, ừm, mình, mình, mình, mình ấy mà, mình là nhà đầu tư mà.
+- **[01:18:13.02 – 01:18:16.50] [Người nói không xác định]:** Khoẻ mạnh đi mọi người.
+- **[01:18:16.50 – 01:18:26.50] [Người nói không xác định]:** Anh em hỏi cái gì hỏi đi, anh em hỏi nhiệt tình lên cho xong- À, anh hỏi thêm là coi như, ừm, anh hỏi thêm là coi như ví dụ như đây là bài không
+- **[01:18:26.50 – 01:18:34.90] [Người nói không xác định]:** chín rồi, nhưng mà bài không mười á thì coi như đi kỹ hơn về cái phần hình như là SQL, ừm, là hắn yêu cầu nhiều hơn không?
+- **[01:18:34.90 – 01:18:37.70] [Người nói không xác định]:** Vì cái anh đọc là thấy anh cũng hơi chóng mặt rồi.
+- **[01:18:37.70 – 01:18:43.86] [Người nói không xác định]:** À, cái bài không mười em, thôi đây em giải thích luôn hộ, à, các bạn đấy luôn.
+- **[01:18:43.86 – 01:18:46.38] [Người nói không xác định]:** Đằng nào em cũng pass qua cửa cái bài không mười rồi ạ.
+- **[01:18:46.38 – 01:18:49.46] [Người nói không xác định]:** Cái bài IT không mười là cái bài cơ sở dữ liệu đúng không anh?
+- **[01:18:49.46 – 01:18:57.88] [Người nói không xác định]:** Thì là đầu tiên là em đã chạy code rồi và anh, anh, anh có nhận được cái file ôn thi vấn đáp không ạ?
+- **[01:18:57.88 – 01:19:02.42] [Người nói không xác định]:** Ở trong đấy anh đã có cái file ôn thi vấn đáp đúng không anh Trung?
+- **[01:19:02.42 – 01:19:03.42] [Người nói không xác định]:** Có thấy.
+- **[01:19:03.42 – 01:19:05.54] [Người nói không xác định]:** Dạ vâng, thì nó...
+- **[01:19:05.54 – 01:19:11.12] [Người nói không xác định]:** Nhưng mà có thấy nhưng mà Dạ vâng, đây thì, thì em sharing màn hình nhé.
+- **[01:19:11.12 – 01:19:18.20] [Người nói không xác định]:** Em test cái thằng đấy nó khá là nhiều, mặc dù là em, à, hình như đợt tới, ờ, đúng rồi, đợt tới, đợt, đợt, đợt, đợt tới đúng mình thi.
+- **[01:19:18.20 – 01:19:24.92] [Người nói không xác định]:** Em, em cũng nghịch cái thằng đấy nó khá là nhiều ấy, bởi vì là đợt tới thì em cũng thi, em chuẩn bị thi nó.
+- **[01:19:24.92 – 01:19:28.78] [Người nói không xác định]:** Ờ, đây cho em, à, Quân sharing màn hình nhé.
+- **[01:19:28.78 – 01:19:34.28] [Người nói không xác định]:** Alright, mọi người, chắc là mọi người đã nhìn thấy màn hình của Quân rồi đúng không?
+- **[01:19:34.28 – 01:19:38.56] [Người nói không xác định]:** Đây, cái thằng IT, ơ, đây, IT không mười đây.
+- **[01:19:38.56 – 01:19:44.58] [Người nói không xác định]:** IT không mười này thì là về, về cái file này thì chắc là, chắc, chắc là Quân sẽ không nói lại nữa nhé.
+- **[01:19:44.58 – 01:19:54.66] [Người nói không xác định]:** Bởi vì là thứ nhất là chúng ta có một cái file báo cáo và chúng ta có một cái file SQL code này, thì hai cái này mọi người sẽ phải, sẽ, sẽ, sẽ phải nộp cho bên phía nhà trường thì ok
+- **[01:19:54.66 – 01:19:55.14] [Người nói không xác định]:** rồi đúng không ạ?
+- **[01:19:55.14 – 01:20:04.32] [Người nói không xác định]:** Bây giờ nó sẽ trọng tâm là chúng ta sẽ có cái bài ôn thi vấn đáp này này, thì bản chất cái thằng ôn thi vấn đáp này nó sẽ có hai cái file, hai cái ông này.
+- **[01:20:04.32 – 01:20:08.36] [Người nói không xác định]:** Đây, Quân mở luôn cho nhanh ạ.
+- **[01:20:08.36 – 01:20:13.56] [Người nói không xác định]:** Mở cái lên cho nhanh.
+- **[01:20:13.56 – 01:20:20.38] [Người nói không xác định]:** Đây, DB ạ.
+- **[01:20:20.38 – 01:20:33.58] [Người nói không xác định]:** À, không biết mọi người có ây dân thằng, thằng, thằng này không nhưng mà em toàn- Ừm,
+- **[01:20:33.58 – 01:20:35.26] [Người nói không xác định]:** ừm, rồi ok.
+- **[01:20:35.26 – 01:20:39.50] [Người nói không xác định]:** Câu hỏi cơ bản, à đây, nhầm, người.
+- **[01:20:39.50 – 01:20:43.68] [Người nói không xác định]:** Câu hỏi cơ bản rồi và chúng ta có thêm một cái file word nữa đúng không?
+- **[01:20:43.68 – 01:20:50.70] [Người nói không xác định]:** Đây rồi, thì, thì nó có một cái vấn đề như này nhé.
+- **[01:20:50.70 – 01:20:53.40] [Người nói không xác định]:** Đó là mọi người sẽ phải biết cách kết hợp giữa cả hai file word này.
+- **[01:20:53.40 – 01:21:00.42] [Người nói không xác định]:** Mọi người tắt mic đi giúp em được không?
+- **[01:21:00.42 – 01:21:01.94] [Người nói không xác định]:** Em bị, em đang bị vang lại tiếng.
+- **[01:21:01.94 – 01:21:09.60] [Người nói không xác định]:** Anh Trung ơi!
+- **[01:21:09.60 – 01:21:13.64] [Người nói không xác định]:** À, ok, em cảm ơn anh Trung.
+- **[01:21:13.64 – 01:21:18.56] [Người nói không xác định]:** Ờ, đây nhé, mình, ừm, thực ra là mình sẽ có hai cái file như này.
+- **[01:21:18.56 – 01:21:23.20] [Người nói không xác định]:** Một cái file là cái file câu hỏi bí quyết common này với cả một cái file là câu SQL cơ bản.
+- **[01:21:23.20 – 01:21:26.94] [Người nói không xác định]:** Thì một cái câu chuyện rõ ràng là chúng ta sẽ phải biết kết hợp giữa hai ông này vào với nhau.
+- **[01:21:26.94 – 01:21:31.36] [Người nói không xác định]:** Đó, ờ, cái phần trên này thì em Quân sẽ không nói lại nhé.
+- **[01:21:31.36 – 01:21:33.08] [Người nói không xác định]:** Cái này nó chỉ là cái phần nhắc nhở của bên Quyết thôi.
+- **[01:21:33.08 – 01:21:36.46] [Người nói không xác định]:** Thì, thì, thì cũng nói, trọng tâm là mọi người sẽ phải đọc cái phần hai này.
+- **[01:21:36.46 – 01:21:38.56] [Người nói không xác định]:** Các dạng câu hỏi thực hành mà thường gặp.
+- **[01:21:38.56 – 01:21:48.56] [Người nói không xác định]:** Thì bình thường ở trong này á, cái đầu tiên mà, cái đầu tiên mà thực ra là Quân, Quân, Quân sẽ nhìn thấy luôn là ở trong tất cả những cái, cái, cái, cái, cái phần này á, nó là cái việc
+- **[01:21:48.56 – 01:21:55.20] [Người nói không xác định]:** mà mọi người sẽ phải nắm được rằng là ở trong cái bài tập này của mình có bao nhiêu bảng, có bao nhiêu cột và có bao nhiêu các loại thông tin hiện tại bây giờ đang chạy.
+- **[01:21:55.20 – 01:21:58.52] [Người nói không xác định]:** Dựa vào đây thì mọi người sẽ làm ra những cái câu hỏi đằng sau.
+- **[01:21:58.52 – 01:22:06.16] [Người nói không xác định]:** Cái này thì thực ra là Quân đang định quay một cái video mà nó khá là dài, nhưng mà đến lúc mà quay xong á thì t-chợt nhận ra một điều mình không đủ giỏi để mình hướng dẫn mọi người
+- **[01:22:06.73 – 01:22:10.35] [Người nói không xác định]:** Mọi người-- cái phần này-- thế nên là thôi em sẽ tóm-- nói, nói sơ qua một tí thôi.
+- **[01:22:10.35 – 01:22:11.93] [Người nói không xác định]:** Cái này mọi người sẽ phải thử khá là nhiều đấy.
+- **[01:22:11.93 – 01:22:13.53] [Người nói không xác định]:** Quân thử được một vài lần rồi.
+- **[01:22:13.53 – 01:22:23.57] [Người nói không xác định]:** Tức là, ở trong cái phần này này, cái phần, cái câu đầu tiên này, cái phần mà gọi là thêm cột vào bảng để làm một cái nhiệm vụ gì đó thì thực ra là đây
+- **[01:22:23.57 – 01:22:30.09] [Người nói không xác định]:** nó là cái, mình cứ gọi là một cái câu trọng tâm, một cái ý nghĩa trọng tâm, một cái, cái, cái note để đấy thôi.
+- **[01:22:30.09 – 01:22:32.29] [Người nói không xác định]:** Còn đâu tất cả nó sẽ nằm ở đây.
+- **[01:22:32.29 – 01:22:35.37] [Người nói không xác định]:** Nó sẽ nằm ở cái chỗ này, mọi người.
+- **[01:22:35.37 – 01:22:38.25] [Người nói không xác định]:** Đây, phần một này.
+- **[01:22:38.25 – 01:22:41.15] [Người nói không xác định]:** Đó, đây luôn.
+- **[01:22:41.15 – 01:22:51.21] [Người nói không xác định]:** Thì đây, ví dụ như là giả sử như cô bảo rằng là ví dụ như là em sẽ thêm cho tôi một cái cột, à một, một-- ờ đúng rồi, thêm một cái cột vào trong một
+- **[01:22:51.21 – 01:23:01.27] [Người nói không xác định]:** cái bảng nào đấy để làm một cái công việc nào đấy, ABCXYZ nào đấy, thì một cái câu chuyện rõ ràng là chúng ta phải biết được rằng là cái bài tập của mình á, nó đang có bao nhiêu bảng, nó đang, đang có bao nhiêu
+- **[01:23:01.27 – 01:23:08.01] [Người nói không xác định]:** cột, bảng đấy có cái gì, cột đấy có cái gì, có dữ liệu như thế nào, dạng ra làm sao thì lúc đấy chúng ta sẽ làm được cái phần đằng sau.
+- **[01:23:08.01 – 01:23:16.91] [Người nói không xác định]:** Thì thực ra ở trên này, ở trên cái file mà câu SQL cơ bản nó viết hết rồi, nó viết hết rồi, mọi người chỉ cần đọc nó ra ở cái phần này thôi, ở cái phần này thôi.
+- **[01:23:16.91 – 01:23:19.67] [Người nói không xác định]:** Mọi người chờ Quân một tí nhé.
+- **[01:23:19.67 – 01:23:20.65] [Người nói không xác định]:** Cái bài của Quân là gì nhỉ?
+- **[01:23:20.65 – 01:23:21.51] [Người nói không xác định]:** Quản lý nội thất đúng không nhỉ?
+- **[01:23:21.51 – 01:23:23.31] [Người nói không xác định]:** Hình như thế.
+- **[01:23:23.31 – 01:23:26.79] [Người nói không xác định]:** À, script start.
+- **[01:23:26.79 – 01:23:30.67] [Người nói không xác định]:** Ơ!
+- **[01:23:30.67 – 01:23:32.27] [Người nói không xác định]:** À ừ không, thằng này base rồi mà.
+- **[01:23:32.27 – 01:23:38.61] [Người nói không xác định]:** OK, mờ-- cho xin một query đi, một new query.
+- **[01:23:38.61 – 01:23:42.45] [Người nói không xác định]:** À, OK, đây.
+- **[01:23:42.45 – 01:23:49.27] [Người nói không xác định]:** Đầu tiên này, Quân sẽ đi tìm xem rằng là ở trên này của Quân đang có bao nhiêu bảng hiện tại bây giờ đang chạy.
+- **[01:23:49.27 – 01:23:54.55] [Người nói không xác định]:** Không phải, thằng này không phải là của bài này.
+- **[01:23:54.55 – 01:24:03.23] [Người nói không xác định]:** Delete đi, delete thằng này đi, chạy lại sau cũng được, không quan trọng lắm.
+- **[01:24:03.23 – 01:24:03.67] [Người nói không xác định]:** F5.
+- **[01:24:03.67 – 01:24:10.09] [Người nói không xác định]:** À, cut connect, connect.
+- **[01:24:10.09 – 01:24:13.31] [Người nói không xác định]:** OK.
+- **[01:24:13.31 – 01:24:16.63] [Người nói không xác định]:** Tại execute lại được không ta?
+- **[01:24:16.63 – 01:24:33.37] [Người nói không xác định]:** Level sixty-- sixty two.
+- **[01:24:33.37 – 01:24:35.45] [Người nói không xác định]:** Ủa bên này mình làm gì mà lại tự dưng lại bị lỗi rồi?
+- **[01:24:35.45 – 01:24:38.21] [Người nói không xác định]:** Nó đang không tìm thấy bảng anh ơi.
+- **[01:24:38.21 – 01:24:39.65] [Người nói không xác định]:** Ừ anh biết rồi.
+- **[01:24:39.65 – 01:24:42.45] [Người nói không xác định]:** Đây anh, để anh xuất lại vào trong này được mà.
+- **[01:24:42.45 – 01:24:44.01] [Người nói không xác định]:** Ui, có cái gì đâu.
+- **[01:24:44.01 – 01:24:52.01] [Người nói không xác định]:** Execute lại cái được ngay.
+- **[01:24:52.01 – 01:24:54.07] [Người nói không xác định]:** Đây này, da-da-database trống.
+- **[01:24:54.07 – 01:24:56.61] [Người nói không xác định]:** Execute thằng này vào để lưu lại một database thôi.
+- **[01:24:56.61 – 01:25:01.15] [Người nói không xác định]:** Đó, OK, đây rồi.
+- **[01:25:01.15 – 01:25:05.41] [Người nói không xác định]:** Cho thêm một query nữa vào.
+- **[01:25:05.41 – 01:25:10.93] [Người nói không xác định]:** Và mình sẽ mở thêm cái ông này ra.
+- **[01:25:10.93 – 01:25:15.01] [Người nói không xác định]:** Mình sẽ mở thêm cái file này ra, cái câu SQL này ra.
+- **[01:25:15.01 – 01:25:15.41] [Người nói không xác định]:** Đó.
+- **[01:25:15.41 – 01:25:19.69] [Người nói không xác định]:** Và đóng nó vào.
+- **[01:25:19.69 – 01:25:29.75] [Người nói không xác định]:** OK, cái câu này là để đi tìm xem rằng là đây, trong cái phần bài tập của mình à, nó sẽ có bao nhiêu các cái bảng, như ví, ví dụ là nó sẽ có bao nhiêu cái bảng như này chẳng hạn
+- **[01:25:29.75 – 01:25:29.87] [Người nói không xác định]:** này.
+- **[01:25:29.87 – 01:25:33.03] [Người nói không xác định]:** Đó, đây, đây bây giờ Quân sẽ lấy ví dụ, ví dụ lên cho mọi người nhé.
+- **[01:25:33.03 – 01:25:37.57] [Người nói không xác định]:** Cách để mọi người sử dụng cái ông Word với cả cái ông, cái file SQL này nó sẽ là như nào nhé.
+- **[01:25:37.57 – 01:25:41.41] [Người nói không xác định]:** Giả sử như bây giờ em cứ đi từ câu một đi, câu đơn giản nhất đi.
+- **[01:25:41.41 – 01:25:49.17] [Người nói không xác định]:** Người ta bảo rằng là thêm một cột vào bảng X để làm được một cái công việc gì đấy, thì ở trên này là chúng ta đã có các cái bảng này rồi, các cái thằng table này đây rồi.
+- **[01:25:49.17 – 01:25:55.99] [Người nói không xác định]:** Thế bây giờ giả sử như là trong tất cả những cái bảng này, cô bảo rằng là đầu tiên là em sẽ show cho cô xem là cô muốn kiểm tra tất cả các cái bảng.
+- **[01:25:55.99 – 01:26:03.21] [Người nói không xác định]:** OK, tôi sử dụng một câu lệnh như thế này để tôi đi tìm ra được tất cả các cái bảng ở trong cái phần database, cái phần cơ sở dữ liệu của mình.
+- **[01:26:03.21 – 01:26:03.89] [Người nói không xác định]:** OK chưa?
+- **[01:26:03.89 – 01:26:13.57] [Người nói không xác định]:** Thế xong rồi cô quay ra cô lại bảo là: "Ừm, hình như là trong cái bảng của em nó có phần, à, phần, phần, phần, à, nhân viên thì phải." À, OK, nhân viên.
+- **[01:26:13.57 – 01:26:24.33] [Người nói không xác định]:** Thì bây giờ, em, à, cấu hình thêm, ví dụ cấu hình thêm một cột Căn cước công dân, à,
+- **[01:26:24.33 – 01:26:28.39] [Người nói không xác định]:** căn cước công dân của nhân viên, của nhân viên ở đây.
+- **[01:26:28.39 – 01:26:30.39] [Người nói không xác định]:** Đó, nhân viên ở đây.
+- **[01:26:30.39 – 01:26:38.05] [Người nói không xác định]:** Thì OK nhé, đây này, nó là ý nghĩa của một cái câu nó bảo rằng là thêm một cột vào cái bảng X để thực hiện một cái công việc nào đấy, ví dụ vậy chẳng hạn nhé.
+- **[01:26:38.05 – 01:26:48.13] [Người nói không xác định]:** Thì một cái câu chuyện rõ ràng là cái này nó sẽ có hai phương án để giải quyết, đối với cả phương án thứ nhất ấy, là giả sử đã có cột này rồi, thì
+- **[01:26:48.13 – 01:26:49.93] [Người nói không xác định]:** mọi người có thể trả lời luôn được, cũng cả giáo viên là gì?
+- **[01:26:49.93 – 01:26:52.17] [Người nói không xác định]:** Là thưa cô, là cái bảng, cái cột này nó đã có rồi.
+- **[01:26:52.17 – 01:27:02.29] [Người nói không xác định]:** Nhưng để chứng minh được rằng là thằng này đã có rồi thì mọi người sẽ phải show thông tin, show thông tin của cái, cái, cái, cái bảng nhân viên này ra và chúng ta nhìn thấy là ừ, nó
+- **[01:27:02.29 – 01:27:07.11] [Người nói không xác định]:** có cái cột, ờ, Căn cước công dân rồi, thì OK là chúng ta cũng không cần phải làm gì cả.
+- **[01:27:07.11 – 01:27:15.21] [Người nói không xác định]:** Trường hợp thứ hai là nếu chưa có, nếu, ờ, chưa có, nếu chưa có, à, thì phải, à, tối thêm, ví dụ vậy chẳng hạn.
+- **[01:27:15.21 – 01:27:17.11] [Người nói không xác định]:** Đó, OK chưa?
+- **[01:27:17.11 – 01:27:27.27] [Người nói không xác định]:** Thì cả hai cái bước này thì nó phải-- nó lại đều phải thỏa mãn một cái điều kiện là chắc chắn là phải show được, ờ, số cột, à, cái này-- xin lỗi mọi người là show được,
+- **[01:27:27.27 – 01:27:33.07] [Người nói không xác định]:** ờ, thông tin của cột, thông tin của cột trong table đó.
+- **[01:27:33.07 – 01:27:34.05] [Người nói không xác định]:** Được chưa?
+- **[01:27:34.05 – 01:27:35.07] [Người nói không xác định]:** Show được thông tin của table đó.
+- **[01:27:35.07 – 01:27:39.01] [Người nói không xác định]:** Thì về mặt thực tế đây chúng ta cũng có cái câu để nó hướng dẫn cái này rồi.
+- **[01:27:39.01 – 01:27:46.81] [Người nói không xác định]:** Đây này, mọi người nhìn này, nó có cái câu lệnh là Select column name này, data name, data type, vân vân này, Where table, tên bảng này này.
+- **[01:27:46.81 – 01:27:52.31] [Người nói không xác định]:** Đây cái câu này, nó là cái câu xem cấu trúc của cột và của kiểu dữ liệu của một bảng cụ thể.
+- **[01:27:52.31 – 01:27:55.13] [Người nói không xác định]:** Đây, ví dụ đây, Quân đóng thẳng vào đây cho mọi người nhé.
+- **[01:27:55.13 – 01:28:02.13] [Người nói không xác định]:** Rồi, mọi người thay giúp Quân cái phần tên bảng này nó là bằng cái, ờ, đây, ví dụ như là cái mục tiêu của mình là thêm vào trong cái thằng nhân viên đúng không ạ?
+- **[01:28:02.13 – 01:28:12.22] [Người nói không xác định]:** Cái cột Căn cước công dân này của nhân viên thì ở đây chúng ta sẽ có là tbl, à, tblNhânVien này Nhân viên hồ sơ hoặc là nhân viên tài khoản thì chắc chắn là mình không thể nào mình cho vào
+- **[01:28:12.22 – 01:28:12.96] [Người nói không xác định]:** nhân viên tài khoản được.
+- **[01:28:12.96 – 01:28:16.02] [Người nói không xác định]:** Bởi vì ở đây nó sẽ chỉ chứa thông tin của ông nhân viên thôi.
+- **[01:28:16.02 – 01:28:18.22] [Người nói không xác định]:** À, cái tài khoản của các nhân viên người ta sử dụng thôi.
+- **[01:28:18.22 – 01:28:21.56] [Người nói không xác định]:** Thì nó chỉ có hai nơi để mình có thể cho vào là nhân viên hoặc nhân viên hồ sơ.
+- **[01:28:21.56 – 01:28:24.04] [Người nói không xác định]:** Đó, ví dụ như bây giờ mình truy cứu thằng nhân viên trước đi.
+- **[01:28:24.04 – 01:28:28.50] [Người nói không xác định]:** Mình truy cứu thằng, à, TBL nhân viên.
+- **[01:28:28.50 – 01:28:32.08] [Người nói không xác định]:** Nhân viên, à, nhân viên viết đúng chứ.
+- **[01:28:32.08 – 01:28:33.80] [Người nói không xác định]:** À, đây, ví dụ vậy chẳng hạn này.
+- **[01:28:33.80 – 01:28:35.72] [Người nói không xác định]:** Đó, xong mọi người execute lên.
+- **[01:28:35.72 – 01:28:45.78] [Người nói không xác định]:** Thì trong này mọi người sẽ nhìn thấy là ở trong cái, cái table của thằng nhân viên á, mình mới chỉ có mã nhân viên, họ tên, giới tính, ngày sinh, số điện thoại, chức vụ, ngày vào làm, lương, tên
+- **[01:28:45.78 – 01:28:47.68] [Người nói không xác định]:** đăng nhập, mật khẩu, vai trò và trạng thái.
+- **[01:28:47.68 – 01:28:51.78] [Người nói không xác định]:** Chúng ta chưa hề có thằng căn cước công dân ở đây.
+- **[01:28:51.78 – 01:29:01.78] [Người nói không xác định]:** Nếu như bây giờ mà chưa có thằng căn cước công dân ở đây mà cô bảo rằng là thêm thằng căn cước công dân ở đây, thì đầu tiên là mọi người sẽ phải show được cái bảng này lên và mọi người chứng minh cho cô thấy rằng là cô ơi, ở đây em không có
+- **[01:29:01.78 – 01:29:02.54] [Người nói không xác định]:** cột căn cước công dân.
+- **[01:29:02.54 – 01:29:05.70] [Người nói không xác định]:** À, trong table của em là nó chưa từng có thằng căn cước công dân ở trong này.
+- **[01:29:05.70 – 01:29:09.16] [Người nói không xác định]:** Và bây giờ để thêm vào, để thêm vào thôi.
+- **[01:29:09.16 – 01:29:11.44] [Người nói không xác định]:** Thế thì trong cái SQL này nó cũng có luôn.
+- **[01:29:11.44 – 01:29:18.86] [Người nói không xác định]:** Đây mọi người này, một lệnh cập nhật, một cấu trúc bảng hoặc là các cái dạng câu hỏi đó là thêm một cột X vào bảng Y để làm cái Z.
+- **[01:29:18.86 – 01:29:22.56] [Người nói không xác định]:** Ở đây nó chính là cái phần, cái, cái, cái nội dung của cái câu một này mọi người này.
+- **[01:29:22.56 – 01:29:24.28] [Người nói không xác định]:** Nó chính là cái ông này.
+- **[01:29:24.28 – 01:29:27.82] [Người nói không xác định]:** Đó, nó có bốn cách.
+- **[01:29:27.82 – 01:29:30.88] [Người nói không xác định]:** À, quên, xin lỗi mọi người là nó có ba cách, nó có ba cách nhé.
+- **[01:29:30.88 – 01:29:36.22] [Người nói không xác định]:** Đây, ví dụ là thêm một thằng đơn giản này, thêm một cột có giá trị mặc định này hoặc là thêm một cột ràng buộc.
+- **[01:29:36.22 – 01:29:40.00] [Người nói không xác định]:** Nếu mà mọi người cảm thấy nó khó khăn quá, chúng ta cứ cho thằng đơn giản nhất vào đây.
+- **[01:29:40.00 – 01:29:43.58] [Người nói không xác định]:** Chọn cái thằng đơn giản nhất vào đây rồi vác vào, đóng nó vào.
+- **[01:29:43.58 – 01:29:47.28] [Người nói không xác định]:** Oh, mình copy sai rồi đấy.
+- **[01:29:47.28 – 01:29:48.98] [Người nói không xác định]:** Để copy cho nó đúng một tí.
+- **[01:29:48.98 – 01:29:49.32] [Người nói không xác định]:** Rồi.
+- **[01:29:49.32 – 01:29:51.74] [Người nói không xác định]:** OK, đầu tiên là chúng ta gán vào bảng nào.
+- **[01:29:51.74 – 01:29:57.14] [Người nói không xác định]:** Ở đây cái bảng mà mình đang tra cứu là TBL nhân viên, thì mọi người sẽ phải đổi cái tên bảng này này.
+- **[01:29:57.14 – 01:30:04.94] [Người nói không xác định]:** Thằng TBL, TBL nhân viên.
+- **[01:30:04.94 – 01:30:05.58] [Người nói không xác định]:** OK, chờ.
+- **[01:30:05.58 – 01:30:06.94] [Người nói không xác định]:** Tên của cột mới.
+- **[01:30:06.94 – 01:30:11.06] [Người nói không xác định]:** Tên cột mới là, ví dụ là con đang để là căn cước công dân.
+- **[01:30:11.06 – 01:30:11.66] [Người nói không xác định]:** Đúng chưa?
+- **[01:30:11.66 – 01:30:17.32] [Người nói không xác định]:** Kiểu dữ liệu thì, à, kiểu dữ liệu thì chắc là cái này mọi người sẽ phải nghiên cứu thêm thôi.
+- **[01:30:17.32 – 01:30:23.82] [Người nói không xác định]:** Chúng ta có, a, ở trên này ví dụ là nó đang có integer này, nvarchar này, date này, varchar này, vân vân và mây mây.
+- **[01:30:23.82 – 01:30:30.88] [Người nói không xác định]:** Ví dụ là ở căn cước công dân thì là em cũng sẽ để, à, nó là kiểu, ờ, nvarchar đi.
+- **[01:30:30.88 – 01:30:34.90] [Người nói không xác định]:** Nvarchar đi, nvarchar đi.
+- **[01:30:34.90 – 01:30:45.60] [Người nói không xác định]:** Và ở bên cạnh cái giá trị, à, ví dụ ở bên cạnh cái giá trị data type á, tức là cái dạng, dạng trạng thái dữ liệu con đang để là nvarchar ấy, thì mọi người sẽ phải thêm cho nó một cái giá trị nữa, đó là tổng
+- **[01:30:45.60 – 01:30:52.02] [Người nói không xác định]:** số ký tự tối đa mà cái ô này, một ô được nhận dữ liệu dạng nvarchar nó có thể nhận được.
+- **[01:30:52.02 – 01:30:53.22] [Người nói không xác định]:** Ví dụ ở đây con để là ba mươi.
+- **[01:30:53.22 – 01:30:58.20] [Người nói không xác định]:** Thì trong một cái ô này nó có thể nhận được tối đa là ba mươi ký tự.
+- **[01:30:58.20 – 01:31:02.32] [Người nói không xác định]:** Không không một không chín ba không không bốn chín hai chín.
+- **[01:31:02.32 – 01:31:08.72] [Người nói không xác định]:** À, bây giờ cái căn cước công dân của mình nó đang là mười hai ký tự ấy, mọi người để ví dụ là ba mươi ký tự như vậy chẳng hạn và mọi người execute lên.
+- **[01:31:08.72 – 01:31:11.54] [Người nói không xác định]:** Và mọi người check lại cái database.
+- **[01:31:11.54 – 01:31:14.18] [Người nói không xác định]:** À, check, xin lỗi mọi người là check lại cái bảng đấy.
+- **[01:31:14.18 – 01:31:19.34] [Người nói không xác định]:** TBL, thằng này là TBL nhân viên đúng không?
+- **[01:31:19.34 – 01:31:22.54] [Người nói không xác định]:** TBL nhân viên.
+- **[01:31:22.54 – 01:31:28.52] [Người nói không xác định]:** Đây thì mọi người có nhìn thấy là em có lên được một cái thằng, thằng, thằng, thằng, thằng nvarchar đấy chưa?
+- **[01:31:28.52 – 01:31:32.56] [Người nói không xác định]:** À, quên, xin lỗi mọi người là, à, thêm cái cột căn cước công dân nó nằm ở đây chưa ạ?
+- **[01:31:32.56 – 01:31:36.00] [Người nói không xác định]:** Đó, đ-đ-đây là con, à, gọi là con giới thiệu sơ qua thôi nhé.
+- **[01:31:36.00 – 01:31:44.92] [Người nói không xác định]:** À, nếu như buổi sau mà ví dụ mà mọi người có, aaa, gọi là Quýt có tổ chức thêm một cái buổi nào đấy để hướng dẫn mọi người hoặc là như nào vân vân và mây mây thì Quýt cứ nói đoạn sau nhé.
+- **[01:31:44.92 – 01:31:46.48] [Người nói không xác định]:** Đây là demo trước cho mọi người thôi.
+- **[01:31:46.48 – 01:31:48.98] [Người nói không xác định]:** Thì bình thường là cái cách của con sẽ làm là gì ạ?
+- **[01:31:48.98 – 01:31:51.38] [Người nói không xác định]:** Là thứ nhất là em sẽ ngồi em đọc trước cái phần này.
+- **[01:31:51.38 – 01:31:53.98] [Người nói không xác định]:** Em sẽ đọc trước cái phần câu hỏi bí quyết có môn này.
+- **[01:31:53.98 – 01:31:58.14] [Người nói không xác định]:** Tức là đại ý là ở trong này nó sẽ có các dạng câu hỏi này.
+- **[01:31:58.14 – 01:32:01.04] [Người nói không xác định]:** Ví dụ đây là câu một, câu hai, câu ba, câu bốn, câu năm, câu sáu.
+- **[01:32:01.04 – 01:32:04.54] [Người nói không xác định]:** Hình như con nhớ không nhầm là đây, mọi người sẽ đọc sơ qua sáu cái câu này.
+- **[01:32:04.54 – 01:32:14.64] [Người nói không xác định]:** Từ việc sáu cái câu này, mọi người sẽ liên hệ được cái câu, à, cái, cái file, à, câu SQL cơ bản này này để
+- **[01:32:14.64 – 01:32:15.50] [Người nói không xác định]:** mình làm ra được.
+- **[01:32:15.50 – 01:32:21.94] [Người nói không xác định]:** Tức là đại ý là mình cứ tạm thời mình cứ đặt cho mình một cái mục đích, đặt cho mình một cái, một cái câu hỏi hoặc là một cái bài toán ví dụ như vậy chẳng hạn
+- **[01:32:22.09 – 01:32:26.59] [Người nói không xác định]:** Mình cứ ngồi mình thử mấy cái câu lệnh này đi để mình test thử xem rằng là nó như thế nào, nó ra làm sao.
+- **[01:32:26.59 – 01:32:31.77] [Người nói không xác định]:** Câu hai cũng như vậy, câu ba cũng như thế, câu bốn như thế nào, câu năm ra làm sao và câu sáu như nào.
+- **[01:32:31.77 – 01:32:37.27] [Người nói không xác định]:** Bình thường ví dụ như là giả sử ví dụ Quân làm, ví dụ là Quân đang làm đến câu số-- ví dụ em đang làm đến câu năm.
+- **[01:32:37.27 – 01:32:44.79] [Người nói không xác định]:** Cái, cái, cái thằng produce, produce này ví dụ như vậy chẳng hạn đây, thì em thường, bình thường là em sẽ xét thẳng trực tiếp trên này luôn.
+- **[01:32:44.79 – 01:32:52.81] [Người nói không xác định]:** Close to order.
+- **[01:32:52.81 – 01:32:54.13] [Người nói không xác định]:** Đây rồi.
+- **[01:32:54.13 – 01:32:55.83] [Người nói không xác định]:** Đây, ví dụ như vậy chẳng hạn.
+- **[01:32:55.83 – 01:33:01.67] [Người nói không xác định]:** Đây, thì thường là-- đại ý là, là, là em sẽ làm như này.
+- **[01:33:01.67 – 01:33:09.89] [Người nói không xác định]:** Tức là trước là em sẽ đọc câu hỏi này trước và sẽ tự đặt ra cho mình một cái, cái, cái, cái câu hỏi để làm cái thằng đấy.
+- **[01:33:09.89 – 01:33:19.99] [Người nói không xác định]:** Sau đó thì em sẽ bắt đầu viết vào đây, viết vào cái phần-- tức là đại ý là thử thẳng trực tiếp ở trên cái phần bài tập của mình á, để nó tính, nó cho ra được các cái trường
+- **[01:33:19.99 – 01:33:23.39] [Người nói không xác định]:** hợp, các cái bài toán, xây dựng cái này hoặc là xóa bớt cái kia.
+- **[01:33:23.39 – 01:33:26.19] [Người nói không xác định]:** Thì, thì, thì đấy là cái cách em đang thử.
+- **[01:33:26.19 – 01:33:30.73] [Người nói không xác định]:** Không biết là mọi người đang thử theo, theo, theo, theo, theo cái kiểu như nào, theo cái cách như nào.
+- **[01:33:30.73 – 01:33:33.15] [Người nói không xác định]:** Còn đâu thì với em thì hiện tại bây giờ là em đang làm theo kiểu này.
+- **[01:33:33.15 – 01:33:41.01] [Người nói không xác định]:** Tức là dựa trên hai cái file này cộng với cả cái file code mà Quýt đưa ra, xong rồi cuối cùng là cứ thử, thử, thử loạn xị ngầu lên xong rồi tự mình note lại cho mình thôi.
+- **[01:33:41.01 – 01:33:47.53] [Người nói không xác định]:** Sau này là mình đi thi mà cô hỏi cái gì đấy thì em sẽ tự vác cái đấy ra để, để, để, để em chơi thôi.
+- **[01:33:47.53 – 01:33:55.73] [Người nói không xác định]:** Ấy chắc là bởi vì là-- đại ý là mọi người nghe cái này mọi người sẽ cảm thấy là "Ô, chả hiểu cái gì cả".
+- **[01:33:55.73 – 01:33:59.65] [Người nói không xác định]:** Bởi vì thực tế ra em thì cũng không phải là dân code, em là dân quản trị hệ thống thôi.
+- **[01:33:59.65 – 01:34:02.83] [Người nói không xác định]:** Nên là đấy là cái cách em tiếp cận với cả cái bộ môn này nó là như thế.
+- **[01:34:02.83 – 01:34:07.45] [Người nói không xác định]:** Hay quá anh ơi, vỗ tay.
+- **[01:34:07.45 – 01:34:08.83] [Người nói không xác định]:** Cái này kỳ đéo.
+- **[01:34:08.83 – 01:34:14.13] [Người nói không xác định]:** Đúng là mẹ-- anh em đang bảo "Thằng này nó đang nói cái đéo gì, tao chả hiểu gì cả".
+- **[01:34:14.13 – 01:34:16.89] [Người nói không xác định]:** Không, như thế là đúng rồi.
+- **[01:34:16.89 – 01:34:18.27] [Người nói không xác định]:** Anh, anh bảo thế là đúng mà.
+- **[01:34:18.27 – 01:34:27.83] [Người nói không xác định]:** Cứ-- hầu hết, hầu hết các cái câu hỏi hay là cách làm các thứ thì cũng có ở trong cái file hướng dẫn ôn tập các thứ đấy rồi, thì mọi người cứ đọc ở đấy.
+- **[01:34:27.83 – 01:34:35.67] [Người nói không xác định]:** Còn đâu thì chắc là để hôm thứ-- chắc là để cuối tuần bên em, a, làm buổi hướng dẫn về môn IT10 đi.
+- **[01:34:35.67 – 01:34:43.25] [Người nói không xác định]:** Nếu mà được nữa thì, ờm, đây này nhá, cái buổi mà Quýt hướng dẫn cái gì đấy thì em cứ làm đấy thôi.
+- **[01:34:43.25 – 01:34:51.87] [Người nói không xác định]:** Còn đợt tới thì nếu mà trong trường hợp mà đẹp nhất và thuận tiện nhất thì Quân sẽ thử làm, thử làm cái bộ môn này, thử làm cái bộ môn này.
+- **[01:34:51.87 – 01:34:57.85] [Người nói không xác định]:** Tức là dựa trên tất cả những cái câu hỏi và những cái ở đây, những cái gọi là những, những, những cái phần câu hỏi này.
+- **[01:34:57.85 – 01:35:00.11] [Người nói không xác định]:** Cái phần này là phần trả lời nhé mọi người nhé.
+- **[01:35:00.11 – 01:35:04.15] [Người nói không xác định]:** Cái phần thứ ba này này, mọi người chú ý đây là những cái câu hỏi thêm để lấy điểm.
+- **[01:35:04.15 – 01:35:08.75] [Người nói không xác định]:** Tức là chúng ta sẽ chỉ trả lời bằng miệng, chúng ta trả lời lý thuyết và chúng ta không code.
+- **[01:35:08.75 – 01:35:14.15] [Người nói không xác định]:** Mọi người đừng đâm đầu vào mà đi code cái chỗ này hoặc là mọi người đừng có đâm đầu vào mà đi tập trung cái chỗ này.
+- **[01:35:14.15 – 01:35:17.17] [Người nói không xác định]:** Cái chỗ này đúng, nó vẫn là những cái câu hỏi để mà mình lấy cái điểm nâng cao.
+- **[01:35:17.17 – 01:35:24.53] [Người nói không xác định]:** Tuy nhiên thì cái phần số hai này mà mọi người mà chưa làm được và chưa code được cũng chưa chạy được ấy, thì em nói thật là các thầy cô cũng sẽ không hỏi phần đằng sau đâu.
+- **[01:35:24.53 – 01:35:28.29] [Người nói không xác định]:** Cái này nó là một cái kinh nghiệm sẵn rồi, có người đã hỏi về cái ấy rồi.
+- **[01:35:28.29 – 01:35:29.91] [Người nói không xác định]:** Có thể hỏi để vớt điểm anh ạ.
+- **[01:35:29.91 – 01:35:33.17] [Người nói không xác định]:** Ừ, nếu như mà bí quá thì cũng kiểu năm mươi năm mươi lắm.
+- **[01:35:33.17 – 01:35:38.55] [Người nói không xác định]:** Có, có cô thì cô sẽ hỏi, cô bảo rằng là "Ừ thế thôi, cho thêm một hai điểm nữa" thì cô sẽ hỏi.
+- **[01:35:38.55 – 01:35:44.49] [Người nói không xác định]:** Nhưng mà gặp phải thầy cô nào mà kiểu hơi rắn tính một tí là cô bảo không chạy code cô cũng chả hỏi luôn.
+- **[01:35:44.49 – 01:35:47.31] [Người nói không xác định]:** Gặp cô Linh thì- Ờ thôi gặp cô Linh thì thôi.
+- **[01:35:47.31 – 01:35:51.17] [Người nói không xác định]:** Gặp cô Linh thì mặc định không chạy được code thì coi như là bạn không code.
+- **[01:35:51.17 – 01:35:51.75] [Người nói không xác định]:** Đấy.
+- **[01:35:51.75 – 01:35:53.45] [Người nói không xác định]:** Bạn không đủ điều kiện.
+- **[01:35:53.45 – 01:35:55.47] [Người nói không xác định]:** Vãi cả chưởng luôn.
+- **[01:35:55.47 – 01:36:00.89] [Người nói không xác định]:** Thì cái này chắc là nó, chắc là nó sẽ là những cái buổi cuối tuần.
+- **[01:36:00.89 – 01:36:10.05] [Người nói không xác định]:** Đây, nếu như mà mọi người cần á thì em sẽ làm một cái bài này dựa trên cái phần code của Quân hiện tại bây giờ đang có và sẽ đặt ra những cái câu hỏi và những cái trường hợp có thể thôi nhé.
+- **[01:36:10.05 – 01:36:20.01] [Người nói không xác định]:** Thế còn đương nhiên thì một cái như thế này nó hằng hà sa số lắm, bởi vì là mọi người sẽ nhìn thấy là cái table của thằng này nó rất là to và nó kiểu nó nhiều thứ.
+- **[01:36:20.01 – 01:36:22.43] [Người nói không xác định]:** Cái này nó nhiều lắm luôn ấy.
+- **[01:36:22.43 – 01:36:30.99] [Người nói không xác định]:** Tổng số cột ở đây mình đang có là-- à, đây, tổng số table hiện tại bây giờ mình đang có rơi vào tầm khoảng đâu đấy là mười bảy đến mười tám cái table chính chia ra các cái table con.
+- **[01:36:30.99 – 01:36:38.51] [Người nói không xác định]:** Ví dụ cái ông nhân viên này này, ông nhân viên này không phải là-- cái này là table của ông nhân viên này, nhân viên hồ sơ và nhân viên tài khoản thì không phải là ba ông này đứng độc lập với nhau đâu nhé.
+- **[01:36:38.51 – 01:36:48.13] [Người nói không xác định]:** Cái đoạn này là em, em Quân chú thích cho mọi người luôn là cái phần này là nhân viên này là được chẻ, chẻ thêm thông tin ra là nhân viên hồ sơ và nhân viên tài khoản nhé, chứ không phải là ba ông này đứng độc lập với nhau đâu.
+- **[01:36:48.13 – 01:36:52.63] [Người nói không xác định]:** Anh phải chọn vào cái phần kia để xem được cái, cái gì gọi là cái-- gì ạ?
+- **[01:36:52.63 – 01:36:56.13] [Người nói không xác định]:** Relationship đồ đấy, mối quan hệ của nó ấy, nếu mà có ấy.
+- **[01:36:56.13 – 01:36:58.31] [Người nói không xác định]:** Anh chuột phải vào cái table ấy.
+- **[01:36:58.31 – 01:37:00.55] [Người nói không xác định]:** Đâu rồi?
+- **[01:37:00.55 – 01:37:02.55] [Người nói không xác định]:** Đâu, chuột phải vào cái quản lý nội thất kìa.
+- **[01:37:02.55 – 01:37:03.79] [Người nói không xác định]:** Anh chuột phải vào quản lý nội thất ấy.
+- **[01:37:03.79 – 01:37:05.07] [Người nói không xác định]:** OK.
+- **[01:37:05.07 – 01:37:07.13] [Người nói không xác định]:** Cái liên quan đến phần diagram ấy.
+- **[01:37:07.13 – 01:37:09.61] [Người nói không xác định]:** À, đâu nhỉ?
+- **[01:37:09.61 – 01:37:10.41] [Người nói không xác định]:** May, may không có à?
+- **[01:37:10.41 – 01:37:16.25] [Người nói không xác định]:** Mới tìm ra thằng này- Không, ở trên cái chỗ database ấy, trên chỗ database đấy.
+- **[01:37:16.25 – 01:37:17.63] [Người nói không xác định]:** Không, không, ở ngoài.
+- **[01:37:17.63 – 01:37:19.93] [Người nói không xác định]:** Ở đấy, anh.
+- **[01:37:19.93 – 01:37:22.11] [Người nói không xác định]:** Không, ở phía trên đấy anh, phía trên chỗ table đấy.
+- **[01:37:22.11 – 01:37:23.97] [Người nói không xác định]:** À đây, database diagram đây.
+- **[01:37:23.97 – 01:37:27.59] [Người nói không xác định]:** Ờ, anh chưa chạy được cái này, nó đang yêu cầu lớn connection.
+- **[01:37:27.59 – 01:37:30.55] [Người nói không xác định]:** Có quyền admin à?
+- **[01:37:30.55 – 01:37:32.53] [Người nói không xác định]:** Ơ sao lại không có quyền admin?
+- **[01:37:32.53 – 01:37:35.21] [Người nói không xác định]:** Không ai như vậy ta.
+- **[01:37:35.21 – 01:37:37.75] [Người nói không xác định]:** À không, ừ, anh dùng tài khoản Microsoft.
+- **[01:37:37.75 – 01:37:42.11] [Người nói không xác định]:** Nhà hơi có điều kiện tí, tài khoản thằng real.
+- **[01:37:42.11 – 01:37:46.39] [Người nói không xác định]:** Không sao, hôm nào anh sẽ build lại cho thằng em mà.
+- **[01:37:46.39 – 01:37:48.51] [Người nói không xác định]:** Ui xồi xồi, kỳ bí tiêu, thằng này hôm mấy.
+- **[01:37:48.51 – 01:37:52.99] [Người nói không xác định]:** Localhost.
+- **[01:37:52.99 – 01:37:54.41] [Người nói không xác định]:** Ờ, đúng rồi.
+- **[01:37:54.41 – 01:38:04.43] [Người nói không xác định]:** Để xây dựng lại một cái ấy thôi, xây dựng lại một cái SQL Client và nó có ấy thôi là được, nó có add-in đầy đủ các loại add-in thôi là được, chắc cũng
+- **[01:38:04.43 – 01:38:05.05] [Người nói không xác định]:** không có vấn đề gì.
+- **[01:38:05.05 – 01:38:13.23] [Người nói không xác định]:** Đấy thôi, tạm thời thì như thế thôi, bởi vì là thực ra là bây giờ nó cũng là một cái khoảng thời gian rất là muộn rồi và em nghĩ là mọi người sẽ, sẽ, sẽ, sẽ cần nghỉ ngơi.
+- **[01:38:13.23 – 01:38:16.85] [Người nói không xác định]:** Bởi vì là chúng ta cũng chưa đến, chúng ta cũng chưa đến cuối tuần, hôm nay mới là thứ tư.
+- **[01:38:16.85 – 01:38:23.71] [Người nói không xác định]:** Thì thôi cái này cứ hẹn mọi người đến cuối tuần nhé, cuối tuần đi, xong rồi là sẽ có một vài cái hướng dẫn nho nhỏ.
+- **[01:38:23.71 – 01:38:29.28] [Người nói không xác định]:** Cho mọi người về, về mấy kết đoạn như thế này, về mấy cái câu dễ.
+- **[01:38:29.28 – 01:38:32.02] [Người nói không xác định]:** Còn câu khó thì Quân vẫn đang ngồi cố gắng test nốt.
+- **[01:38:32.02 – 01:38:33.38] [Người nói không xác định]:** Ok anh ơi.
+- **[01:38:33.38 – 01:38:37.28] [Người nói không xác định]:** Cho em a, xin phép em chắc là cũng hết việc rồi.
+- **[01:38:37.28 – 01:38:38.58] [Người nói không xác định]:** Em xin phép em đi ăn cái.
+- **[01:38:38.58 – 01:38:42.82] [Người nói không xác định]:** Ok, chuyển host cho mọi người cầm thôi.
+- **[01:38:42.82 – 01:38:45.12] [Người nói không xác định]:** Có ai hỏi Han gì thì mọi người ấy thôi.
+- **[01:38:45.12 – 01:38:47.66] [Người nói không xác định]:** Còn có ai hỏi cái gì không ạ?
+- **[01:38:47.66 – 01:38:55.70] [Người nói không xác định]:** Chúng ta để đến cuối tuần đi, mọi người để đến cuối tuần, tối cuối tuần nghỉ xong rồi hỏi Han cái gì thì mọi người cứ nhắn lên thôi ạ.
+- **[01:38:55.70 – 01:39:00.60] [Người nói không xác định]:** Vâng, chắc tầm này cũng anh nghĩ chắc cũng không còn nữa đâu.
+- **[01:39:00.60 – 01:39:04.16] [Người nói không xác định]:** Tại vì mọi người phải cài- Share, share cái record cho các nhóm nhé.
+- **[01:39:04.16 – 01:39:06.08] [Người nói không xác định]:** Vì mình thấy nhóm mình có mấy bạn không vào được.
+- **[01:39:06.08 – 01:39:07.36] [Người nói không xác định]:** Vâng, vâng, vâng.
+- **[01:39:07.36 – 01:39:12.50] [Người nói không xác định]:** Để sáng mình chắc chắn là có record full HD không che, có tiếng.
+- **[01:39:12.50 – 01:39:18.74] [Người nói không xác định]:** Ok, mọi người có ai còn hỏi Han cái gì không?
+- **[01:39:18.74 – 01:39:20.32] [Người nói không xác định]:** Thôi nghỉ thôi, 11 giờ rồi.
+- **[01:39:20.32 – 01:39:20.98] [Người nói không xác định]:** Chắc là hết rồi ạ.
+- **[01:39:20.98 – 01:39:22.30] [Người nói không xác định]:** Chắc là nghỉ thôi mọi người ạ.
+- **[01:39:22.30 – 01:39:23.36] [Người nói không xác định]:** Muộn phết rồi, 11 giờ.
+- **[01:39:23.36 – 01:39:25.88] [Người nói không xác định]:** Ok em chào mọi người nhé.
+- **[01:39:25.88 – 01:39:26.80] [Người nói không xác định]:** Chào mọi người nhé.
+- **[01:39:26.80 – 01:39:27.64] [Người nói không xác định]:** Chào mọi người.
+- **[01:39:27.64 – 01:39:28.98] [Người nói không xác định]:** Em cảm ơn mọi người nhé.
+- **[01:39:28.98 – 01:39:30.60] [Người nói không xác định]:** Cảm ơn mọi người nhé.
+- **[01:39:30.60 – 01:39:31.48] [Người nói không xác định]:** Cảm ơn anh Phúc nhé.
+- **[01:39:31.48 – 01:39:32.36] [Người nói không xác định]:** Chào cả nhà.
+- **[01:39:32.36 – 01:39:34.66] [Người nói không xác định]:** Ăn uống đầy đủ béo tốt để anh em...

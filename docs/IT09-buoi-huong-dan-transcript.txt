@@ -1,0 +1,743 @@
+Ừ tất cả ok ok anh lại tưởng đi học riêng mẹ mình em ơi bác Quỳ đây tôi chưa có cái file setup
+bác gửi lại cho tôi chắc là xong buổi này em gửi lại cho anh ạ Ok ok cái file setup hôm nay là môn gì nhỉ
+này là hả IT09 IT09 lập trình hướng đối tượng lập trình hướng đối tượng là lập trình hướng đối tượng là
+sử dụng SQL Manager gọng với cả thằng thằng thằng thằng ấy thì phải đúng rồi đúng rồi cài sớm đi tranh thủ
+sớm mấy cái đấy đi xong test đi bởi vì là thằng 2016 nhưng không chạy đâu nhầm thằng 2026 ở 206 không
+chạy đâu đúng rồi nhưng mà cái này em gửi bản 2022 cho tất cả mọi người tất cả theo bản đấy bản 2026 nó
+là cái bản 2026 nó là cái bản bản 2026 nhưng mà mới ra tung ra được cái bản không biết đi sao mà không
+nó không chạy được nó không tôi thích được cái cả report luôn đúng rồi nó không hỗ trợ hết đành
+mọi người ta nói mỗi người khác nhau mà đối liên tục ý hôm qua định cập nhật lên nó đang đang bảo là
+cái bản nó đang sử dụng nó bản của bạn đang sử dụng là professional 2012 nâng lên 2026 nó chuyển sang
+sử dụng là không mình tìm pháp mỗi cái gì nó chỉ hợp mấy cả thằng 2022 tìm mãi không được cái bản
+2026 đến cái gì mà đấy nhưng mà cái quan trọng nhất ở trong này này nó lại không phải là cái phiên
+bản của thằng thằng thằng Visual Studio mà là cái phiên bản cái mà củ chối nhất của nó nó là cái thằng
+tương tích được cùng với cả một vài nền tảng thôi chứ không phải là cái thằng nào nó cũng cũng tích
+hợp được đấy mình lấy tốt của thằng 2022 nhé mình chạy sang thằng 26 vẫn lên Ok nhưng mà xuất báo cáo
+không được thế 12 đấy còn mất tiền nữa anh ạ em tìm mãi với cái bản kia chán luôn được rồi Ok bỏ qua
+tương tính chứ mình chỉ phục vụ cho cái vấn đề được cái thích cử và để sang là cái cái crystal report
+crystal report đang sử dụng món lạc bạn anh em đang là của nó đây nè prm a crystal report đang sử dụng là
+12.0 13.0.34 thì đúng rồi nó chỉ sắp cho thằng đấy thôi là đúng không ai ti không chín cái công chín đấy
+rồi Anh em cải sớm đi bởi hình như là trong cái file này là cái file của nó đây này cái file setup nó
+có tất cả những hướng dẫn liên quan đến cài đặt với cả kết nối đi đi rồi có một bài cái chú ý trong
+đấy nên là bằng cái này biết rồi là sau sau anh gửi lại cái file setup tại vì cái được trước em gửi cái
+file cái bảng rồi sao chắc là sẽ để em gửi lại với cái gửi lại đi anh ơi em thử cái mẹ nó nháy đại lốc
+pháp luôn đéo cài được để xong buổi này rồi em gửi lại tại vì cái với lại cái Crystal Report chắc
+em sửa lại cái cái cái để ấn nhấn một phát để cài luôn có nhiều anh chị là cài nó bị thiếu thiếu nhiều
+cái nên nó hơi khó khăn nên để em đang sửa lại cái đoạn đấy để gửi lại đây chắc là cũng đông đủ rồi
+chắc là nhớ bạn chửi khai luôn nha nói cho mọi người chú ý nghe và chào mọi người nhé hôm nay em
+thì quạt đấy hôm nay buổi gọi là hướng dẫn mọi người về cái môn IT09 này thì chắc em bắt đầu luôn
+thì về phần môi trường chuẩn bị thì nó có gồm 4 cái đầu tiên là về phần alo alo alo anh ấy đúng không
+có mọi người nghe bình thường có có nghe bình thường có nghe bình thường có nghe bình thường mà anh đừng mà em tiếp tục nhé
+về phần môi trường thì cần 4 cái là đầu tiên về cái ví dụ thì là bọn em dùng bản 2022 là bản này bản độ ổn định nhất của thằng
+thằng nhóm quan này thì tiếp theo phần thằng nét ngốc phong quốc hàng chấm nét phong quốc thì thằng này khi mà
+mọi người cái chạy cái file theo dẫn ấy thì nó ra một cái nó sẽ là ví dụ cho tôi thì ở phần này nó sẽ có
+cái mà mọi người phải chọn để mọi người chạy được cái bố rách mình lên thì nó là phần này là phần laptop
+đi vô lớp mình thì nó sẽ phần nó chính là cái là nghe bước chấm nét phong quốc này tiếp theo phần SQL server
+thì phần này liên quan đến phần chạy dữ nhiệu db cho cái dự án của mình thì cái phần này thì em nghĩ là mọi
+có mọi người làm bật ở dĩa mua ID IT10 thì bọn em có gửi file hướng dẫn để mọi người cài đặt và chạy
+rồi thì phần SQL này thì tiếp theo là phần như toán quen phần
+phần Crystal Report thì phần này phần báo cáo thì thì báo cáo trên cái gọi là dự án của mình thì phần này
+gọi là để ăn điểm chứ không phải là phần bắt buộc nhưng mọi người muốn thêm điểm thì mọi người gọi là
+cài thêm thì vào từng phần 1 về phần sử dụng về phần này gọi chạy ứng dụng thì em gửi của người là
+thuộc của dự án thì nó sẽ trên mấy phần phần setup và phần thuộc code bây giờ phần SQL thì trong phần
+đây nó sẽ phai là chấm SQL thì mọi người chuyển việc gọi là mở nó lên
+thì nó làm file gồm các câu SQL rồi nhưng mà chỉ được copy và mở cái thằng SQL server của mình lên
+và con lấy nó chọn lưu cười ở trên góc bên tay trái để chạy cái số ít này mọi người bị cân chút
+rồi chạy xe thì nó sẽ chạy đi cho mình đây bao nhiêu này đã thành công rồi
+đây là phần database sau khi đã chạy xong database thì một người vào để chạy source code
+và chạy phần source code thì nó sẽ có một file là file chấm .sln này thì nó thể kích thẳng vào lỗ
+để mở lên hoặc là mọi người có thể mở bằng cách là tìm cái thằng ví dụ này đi được sử dụ code 2022 người chọn
+vào đó và tìm đến cái file
+2.sln này
+và bằng bộ phần thì source code thì nó sẽ mở source code ra
+con con con cho anh nhớ tí cho anh nhớ gì Vâng anh hỏi Ủa xa lệ anh trưởng ơi anh lại là cùng lớp
+anh lại là cả cả cả cả cả 23 ở trạm khác đi anh ạ Ừ ở trạm khác trọng khác ở trạm khác mà anh
+ông nhắm tin đi chứ ông có nghe gì đâu mà anh em tiêu dụng nha Ừ ok bằng thì trên source code nó có gọi là
+những phần một phần liên quan source code xử lý nghiệp vụ xử lý logic các kiểu vào phần nó sẽ là liên quan đến
+form giao diện thì mọi người nhìn cái anh cần nói nhiều chữ xí xác này nó sẽ liên quan đến source code
+liên quan đến xử lý logic này và phần ai cần nó hình cái vuông này thì nó sẽ là cái phần giao diện
+thì người muốn mở giao diện mọi người chuột trải đó và tìm cái phần view dây thì nó sẽ đi ra phần giao
+mọi người em nói qua về phần là đã tới đây thì bằng hữu chai được phần này bố đích này mọi người phải
+còn lại để tìm ra tao đây của mình thì mọi người không biết nó gọi là cái phần cấu hình đây ở đâu mà
+người có thể cắt xuống chết và tìm cái phần thì cái tựa này xeo xp và phí nôn mọi người sẽ thấy bằng
+phần cấu hình của mình về phần cấu hình sẽ lấy đâu thì mọi người có thể lấy ở bằng cách mà vào trong
+thằng Server Explorer này lấy tên này nó có tên nó cố hót bấm protein thì nó cũng có có có hiện ở tên đây
+này là nó cố hát xeo xp hoặc là người có thể con đích thẳng luôn ở trên thằng Visual Studio này thì nó sẽ
+chọn một phần để con đích là mọi người chọn vào tù này nó sẽ phần connection to database mọi người chọn
+nó ở đây mọi người chọn vào phần ở đây hiện nay như này thì mọi người chỉ ngõ đến cái giống cái ở trên
+phần database là cái tên này nó sẽ quản lý sản phẩm
+thì ở đây mọi người chọn đến cái tên này nó sẽ là cái phần này phần database database là cái tên này nó sẽ quản lý sản phẩm
+và bỏ kê thì nó sẽ có lý kênh nó ta bình mình thì ở đây mọi người chuẩn phải của nó nó sẽ ra phần
+của tìm hiểu phần cố ti bên tay phải này sẽ có phần connection connection string này thì nó sẽ có cái Data Source
+nó sẽ có cái này và thay thế vào cho thằng này mày có hết cái phần sau cái dấu bằng của thằng Data Source nó sẽ là thằng này
+để phần liên quan đến connection để ta bây thì phần tiếp theo phần về phần giao diện thì phần giao diện
+thì phần giao diện nó thì phần giao diện này nó sẽ có một cái này gọi là để view ra các cái ô hoặc là cái gì đó
+lút bất tình ở trên cái giao diện của mình thì mọi người nếu mà người không hiện nó một phần là phần Toolbox
+nếu mọi người mà không hiện thì mọi người gọi vào vật view mà tìm phần Toolbox để cho nó chỉ ra ở đây
+tìm phần giao diện thì giống như cái ô Facebook này ở môn này quan trọng phần là hai phần một phần là
+Textbox còn phần Button thôi thì mới có cách để tìm ra lời cô đấy nó thích bóc để kéo vào
+một giao diện mà sẽ hiển thị ở đây ở phần lúc này mọi người chuyển việc đổi tên ở góc bên tay phải nó
+có thể là đây phần lên nó bây giờ đổi tên theo gọi là quy tắc của nó là sẽ là txt xong rồi tên ý nghĩa
+của ô đây làm gì những người khác là được tiếp theo về phần Button thì nó cũng tương tự như phần tích
+một người chỉ có Button là sẽ ra sẽ ra ở trên đây bạn được kéo thao tác là chuyển kéo chuột không là
+thảo trong cái mặt lãng diện này của mình là được cũng tương tự như thế thì ví dụ như phần
+là sự kiện của từng ưu thì những nút lưu rồi thì nó sẽ có một cái là phần ở đây thì nó sẽ
+khoản lý tất cả các cái như quan đến gọi là sự kiện của nó có một tình đấy đây ví dụ như bọn em là
+chỉ có hiện là click thì mọi người có thể gọi là chuột phải gọi người bấm vào rõ được bấm nắp bồ và
+nó sẽ ra cái đoạn code như quan đến đoạn xử lý đấy ví dụ đoạn code này là gọi là và đi đến xong bắt đầu sẽ
+dùng các sản phẩm và chắc cho để gọi là để thực hiện là bếp hoặc là y sức vào trong các bây
+đấy phần giao diện còn mọi người muốn xem source code code xử lý của nó trong cái phần trong màn hình đấy
+thì mọi người chuột phải vào tìm phần ghiu code thì nó cũng sẽ ra tương tự như là mình bấm click ở kia
+kết hàm là cái cái vườn của lúc là các ô trên giao diện cái phần liên quan phần giao diện
+nếu mà vào phòng thi mà gọi của các thầy các cô muốn gọi là mọi người tạo ra một màn mới
+mọi người bắt đầu code lại từ đầu mọi người chuyển việc bấm màu cái mọi người chuyển bấm và chọn lưu
+item mọi người sẽ tìm đến phần nó sẽ có phần là Winform rồi chọn vào đó và thực hiện đổi tên
+và bấm app thì nó sẽ tạo ra ra là có thể tạo ra một màn như này bây giờ có người sẽ gọi là
+thực hiện kéo thả là kéo thả
+đây em ví dụ như vậy và người kiểu muốn hiệp thị một cái label gì đấy ở đây thì tìm cái label
+và trong phần property ở đây vào bên tay phải thì nó sẽ có những cái liên quan để mọi tố hình như
+có một phần thì chị lên đấy hiện cái gì nó sẽ phần tách thì người sửa ở đây ăn vào đây khi mà đã có
+cái này rồi mà mới hiển thị lên trên cái cái cái chức năng của mình hiện tại đang chạy lên thì nó
+đã vẫn chưa có nhưng muốn thêm cái màn này vào trong cái phần danh mục này của em ở cái này là
+3 hôm qua là buổi qua em có Tết Tết qua chưa xóa thì đã thêm một cái nữa gọi là kết dễ hơn thật nữa
+và thêm một cái kết hay vào đây thì ngoài thực hiện vào thì phần main nó sẽ một cái form là không nên
+một cái view đi ra để nhìn tìm cái màn đấy cái màn mà khí chạy lên đấy thì mày cũng gọi là trường
+ở đây theo ta bấm đây đây là phần cái thanh này nó gọi là thanh anh tát ba tác con chôn đúng thì nó
+gọi là cái chữ tích kia thì bởi tích của đấy là bạn thêm cho nó được kết hay không thích ra ngoài
+bây giờ chỉ vào đó cố rồi Nhưng mà như này thì nó chưa khi mọi người bấm này nó chưa chưa ở trên
+cái sự kiện nó vẫn chưa ra cái màn của mình cần thì là mình cần gắn vào cho nó gọi là mình cần
+gắn và thực hiện vào khi mà bấm một cái hay sẽ phải mở ra các bạn vừa mình mình đủ thêm vào bằng
+thì mọi người sẽ vào phần này màu người bấm view view code này là quên đi đi ra không phải chọn đây
+chọn phần này màu bấm đắp bồn ngồi bấm thích hai lần vào cái ô đấy thì nó sẽ ra thực hiện click của
+cái thằng thực hiện click của cái thằng đấy thì ở đây mọi người sẽ việc gọi đến cái cái cái cái file
+tạo mà chép 3 thì mọi người gõ chép 3 nó sẽ gợi ý ra đây 3 không rồi nó sẽ có là tạo mới thằng này
+không phải chuyển ra thực hiện cho nó là sâu yên lúc như này bây giờ mọi người không còn trước nhé lại
+để lưu lại mọi người thực hiện chạy lại thì nó thì nó đã hình thị bấm đây nó sẽ hiển thị như này
+mọi người bấm gọi là muốn có thêm sự kiện gì đó mọi người đọc các cái là cái hàm cũ nó biết thì
+người có thể đọc và tham khảo đấy để có thể có thêm phần này thì đây phần giao diện tiếp theo phần về
+bọc phần báo cáo về phần báo cáo này thì ngồi chỉ cần bấm click double này trước khi muốn xem
+báo cáo này mọi người phải cài bắt buộc phải cái phần ở phần được phần là Crystal Report thì phần này
+vẫn đang gọi là đang update thêm cái file để ngoài chỉ cần click vào cái file này chuột phải vào và văn
+thì nó ra như này xong rồi bấm lên tên tôi để cho nó cài thôi tại chỗ này em đang vẫn đang xử lý tại vì
+gọi là máy ít mọi em nó gọi là nhiều code sẵn rồi nên là khi mà chạy nó không ra mấy cái lỗi của người
+hay gặp không không không tính trường hợp đấy nên rồi em đang gọi là tích hợp thêm mấy cái phần nó bị
+cái này rồi để có gì sẽ gửi lại cho người sau một bài bởi nữa khi mà cài xong ấy thì mọi người
+muốn biết nó ăn đây chưa bấm vào phần tạo mỗi file như tạo file giao diện ở đấy thì nó sẽ ra một
+một phần phần reporting thì nó ra cái phần Crystal Report này ngoài đặt tên nó này
+nó sẽ ra màn như thế này thì ở phần này có thể chỉ cần chọn cái mặc định của nó và bấm ok
+phần này sẽ connect đến database để lấy được cái cố xe điu để hình ứng dưỡng thì ở phần này
+chọn là cái phần là cái phần là orla db ado và chọn phần đây nó chữ của video của sql server và
+người bấm like ở phần này nó giống phần connection nhảy được database trước đó thì đây tiền trần suốt
+chọn sql server và chọn tích cái tia vào chọn cái database của mình
+thì nó sẽ ra cái đây mình ở trong phần database thì mình phải chọn đến cái mà mình muốn hiển thị lên
+phần hình ứng dữ liệu của cây bồ này hoặc là dữ liệu của cái phần là mà cô sẽ đi rồi thì con có
+biết sẵn một cái hàm nhưng con ấy xử lý báo cáo thì báo cáo rồi nhưng mà chịu chọn nó là report này
+sách sản phẩm này bấm cái tên cho sang và bấm like ở đây mọi người chọn đến các chọn các cuộc
+mà mọi người hiển thị trên báo cáo mọi người chọn ô này hoặc là cho một hai cô cũng được rồi bấm like
+ở đây nguyên quan phần group buy nhóm lại là tư tư còn này không cần thiết lắm thì mình ấm phí lý
+rồi cái nó sẽ ra phần báo cáo như này thì phần báo cáo như này thì mọi người gọi là muốn thêm cái
+thép đơ hay gì đó vào tại vì khi mà ở đây nó chỉ hiện ra thì chúng ta muốn cái gọi là nguyên liệu
+thôi chưa nên hiện ra kiểu các cổ đấy nó là cái gì hay là cái gì thì mọi người phải thêm các cái gọi là
+nó vẫn ở bên phần thuốc thì ngoài bấm phần thuốc này nó vẫn vẫn ở phần view
+bấm ra thôi mà kéo vào ôi vàng để cho hiển thị thêm cái ô mà mình mong muốn hiển thị đây nó là tên
+sản phẩm thì phải như mã sản phẩm lên được mà sản phẩm mà tích ra nó sẽ hình thị và chụp cũng kéo
+thả nó giống thằng màn hình nhiễm thụ tảng kéo tháo thì nó sẽ ra phần báo cáo còn em đã tạo sát cho
+nếu người nếu người mà chạy không được ấy thì mọi chuyển mở vào thì ở bên phần document outline nếu
+mọi người không có phần này thì mời vào phần view này nó còn ở order window thì mọi người sẽ thấy cái
+phần document outline mọi tích vào thì tự ra ở đây nó phần data field nếu mọi người đang không có
+nó đang chưa có đếch được thì chỉ cần việc chuẩn phải và chọn phần data và chọn đến vẫn là tương
+tự như như lúc mình tạo lấy thôi và chọn đến cá những mỗi ngoài ra bảo chút rồi là cái xanh thì
+cái báo cáo này anh nhìn cho nó chẳng anh chả hiểu nó hiển thị kiểu gì này thì cô giáo có hỏi là
+tại sao nó mát thế này thì trả lời sao em mình cho thả mày nó chỉ là mình kéo tháo anh có thể sửa lại mà
+đây nó mặc định của cái thằng Crystal Report kia khi đã tạo ra nó sẽ gọi là phim hết ra như này không biết mọi
+người có giống mình không thì mình thấy đã chẳng biết là báo cáo này đang hiển thị kiểu gì để để hiểu
+nó hiển thị các bản ghi mà anh ấy khi nào nó ra file rồi tt khi mà suốt tay nó mới đẹp còn như này nó
+xuất ra nó mới đẹp đúng không xuất ra đẹp đúng không còn nó hiển thị lên cái này nó xuất ra kiểu rạm út
+còn đây là đang thiết kế báo cáo thì nó phải có các sách sơn hết các thứ thì cho Ok Ok đây là người ta
+nhìn kìa máy chạy lên nó sẽ ra như này Ok là nhìn nó hơn Ok mình hiểu còn ở kia chỉ là hiển thị ra một
+dòng thì nó sẽ lập lại dữ liệu dữ liệu mà anh có lập lại để nó hiển thị ra một cái bản như này chứ không
+có lập lại thị thẳng như này thì nó như thế thế lại nhỉ vâng đây thì phần này có thể gọi là bấm nó không
+có anh bấm con thích lại với cái đêm tư mình mà tạo mới được make new con thích tình này ta mới
+có thể giống như vậy thôi mà chọn lại đến cái phần có cái đi của nó bước sang để nó hiển thị lên rồi
+thế đây toàn bộ phần phần chạy code
+tiếp theo đến phần tiêu chí của cái môn học này thì phải tiêu chí môn học này thì nó có cũng nhiều
+phép đấy thì vẫn chưa hình bốn phần này phần thiết kế giao diện chương trình con này vẫn em hướng dẫn này
+đặc biệt các bạn để đi bộ của cô lấy ra hay không có cô hay về nhưng mà bạn nào cũng lấy ra một cái
+con giống nhau mà cái đấy không đếm phong chung với anh ạ nó là không chung chứ không phải lấy đâu mọi
+người có thể kéo thả lại gọi là chống khác nhau tí nhưng nó đi không chung của nó rồi nên là có thể
+có thể phần hiệp tị này đâu anh ạ Cái cô thì hồi sâu ta là được không vâng rồi Thấy cô gọi là em làm
+này ra kiểu gì thì kiểu gì thôi thì anh cứ thao tác ngại nhiên vừa làm được tạo mới kiểu để gắn nó
+vào tức là mình biết cách tạo biết cách làm được thầy cùng chẳng quan tâm đâu mong mong là biết cách thôi
+bởi vì là bản chất mọi người hiểu như thế này cái thằng Crystal Report nó là mình cứ hiểu đơn giản
+là một nền để tạo báo cáo còn việc mặt chỉnh sửa báo cáo hoặc là báo cáo nó có form như thế nào
+ấy thì đấy làm việc khi mà mình đưa ra và mình có một cái cơ sở để mình thiết kế thôi cái kiểu kéo
+thả kéo thả nhưng bây giờ ví dụ mọi người cần bao nhiêu một ví dụ là ở bên hàng này có đều là số tứ tự
+này bên hàng này nó là dòng A dòng B dòng C dòng D dòng A dòng F cái gì đấy thì đấy là do cái mình mình
+cứ hiểu đơn giản là do cái tư tưởng của mình hoặc là cái cái mà mình muốn làm rồi nhưng còn bây giờ là
+cái thằng Crystal Report nó chỉ là một cánh nha bây thôi anh nhớ em không vấn đề là ông có mà mọi
+mọi người là mở cái cô sẽ đi ra là sao thì em ra hỏi là tôi yêu cầu thịt thêm thì không hay bộ gì
+còn mở đấy ra là xong nói thì có biết cái này là xây sau đấy chứ cái này là đã có gì đâu ra mà mở
+không còn tuấn nó có sắp cho mình một cái rồi không nhưng mà bây giờ nhé bản chất bây giờ mình phải hiểu
+một câu chuyện là như này này ví dụ nhá ở trong một cái bài bài của mình nhá Ví dụ bây giờ mình làm
+xong một cái bản báo cáo và mình làm xong một cái thao tác gì đấy mà bây giờ thấy cô yêu cầu này chẳng
+hạn này xong thấy cô giúp bạn bây giờ em xuất cho tôi một cái bản báo cáo Ok rồi xuất ra các bản báo cáo đấy
+thì anh nghĩ rằng là khả năng là ở đây là cái bước này nó là cái bước để mà mà gọi là mình tạo ra hoặc
+là mình đích hướng ra một cái bảng báo cáo đấy chứ con bản báo cáo này thực ra là nó đã có rồi đúng không
+đúng không anh ạ nó chỉ nó có sẵn rồi mà mình hiển bấm này nó có sẵn rồi còn đây nó chỉ là cái bước
+để mình hiểu rằng là cái cách để mình tạo ra được một cái bản báo cáo dựa trên cái nền tảng của thằng
+đó là như thế nào thôi tránh trường hợp mà lỡ đâu tự dưng cô quay ra cô bảo ơ tại sao tự dưng em cho tôi
+ra được một cái bản báo cáo như thế này thôi tôi không thích như thế này em tạo ra một cái bản báo cáo khác
+nó ngắn gọn hơn mà tôi không thích có cái cột này như vậy chẳng hạn thì là mình cũng có một cái gọi là
+mình cũng hiểu rồi là mình hiểu rồi mình tạo ra được một cái bản báo cáo đó là như thế nào
+mà mình sửa thêm cược thêm sửa cột các kiểu vào đây bấm xóa đi được bấm gì đi là mất cái bất cái
+dòng đấy mà thầy cô bỏ vào bây giờ không muốn cột tên đêm tên sản phẩm này nữa thì các em làm như
+nào mình vào đây mình kiểu việc xóa đi đã không hiển thị nó rồi xóa đi như này nó không hiển thị nó
+rồi Thầy cô chỉ biết mọi người làm cách nào thôi chứ mọi người không khỏi sâu quá đâu
+nhưng mà anh muốn hỏi một tí tức là tại ý là đã có cái khóa nào còn đã có cái khóa nào là đã từng
+có một bạn nào đã được cô yêu cầu là tạo lại một cái báo cáo như thế này trước cái này chưa đâu anh
+ạ Tại vì cô chỉ cần biết quan tâm mỗi là anh chị có biết thao tác ở đây này không chửi ra mình cái
+phần cái môn này chửi thao tác trên giao diện thì ít nhất là mọi người phải biết cách chạy các thứ thứ gì
+nó bản chất nhưng nó vẫn kiểu giống kiểu bảo vệ ý là không không mình mình phải hiểu được là cái
+báo cáo nó nằm ở chỗ nào các thứ mình kéo thả nó như sao nếu mà để mặt tại vì cái này cái môn này
+thao tác code hay là các thứ kéo thả các thứ nó cũng khá là lâu hiểu gọi cho dù là mình hiểu nhé mình
+hiểu mình biết làm nhưng mà thao tác các thứ nó cũng khá là lâu nên các cô chắc cũng không làm khó đâu
+thầy cô cũng không có thời gian đợi một lớp nhiều người phết ấy nên là mỗi thầy cô ở bên mỗi người thầy cô cho hỏi
+50 phút thì ngồi 50 phút đấy ngồi kéo thả không có thời gian á
+ngồi ngồi code nữa thì không đủ được bởi vì là thực ra là trung bình như theo anh được biết thì là một nhóm á
+nhóm á thì nó sẽ có thời gian thời gian để mà nhóm chuẩn bị cũng như là làm là nó chỉ có rơi vào tầm khoảng
+25 phút đến 30 phút trong một nhóm 6 người
+thầy thường là có nhưng mà cô sẽ hỏi những phần nào là chính vậy thì phần giao diện em phần giao diện
+là bạn bạn sau lại cái chỗ tiêu chí mà phần tiêu chí 4 cái phần giao diện này khai thác cơ sở
+dữ liệu làm việc bây giờ tôi tố thích hợp ứng dụng trước này em để nói lại chỗ này kiểu tiêu chí đầu
+học ấy thì là mình sẽ biết cách là tạo cái giao diện bằng cái Winform tức là cái đoạn kéo thả mà
+lúc nãy bạn hướng dẫn với hai là mình sẽ biết cách kết nối từ cái Winform đấy kết nối với các sở
+dữ liệu làm sao để sâu được cái dữ liệu từ đệm da bay của mình lên được cái thứ ba là cái report thì
+mình sẽ biết cách để xuất cái tạo cái report đấy và tích hợp vào cái không thể ứng dụng của mình từ
+cái thứ tư thì là nó về cái làm việc nhóm và cái thăng điểm của nó là 331 còn cái tức là nghĩa là
+cái ba yêu cầu đầu tiên thì nó là mỗi cái thì là ba điểm còn cái mà làm việc nhóm thì auto một điểm
+thì cái đấy chắc là có rồi hầu hết như là có không cần phải không cần quan tâm cái đấy về cái câu hỏi thì
+cái cái phần mà cái phần mà một anh hỏi thêm tí cái cái phần ví dụ như cái phần mà có nhiều cái tiêu
+chí 2 với tiêu chí 3 thì thấy gần gần giống nhau đó vì có như thực tế là có như khai thác cơ sở dữ liệu
+có thể thêm sửa xóa vào trong database luôn đấy tao tắt phải thêm giao diện mà mình có thể thêm giao diện mà mình có thể thêm
+dữ liệu mà tắt phải thêm giao diện mà mình có thể thêm dữ liệu mà không đáp đây đây nó như này ạ ạ
+cái thao tác được cơ sở dữ liệu là mình có thể thêm sửa xóa và trong database luôn ý tao tắt ở trên giao
+diện mà mình có thể thêm dữ liệu mà không đáp đây đây nó như này thêm mới
+bây giờ này vẫn liên quan đến phần gọi là thao tác với cơ sở dữ liệu ấy một phần kia gọi là mình
+chỉ còn gọi là phần kết tích hợp và tích hợp mà thằng Crystal Report thì bọt vào thôi và mình sẽ gọi là lối
+thằng Crystal Report đấy là database của mình và mình hiển thị lên trên cái phần giao diện của mình thôi chứ không
+dữ liệu là phần ấy phần thao tác điểm dữ liệu của mình à à ừ ừ cái gì gọi anh nói lại cho em biết
+em không nên cho cái làm được thiếu chỉ là để kết nối được với các bây giờ một thiếu chín nữa là mình
+có thể thuê được dữ liệu thao tác kết thúc thêm sửa xóa thiếu đúng rồi đúng rồi đúng rồi đúng rồi
+phần kia là phần phục vụ hiển thị thôi phần báo cáo thì là phần phục vụ hiển thị thôi còn ấy phần
+đùa là mình thao tác để ta bây giờ nó mới phần này phần thao tác mấy cả dữ liệu đứa điệu đấy
+chân chưa rành hay như thế chứ không phải hay đúng nhau em nghe như này là cũng khá lâu đấy bấm được như
+này là cũng mất khá lâu đấy chắc là cô cũng không chờ như thế đâu em nghĩ là kiểu gì thầy cô gọi là phân
+đúng rồi gọi là chỉ hỏi là phần em ạ vui án em làm phần nào thôi thì có lấy cái tập trung mọi người
+muốn một ngày một phần rồi vào cái cái này lớp 1 chi trước vốn lúc hai chắc là phải vài tháng có chi
+đúng vậy ạ gọi khóa hay mà đợt cái muôn ai tư công chín này mà nộp cái đợt này nộp cái bài tập
+thì nó chắc là tháng 10 này giữa tháng 10 thì lấy sẽ đi còn đâu mà bây giờ mới học như kiểu bây giờ
+được nhóm thì còn lâu còn thước đầu năm sau chưa còn phải nộp lại cái bài tập lớn hỏi bài này hai cái
+tháng 10 là tức là bởi vì là hôm qua anh đã đọc lại cái tài liệu của bên phía tất là đợt đại ý là
+cái thamai của bên phía nhà trường rồi thì thứ nhất là cái khoảng thời gian cái khoảng thời gian để mà mình
+có lịch thi online cho cho năm 2026 cuối năm 2026 đầu năm 2027 là chúng ta sẽ có hai đợt thi ok chở
+chúng ta sẽ có hai đợt thi cái đợt đầu tiên là được môn mới đây này là của môn mới đây này là giữa tháng
+10 ok chở giữa tháng 10 tức là tối thiểu là tầm khoảng ngày 10 tháng 10 đến ngày 12 tháng 10 là
+chúng ta sẽ có lịch thi và có khả năng là chúng ta sẽ thi vào ngày 15 ok chở để hoàn thành kỳ cũ nha
+để hoàn thành kỳ cũ nha anh chưa nói lên kỳ mới nha bởi vì kỳ mới của mình là cái kỳ mà mình đang học
+thì anh cứ tạm thời anh gọi là anh gọi nó là kỳ mới ok chở là cái kỳ cũ mà hiện tại bây giờ là
+mình đã học rồi và mình đã thi các cái bộ môn tập trung rồi thì cụ thể là chúng ta sẽ thi vào giữa tháng
+rồi và nếu như cùng lắm là tuần thứ 3 tuần thứ 3 của tháng 10 là chúng ta đã phải thi xong rồi và lúc
+đấy là chúng ta đã phải có bằng và gần như là tầm khoảng tháng 11 là chúng ta đã phải có bảng điểm rồi
+và tầm khoảng đâu đấy nếu như không lầm tháng 12 tháng 12 sẽ là tháng để kết thúc cho kỳ này
+cho kỳ của đầu năm 2027 này đúng rồi của năm 2027 này thì anh nhớ không lầm thì khả năng là đầu tháng
+một của năm 2027 thì chúng ta sẽ có lịch thi sẽ có lịch thi của của cuộc cuộc cuộc cái kỳ cuối năm năm
+năm 2026 này tôi đã ý là học kỳ 1 của năm 2027 đâu hình như em nhớ là cái cái cái cái các cái môn mà
+hiện tại đang học thì có khả năng là tầm tháng 11 sẽ thi có thể là và sau đấy Ừ đúng là thi offline còn
+tháng qua tháng 1 thì như lại đóng tiền lại nguồn mới luôn đấy tháng 12 thì có vứt đáp luôn à Vâng em
+hình như em được trước em thấy thăm lai là như thế mình cũng hỏi nhanh tới đây nhanh nha để học để mình
+học thôi Nếu như mà thế thì bị nhanh quá đấy Nếu mà thế bị nhanh quá nữa bởi vì là anh thấy là hình
+như là kết thúc của kỳ này nó là tận tháng 12 cơ mà Vâng anh thì đợt này em cũng chả không không hiểu
+các đường nó đẩy nhanh như tiểu anh không thấy đợt này cũng cũng nhanh đúng không đợt này thi cử các
+thứ cũng và bài tập lần rất cũng dồn nhanh được không đúng không thích không chú ý có đúng không không
+từ từ từ từ từ từ đây đây cho anh xin mấy giây bởi vì là hôm trước anh có một cái tài liệu anh đã
+đọc qua cái thằng đấy rồi thì nó cho đây chờ anh một tí anh tìm anh tìm ra được cái thăm lao anh tìm ra
+thằng này rồi nói về cái đấy đấy ạ em có ý kiến là thôi để kết thúc cái thằng là giải đáp về môn
+học phải sau đó thì mình muốn sao đổi thêm ok cho anh anh lúc rồi Ok mọi người rồi thì mọi người tập
+trung bây giờ nhá là chốt hại là mình cứ tập trung vào các bộ 4209 nhá Mọi người có ở trước nhá xong
+người là lăn nữa mà ai muốn hỏi gì về chủ đề sau thì ra sau nhá ok ok ok cho hỏi cái môn này tôi
+hỏi mà theo yêu nói tháng ngày hai cái gì cho nó sau môn này anh không mua này anh là anh bị bây giờ
+mới bây giờ mới học đúng không ừ ừ ừ đâu đây là em đang gồm chung với anh còn sau này kiểu gì em cũng
+cũng hướng dẫn lại mà chỗ đây là em đang hướng dẫn cho các vừa để lúc đợt mồ đấy
+anh em đang bị nhầm ở một cái chỗ này đấy là mọi người đang bị nhầm một cái chỗ này đấy là
+thứ nhất là cái bộ môn lập trình hướng sự kiện it09 chúng ta có một bài tập tổng chúng ta có một bài
+tập nhóm đúng không thì là một bài tập nhóm rồi nhưng chúng ta chưa có lịch thi chưa có chưa bởi vì
+là cái này là mình đang mới học mà mình đang học cơ mà thì mình làm gì đã thi đâu đây nó là cái bài
+tập nhóm thôi còn đây nó là một cái hướng dẫn chung để cho cả đội thi đằng sau đội thi chuẩn bị tới đây
+mình sẽ thi sau này chứ mình không phải là mình thi được tới đấy đúng rồi đúng rồi anh em đang bị nhầm
+thăm lai thôi anh em nằm nhầm bóng 2 và chuẩn bị thi đúng không Lâm 1 là chuẩn bị đây mua 23 là chuẩn bị
+thi đấy 1 2 3 là chuẩn bị thi đấy 223 thì là đang học còn 33 và 423 thì tôi không biết lắm bởi vì là
+anh đốc ba 23 với cả 223 là cùng với nhau sẽ thi cùng một khoảng thời gian còn 423 không biết
+nói chung mà mọi người cứ kỳ này mới bắt đầu nộp lần một thì mọi người vẫn là chưa chưa phải lo
+đoạn thi còn ai mà nộp thì này mà đang nộp bài tập lớn và tức là nghĩa là nộp lần 2 rồi để sắp
+anh ơi rồi em là lớp mùa 23 thì em xin phép là bây giờ thì bọn em sắp thi rồi thì em xin phép là
+anh hỗ trợ em nhá thì em nghĩ là có nhiều anh chị mùa 23 ở đây thì chắc là cũng chưa rõ các thao
+tác đâu em tham gia cả buổi hôm qua và buổi hôm nay rồi thì em thấy là cái hướng dẫn của mình khá nhanh
+thì sau đây em xin phép là anh có thể hỗ trợ em nhá thì sau đấy em xem hình thuyện để các anh chị cùng
+nhé bởi vì có thể là có thể là có anh chị biết code nhưng mà em thì em sẽ không biết nên là sẽ
+thao tác nhưng mà một người không biết gì thì anh chị có thể có thể nó sẽ ra nhiều cái
+Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Ok Bây giờ anh có thể hướng dẫn em được rồi đấy
+Các bạn quay lại cái phần gọi bài chính bạn đi quay quay quay lại đây không bạn số 3 nhóm bạn số 3 luôn
+Đây đây đây là cái file đây là cái file đấy đây Đây là cái file để mua phải để mua thôi ạ
+Còn dự án bạn ấy phần đấy trên phần code này đấy có file SQL bạn thấy không ở dưới đấy bạn mở lên
+đấy bạn có một tên kia tíu thì bạn tựa luôn này
+bây giờ mình cần chạy cái này đúng không đúng ạ
+Cảm ơn các bạn sử dụng được anh nhớ cắt chuẩn A này xQ này đấy được chạy thành công rồi này
+Nếu bạn mở đến phần là source code rồi source code lấy nó phải cuối cùng đấy bạn thấy cái cuối cùng
+bộ nó để mở ra khu vực được à ừ ừ ừ ừ
+ở phần này bạn tìm gọi là bấm control típ ép để bạn tìm đến cái phần là con đánh đến phần
+này cái này là nó bởi sẵn phải luôn mở tận anh ta thấy đi bạn ta đi nhá bạn chút phải nó với cơn
+bạn bấm thêm cho em cho nó có bắn đại bạn bạn bạn bạn bạn chính là bạn tìm đến cái chấm thuộc về
+cái cái cái cái cái cái cái tên của bạn ở bên phần server à à
+cái cái gì đâu đúng không quy đề chung trong là thuộc rồi có bạn thay thế bằng cái gì đấy
+sửa đây à cái này không phải sửa đâu à đây đây đây đúng không đúng không hay ở đây đúng không đúng không
+bấm con lên để có cái tên đấy có cái tên nó à
+đây đúng không có cái anh trước đó là trước đó là dấu chấm chấm chấm chấm chấm xuống trước không không
+chấm với sủa hay là chấm chấm chấm chấm được chấm chấm chấm chấm chấm có kẻ rồi giờ bạn chạy thử lên
+tắt này đúng không ạ thì thấy là Crystal Report à mình chưa có cái Crystal Report đâu không có chạy được đây là tí nó chạy lên đấy
+nhưng mình chưa có Crystal Report mình thấy bởi nó báo cái lỗ gì liên quan kia mình chưa có mình đang sửa
+rồi đây mình thấy cửa sổ rồi đây bây giờ bạn nhập cái quay lại cái file đi quay lại cái bên SQL của bạn
+đi đấy cho bạn tìm căn chút nào bạn tìm đến cái admin xem có cái phần user gì đó vào bảng sơ
+cái gì nhỉ nhân viên cái gì không phải phải không phải không biết bạn chưa phải không biết bạn chưa tạo lúc
+đây bấm lại của đánh thêm bồ tài khoản nhiều tài khoản bạn chuẩn phải luôn à đi lấy lấy lấy lấy
+lấy ra cái đúng không đúng rồi luôn ừ ừ cái gì tờ bờ tài khoản à ừ ừ ừ
+đúng không đó admin khẩu 1245 để đăng nhập bằng cái này đúng không đúng không Được rồi còn được phần báo
+cái này thì các bạn mình sẽ gửi lại sau cái phần lời đi quan đến từ phần nờ Crystal Report quạt kia gì để
+sao không anh thử cài này thì xem nó có lỗi cái cái lỗi đấy cũng tùy máy cái cái này đồng của mình là
+lỗi nó cũng nó cũng bị cái tình trạng là nó nháy đai lấp lên một phát xong rồi đâu mà nó chỉ đông
+dưới dưới đất xe đáp xe đáp em thử xe bằng tay đi em chạy dưới anh chạy dưới em em chạy thử
+tay bằng tay đi đúng rồi em chạy thử bằng tay đi em đừng có chạy bằng bằng bằng cái script của mọi
+người bởi vì là như anh bảo như thế này mọi người phải hiểu là cái thằng PS1 đấy nó là cái của thằng
+bao sao đúng không là về mặt bản chất là nó sẽ sử dụng script để mà nó chạy thì nó khá là hên xui
+tại sao bởi vì là nó sẽ liên quan đến việc mà các bản cập nhật hoặc là những cái library của cái
+máy viết tính của mình nó phải đúng nó phải đủ thì nó chạy một phát rồi nó chả sao nhưng nếu như mà
+trong trường hợp nó không đủ là nó không được cập nhật một cái gì đó một cái bây giờ nó thiếu ý
+thì cái việc mà người chạy cái đấy thì nó vẫn bị ra lỗi như bình thường nó sẽ làm một đống lỗi luôn
+thế nên là thôi tốt hơn hết là nếu mà trong trường hợp mà anh em mấy thì thì anh bảo thôi tốt hơn hết là mở
+nó sẽ chạy lên xong rồi là chịu khó vừa cài xong rồi vừa vừa vừa vừa sửa cho nó nhanh
+Ok anh sẽ chạy file đi bạn sẽ chạy cái này rồi đấy xong rồi nó như nào đấy mình cũng chẳng biết đâu
+làm quả nữa em dân quyết năng minh vào mạnh dạng vào cái này là extra file đi chứ
+rồi xong rồi nó ra cái gì đó anh hỏi thêm là cái như là
+này mình lỗi thêm thêm tí bất ngay ngoài đi đâu có đúng không Như cái máy trang của mình nó ví dụ như là
+cái trang mà cậu nhà các trang dữ liệu đó ví dụ như là em hướng dẫn cách mà cái phần mật con cái
+dữ liệu từ khó qua vào trong cái trang mình báo cáo là cái trang suốt báo cáo các trang số liệu nó là em
+làm làm giúp ăn là cách làm thế nào để không biết được nha vâng để làm nữa em sâu sâu bên em sâu lại
+chọn chúng tôi gửi cho anh luôn tra đi gửi cho anh con trai cả luôn nhanh nhanh gửi cho anh con tra đi
+mở ultra view lên gửi dễ yên tâm không có ai mà hết vào đây thì yên tâm anh anh anh ở bên đấy anh anh
+không phải lo không sợ anh con đọc tin nhắn của chú bay đâu sẽ không quá đâu anh anh em có mỗi tìm
+vừa thôi nhưng mà nhưng mà thôi cái này em nghĩ là để sau đi hôm nay cho lớp mà cái này đang chạy được
+rồi mà gọi là chưa phân em đi tô lại cho anh em đi tô lại cho anh đúng rồi em thích cái đó là người doanh
+rồi tôi sẽ từ mắt mình mới mấy năm lỗi này tôi chắc tôi không biết được các bạn thì đọc
+thì đọc khuyết này để bác gửi lại cái cắt xe lại cái video cho mọi người nhé
+đây cái này cũng có quay riêng cái phần của em
+rồi em nghĩ là cái trời nó chạy đi xong rồi anh easy có thể hỗ trợ một số cái thao tác vừa nãy anh
+lúc anh chị lớp 123 có thể là cùng à à à à à à à
+rồi em nghĩ là để cái này em sẽ xử lý sau thì hôm nay em nghĩ là cứ các cái thao tác ở trước
+thì phần báo cáo chắc là để sau bởi vì em đấy anh easy vừa bảo là nó cũng là phần thêm thôi
+thì mình tập trung vào những cái chính trước đã sắp thi rồi tập trung vào những cái chính nhá
+anh ơi Ok anh anh anh anh anh anh anh có thể hướng dẫn lại em một số cái thao tác
+hướng dẫn khác nhưng vẫn ấy ví dụ như là cái gì nhỉ chỉnh sửa Ok đúng rồi đúng ạ
+đúng rồi các bạn thật tốt tạp nó đi nó đang có đủ đủ ở trên góc ở giữa màn hình đây tốt
+rồi rồi rồi thao tác mới đều bạn tạo một cái phong mới đi cho dễ thì bạn chuột phải vào cái phần
+cái phần hàng hàng cho công ty ạ ạ ở đâu rồi đây là tên cái phong mà không hay là tên của bạn cứ sâu
+cái phong mà xem lấy điện rồi ạ không có sâu rồi đấy thì nó sẽ ra cái cái phần nào đấy con này nó là
+phần con chuột rồi mà nó rồi con đổi tên tên cho con đấy nè rồi tên bộ ác S thì sẽ tạo cho mình cái
+phong đây nhưng mấy bạn là không có tôi Toolbox nên là không kéo thả này thì bạn bấm vào view à
+đây cái thứ ba ở bên tay trái rồi cái Toolbox cháu có Toolbox rồi đúng không đúng không không kinh bật
+bóng cái ghi để ghi lại mà đi rồi đấy thì ý mình làm cái thao tác nhờ những anh chị khác sẽ không biết
+cái gì mới nhập Ok đấy Bây giờ bạn gọi là bạn muốn thêm một kiểu Textbox và để một cái kìa
+đúng không đúng không đúng không kéo chuyện bằng chuyện kéo tuần này hoặc bấm dữ kéo hả hả
+nó sẽ không biết tạo nên dần trước à hay là cái gì
+không chạy được chỗ này nhỉ Ừ bạn như thế nào à à Ừ không thấy nhiều máy bạn bị A của chắc khả
+năng là vừa nó chưa kịp loát ta cái từ lát đấy thì nó bị bạn kéo lại không nào kéo vào
+cái này của bạn truyền bấm và chuột bạn bấm vào cái xong bấm chuột vào bàn hình mà vẫn đây không
+bấm nhà như thế này nhé đúng không ạ cái này bạn bị thao tác khác à từ từ kéo kéo kéo vào được
+đấy nên là mình không biết là các máy khác có biết nhé không bạn bấm từ từ bàn bấm cắt cho em này
+bấm đi lại đi mà bấm chút đi rồi bấm bấm bấm bấm cạnh gó thích ở trên đấy trên trên đúng đúng đúng đúng đúng
+không biết rồi không biết rồi không biết rồi không biết rồi không biết rồi không biết rồi đúng không đúng không
+không biết rồi không biết rồi bấm vào cái đâu cái này vẫn là cái quýt show report đấy chứ
+bạn tắt đi bạn bật lại cái video này tại vì chỗ này Bill không được tại vì đang cái cái số code này
+nó tích hợp rồi nhưng mà chưa cài được ấy thì Bill nó lỗi rồi đúng rồi mà tắt đi bạn bật lại xong là bạn
+kéo thả lại không được tất cả cái tất cả nhiều cái nó thỉnh thoảng nó khi mà bạn sửa giao diện ấy
+thì nó chưa kịp loát lên thì mình phải gọi là xong là Bill lại xong bạn mở lại thì nó mới hiển thị
+giao diện nó xếp bị nhiều lỗi liên quan kiểu kiểu thế mà vào bấm vào cái giao diện mà không hiện ấy thì bạn
+được thực hiện như thế thì nó mới hiển thị được cái giao diện lên à à à ừ ừ ừ ừ ừ ừ
+trong lúc trở lên thì anh nghĩ rằng là khả năng là chung nên cả lại win em ạ anh nghĩ chắc cũng khắc
+phục được nhiều lỗi đấy chứ anh ạ ừ ừ ừ đây này lại còn có cả một dàn lỗi mới đây này có khi không
+tự nhiên rồi đó là kể 10 vào mình cũng sẵn cả win 11 lỗi lắm cái win 10 giờ nó có support không chạy
+được cái library của nó không cái gì cái gì mà nó kéo lại thử là bạn ấy mà kéo lại lại à à à ừ ừ ừ ừ
+nó vẫn là cái thao tác nó khác nhưng mà cái áo phút như thế này là đúng chưa đúng rồi đúng rồi đúng rồi
+ừ ừ ừ ừ ừ ừ ừ ừ ừ ừ xong xong rồi lại là lại là không cần đâu không cần đâu mà nó sẽ khác
+thì của bạn là do cái xét tinh của cái thằng video này chứ không phải là tôi đâu mà không phải
+đâu có cái máy đâu có thể chắc là xét tinh giá trị về thao tác thôi nhưng mà về về cái áo phút thì
+vẫn đúng không vẫn đúng đúng đúng đấy bạn ơi chuột phải đó để bạn thêm cái cố ti của nó
+tên nó là chỗ nào nhưng mà dưới dưới đấy nó cách bốc một cái tên bạn đổi tên nó để sau mà tận dụng
+thì bạn phải gọi vợ theo tên của nó không biết đấy không giấu không giấu không cách rồi đúng không
+gọi là nó có quy tắc là tên nó sẽ là txt nhiều là lúc nhiều cái tốc là txt không là biết hoa chỗ
+cách kiểu thế này nó đúng không em tư cách cho nó như là được chưa được đường này à à ừ ừ ừ
+đây là phần là phần tích bóc của bạn kéo thêm tư tưởng nữa bạn không còn chút này là bước kéo đâu
+đúng không đúng không có cần phải có phải còn trên gì không còn trên sắp tốp lép quay các kiểu không
+anh kéo thả như không có các góc anh yêu mà tất cả các ngoài mà có áp được hết được mở to mà nó tự
+tự tưởng là các câu có hỏi về ô tôm không anh ấy cái đấy cao siêu quá rồi anh ạ cái đoạn mà bạn được vào đặt tên các cô có chấm mấy cái niêm linh con vinh dừng các kiểu đấy ạ
+cái đấy thì nên nên tui rồi đây quá khác thì có chấm mấy cái nên mình cái đặt tên này chứ là mình đặt tên chuẩn
+thì mình sau kiểu rồi dụ thao tác các thứ kiểu đẩy code kiểu là các cái sự kiện cho nó em thì mình sẽ nhớ được
+và dễ dễ tìm nó hơn đấy ví dụ đặt mà không có cái cái thứ tự gì hay là có cái cái quy tắc nào ấy thì lúc tìm
+không có hoặc thầy cô hỏi là cái cái cái lúc này em đang thử đi code đâu thì mở ra mọi người không biết ở đâu
+thì mọi người sẽ mở vào thêm tên nó là gì xong rồi tìm ở trong cái cái màn hình đấy code đấy của nó để tìm ra cho dễ
+Ví dụ nếu mà hai cái cái code mình đặt chung tên thì mà báo lỗi đúng rồi đúng rồi đúng rồi đúng không
+Ừ thế thế là nó chỉ báo lỗi ở văn can thôi đúng không đúng rồi báo luôn anh đặt tên nó báo luôn này có tên báo
+luôn đi cần bao lâu nó sẽ báo luôn đó là không cho đặt nơi chúng tên này tiện tiện thì em tiện tiện thì lúc
+em đang thao tác thì chung đặt luôn hai cái nó cùng tên đi cho cho anh em thử một cái em cứ làm cái để ý
+kiểu như là để nó ra cái lỗi thì đến mọi người có thể gọi là trực quan được luôn ví dụ như là nó báo
+cái lúc này hoặc là nó phải báo một cái cái cái bị trùng tên gì đấy đấy bây giờ thằng kia đặt là tt bốc
+một rồi đúng không bây giờ em đặt thằng này bốc hai thằng này cũng bốc một một một một nó báo là cái
+thằng tt tên một kia nó đã được sử dụng rồi kia hả sao mày quá vẫn đúng mày cái nêm này cái nêm này
+để để nó hiện lên trên cái label của cái không label này kéo thêm bạn để kéo thêm cái label nữa
+vào thì mình thịt lên trên cái đấy cần em này là giống kiểu là cái cái ID của nó anh cứ hiểu nó là cái đi
+rồi rồi rồi em hiểu bấu khác không là rồi mình hỏi thêm một chút thôi mỗi cái thằng kéo thả này nó
+sẽ có thêm một cái file code mà anh xạo luôn vào cho mình đúng không như kiểu nó sẽ ghen ra cái đoạn
+cái mà có đấy nó có ghen ra cái thằng giao diện nhé có đuổi tức ý anh muốn hỏi là ai nó có vẽ được
+cho mình hay không đúng không ạ thì ai chắc chắn là nó chỉ biết cố thôi xong đến lúc các câu hỏi giao
+diện thôi mình có xe được giao diện lên không được ai vẫn kiểu từ code nó vẫn ra được hình thì em cái buổi này
+em vẫn là hướng dẫn về các thao tác chủ tại vì tại vì thầy cô sẽ xem là cái thao tác này là chính
+thôi được chấp mình thi môn IT09 mà các cô có xem gì đâu mình để cái này là bốt luôn thì có phim vào
+mà xong thì em vẫn còn cái tại vì cái môn đấy thì nó khác môn này là liên quan đến cái Winform thì
+cái này cô sẽ xem với cái đấy nhiệt phần cách thì biết được dấu không ạ phần tích cái ô label kia
+gì bạn phần tích mà vẫn biết được dấu ý nhưng không phải là cái này phần lên kia nó không được
+biết nữa mà bạn viết dấu các nó báo lỗi rồi mà về phần dưới báo lỗi luôn cái phần dưới này cũng
+là cái phần nêm này cũng có thể cái label cũng đổi tên được đầu tiên để cho nó có thể tưởng vui thôi
+đấy bạn bấm double vào nó sẽ ra cái sự kiện của nút bức tường đấy bạn bấm vào đi không ở đây là
+không phải là bức tường rồi cái này của label label của label bạn quay lại cái gì đây thích lại cái bồ
+này cái này đúng không đúng rồi tên đi tên đó đấy và phần này thêm là ví dụ như nào được nhỉ bạn thử
+cái này bạn thử gõ cái cái cái cái cái cái cái đầu đây lâu kinh thì có thích mốc ơi bạn thử xem là
+tt mà theo nó hiện ra bạn có cái tt rồi đó nó sẽ ra cái ô mà bạn gửi ấy ông bạn kéo vào xong bạn
+chọn thử cái nó chẳng chắn chấm đi nó có thực hiện như là phiêu diệu lên thì phải nếu mình nhớ nhầm
+lại lâu cũng không code mình không như là có thể là xét nữa đấy kiểu xét xét là data value cho nó
+hay có thứ gì mà hình đường đi chú chú ạ cái gì anh đừng tìm lại lâu lắm nhỉ à ở đây đúng không
+không anh nhấn chữ xét thử xem ạ Okay xét kết thúc anh chọn đi chết tích được đấy anh cũng tác luôn
+đúng ta mình cũng chắc đấy rồi rồi anh chạy lại anh chạy thử ứng ở chạy lên mình phải gắn vào lưỡi quên
+khi anh bấm vào cái nút tưởng đấy nó sẽ ăn cái sự kiện anh cái gì chắc đấy như bên giao diện anh bấm vào
+giao diện thì anh bấm vào cái lúc đấy thì khi mày đang có góng bí tinh hay gì ở trên đường đấy thì nó sẽ
+đi chắc lại xóa dữ hiệu ô đi đi được kiểu như thế thì nó tương tự hiểu với thêm thêm mới sửa xóa kiểu
+rồi Thế thì ví dụ như là ở đây là mình để cái cái này xong rồi mình đã thêm một cái sự kiện ở phần
+click này là nó sẽ đi xét của cái ô text này đúng không thì ví dụ là mình à ô này cô này là test 1 ví dụ là
+mình có text ở trong này cái này nó sẽ tói đúng không Thế chắc mình chắc mình nghĩ là có thể là khi thì
+các thầy cũng sẽ yêu cầu một cái đấy nữa vâng nó có đấy em bảo là phải có có thể yêu cầu thêm tạo một
+cái màn hình mới chẳng hạn được kéo thả các thứ vào đấy rồi làm mấy cái sự kiện click lủng gì đấy sau
+nhưng mà mình mình mình mình cần cái này cần phải code thêm cái gì để để mình thường thì mấy cái code thì
+nó sẽ cơ bản là cơ đê thì anh có thể xem lại những cái cái màn khác thì anh copy copy ở quả sao anh sửa
+chứ không không ai gõ đi gõ tay này lâu lắm anh có còn biết con biết kia rồi anh bấm anh comment là tự
+viết nó có thể cho anh luôn đi
+ừ ừ ừ ừ thì nó code cho sửa luôn chú ý thầy thì có xem xem cách mình thao tác giao diện như
+nào tôi cái cô có hiểu như này lâu lắm chứ chứ nếu mà đi lâu lắm mình mà bạn chỉ cho thêm cái cái chỗ
+nó sâu mà bà ấy bảng dữ liệu đúng rồi chưa chưa chỉ ở đây nó đây để bạn ở đây bạn đi theo tao thật và tăng lại
+cái phần đi ra đi đi đi ra phần bên giao diện này cần bằng bảo tạo này đây nó bạn tìm ở trên biotech ở
+Toolbox ấy thì nó một cái là data grid bạn ghi data đấy nó là review bạn kéo vào nó bạn kéo nó vào
+ở nhà nó có đi phần cho ta của bạn chọn vào nó chọn mũi tên mà bạn vừa connection bdb rồi thì sẽ ở đây
+sẽ hiện đấy bạn chọn tiếp đi mũi tên tổng đấy ta đấy tiếp đi mũi tên kìa bình tĩnh nữa nữa đấy nó sẽ ra
+hiện ra luôn tất cả các cột trong cái bảng đấy thì đã ta lên luôn cho bạn chứ không phải code gì cả nữa
+đây là phần này tiền lợi của nó chạy lại giờ sẽ cái này chưa còn chưa đúng vào cái thằng kia từ anh
+anh thử kích thước vào cái chỗ bảng đấy thì nó có sự kiện nó để loát cái cái cái này đấy
+nó sẽ hết thông tin trong cái bảng tbl thông tin ra và phim hết lên trên đấy luôn là mình không cần phải
+code thêm gì cả và thấy cô hiểu ví dụ và bỏ lấy tất cả sản phẩm ở trong cái bảng này bằng kia ra thì
+mình phải làm như thế
+khi được tiền tại bình thường là em có đây là phải code là tư từng thông tin một và từ mô một đấy
+bây giờ bấm sau tay ra sẽ được
+mà mình muốn hỏi thêm là có cho ví dụ như là nếu mà cái trường hợp mà cô yêu cầu là coi như là
+tôi cũng tìm anh thiết kế một cái cái menu là tìm trên một cái bản dữ liệu thì như thế thường là coi
+những cái bản của mình là có thể là liên kế đến đến hai hoặc là ba cái table thì lúc đó là có như
+làm thường cái này thì có không khói tại vì nếu mà làm như thế rất nhiều thời gian thì nghĩ thì cụ không
+không có thời gian để chờ mình như thế đâu cái đấy một thì anh có thể viết cái em có view ở trong
+cái SQL anh sao anh cũng kéo thả từ anh chọn giống kiểu lúc nãy từ cái bản kia ra sau anh chọn đến cái
+view mà anh tạo là được kiểu kiểu vậy mà cái đấy em nó thấy cô từ trước giờ em chưa gặp rồi thì nó có
+thời gian có sửa được cái suộc của cái đá ra suộc của cái này không chỏ nó sang cái view là cái table
+dưới đó được anh như được không có sửa bên code cũng được thay vì gọi là mình sẽ ra cái bản kia mình
+có thể chọn ra bạn khác luôn nó có phía dưới đấy đấy có tên là thông tin đấy phải dòng ba ba ở cuối
+không nhưng mà phía thao tác ở trên diện nó cũng có đấy nó có đoạn sửa anh kéo xuống nó có cái đoạn
+có thể chọn lại là mình tạo thêm một cái view gì đấy chắc hẳn vâng view thì mình view view như
+nào cho mình đúng không vâng để chọn nó ok ok ok ok có cái gì nhỏ nếu như mà để để mà để mà chạy được cái
+đó thì phải đủ cả các cái thư viện này à đúng không Vâng tại vì ta vì cái cái cái project này nó
+đã tích hợp vào lối nó tích hợp cái thư viện rồi nên mà bây giờ nó không có thì nó sẽ bỏ lỗi không
+chạy được mình nghĩ là bạn có gì bạn sửa lại cái file rồi bạn gửi lên cho các nhóm ấy và xong rồi là nếu mà
+mình có thể gần thi bạn sắp xếp một buổi nữa chẳng hạn vâng yên tâm nếu mà ai cứ chọn ít nhất là nó
+phải trước lúc thi nên em phải hỗ trợ mọi người phải chạy được bài trước ạ không gì
+chạy được bài nó vẫn nhiều một phần đấy chạy được bài nhưng mà không hiểu bài thì cũng giỡn đấy
+sẽ bái nhất thì mình cũng lên sâu sâu các thứ được thầy câu hỏi mấy phần trả lời được được hỏi kiểu mấy cái cư bản
+mọi người bạn như nào rồi là cái cái cái nút này kéo như nào thao tác như nào ý kiểu kiểu thế
+rồi tận thời em sẽ hết gọi nên có thể nhường lại để cho các anh chị khác hỏi
+chắc buổi này em đang sợ là không không có nhiều người hỏi tại vì hầu hết mọi người chưa chưa cài cắm
+chắc để bọn em sửa lại đúng rồi đúng rồi đúng rồi bữa hôm qua mình tham gia mình cũng nghe rồi mình có biết gì
+rồi nghe chứ tay này cho tay kia hôm nay mình cài cắm tí mình dâu lên thì có cái để nói
+tự mình thao tác thì mới lấy được mới ngẫm ra được đúng rồi mình tự thao tác tớ
+kiểu là chắc là để bọn em sau buổi này bọn em gửi lại cái file cài của cái report kia cho nó chuẩn
+chắc với cả thằng vi dù tôi yêu anh ơi Vâng cả cái ví dù cái ví dù thì nó hết hạn cái cái cũ này nói
+hết hạn mất rồi để em gửi lại cái bản khác bằng cái còn mọi người còn thắc mắc cái gì về cái mấy cái
+chỗ tiêu chí hay là cái làm sao quá môn các thứ mấy cái cơ bản nhất người còn có đoạn chỗ nào thắc mắc
+thì còn về cài đặt hay là các thứ thì chắc là con em hỗ trợ sau cho người nó mới kiểu là mọi người
+khó quá không cài được thì bọn em tìm đi vào còn ai mà máy má cài lên nước tứ thì chắc cũng phải
+mượn cố gắng mượn cái ui này tại vì có thể lên nó hoặc là cái mát thì có thể cài em máy ảo nhưng mà
+cũng đang lo lo ngại đoạn máy ảo có thể nó trục đặc các thứ tại vì môi trường nó không nó không phải là
+cái chính thống ấy nên cũng đang hơi sợ lo lo ngại về vấn đề ấy và cũng chưa biết được thầy cô có chấp
+nhận hay không đấy đấy thì mọi người cố gắng là chuẩn bị trước cái cái phần này chưa các bạn có tổng hợp
+không có những câu hỏi thường không để là những cái đề thi hay thi không để thì nó sẽ tùy thuộc từng
+từng giáo viên từng thầy cô và từng nhóm em thì em chỉ tổng hợp lại cái các cái phần mà thầy cô có thể
+yêu cầu như kiểu trong cái chỗ bạn đang sâu này cái kiểu kiểu kiểu như thế chứ không không có những kiểu
+cái cái là câu hỏi giống kiểu mấy cái môn trước em nó không có các cái câu thụ câu hỏi mà cố định đâu
+mọi người cứ chạy được bài là phải biết cách chạy biết các chỗ này không biết cách thao tác cái thứ ổn ổn là
+thế còn đâu mà mọi người mà vừa mới vào mà thầy cô bảo cho đề hay các thứ mà đang kiểu thao tác lóng
+lóng là phải có biết ngay là mình không không biết gì rồi thì cô cũng khó chịu có thể là lấy như kiểu là
+được trước có mấy chị mà kiểu cái môn SQL hay muốn code gì ấy mà bật cái password lên để code thì cũng chịu
+thì thấy cô đổi luôn là đúng không Ừ thì em nghĩ là thế thì mọi người ít nhất là phải chuẩn bị được
+bộ đồ nghề các thứ đấy rồi sâu lên trước mạnh nói chung là trước khi vào phòng thi mọi người chuẩn bị
+sẵn sàng có thể chạy trước đi chạy trước để cho lên đi để tránh cái trường hợp vào đến lúc mình vào mình
+thì có thể nó phát sinh cái gì đấy không may may rủi gì đấy thực ra mấy cái phần này nó cũng nhiều lúc
+nó bị dở chứng lắm như kiểu là có được trước có nhóm gì đấy mà làm cái những kiểu là liên quan đến dữ
+liệu sau ấy muốn test và làm thử cái Big Data kiểu đầu tiên hôm nay test thử các thứ có thứ ngon hết
+tối mấy anh chị nghịch quả Big Data phát đến sáng mai database sập luôn vì data nhiều quá để thôi là
+vậy xin thầy thêm để demo sau kiểu vậy Mọi người cố gắng test trước buổi thi lại
+Ừ ok còn ai có câu hỏi gì nữa không nhỉ
+ừ ừ
+vâng anh hỏi đi ạ cái này có một tổ dụng mảnh pro không hay là vùng bản thường được dùng bản thường được
+bản thường thì em gửi lại bản thường nhau kết cài rồi vâng gỡ tí sau cả lại tại vì bản pro nó không không
+tại vì không có lấy dần nó dùng mỗi tháng một tháng rồi hình như là thế một tháng sao ạ cái gì cũng được
+miễn sao nếu như mà trong trường hợp mà nó có thể tích hợp được cái thằng crystal report nó không bị lỗi
+thì cứ dùng luôn vâng mà thôi thì tại vì em đang sợ là cái bản pro thì đến lúc mà bây giờ nó thể ngon
+bây giờ chạy được đến lúc thì nó hết hạn mất thì anh chị không biết đúng rồi cũng hợp lý đây hợp lý
+hợp lý hợp lý hợp lý xe nguội đang bật đầu nhiều người không biết thật mà nhiều người thật ra là nói chung là
+là lần anh anh thì anh cũng đã nói khá là nhiều cùng với tất cả mọi người rồi tức là trước khi mà cái
+này mà diễn ra cái buổi thi từ một đến hai hôm mà mọi người cứ phải mở ra mà kiểm tra lại mọi thứ đi
+từ cả mở sẵn cái gì lên cũng được hoặc là test tiếc gì đến một hai lần cho nó trơn chu đi chứ mọi
+người đừng để đến cái thời điểm mà bắt đầu vào phòng thi rồi mới bắt đầu mở cái này cái nọ cái lọ cái
+trai là là bốc đấy đến lúc ấy được không kịp xử lý đâu anh toàn đây anh gì phải cài cái bản là 2022 em
+còn bản 2026 là không không dùng được đâu nhá Tại vì nó không không không tích nó chạy cái bản 2026
+rồi mà anh đã bảo được mà chạy bản 2026 chạy chạy được code nhưng mà không hình như không xây dựng
+được cái thằng crystal report đúng rồi bản 2026 nó không chưa hỗ trợ cái nó không crystal report nó
+không lên nó không chạy được nó không xuất ra được báo cáo đâu chạy không phải là nó không chạy được nha nó tức
+mọi người hiểu đơn giản như thế này nhá cái thằng Visual Studio cái thằng thằng thằng thằng thằng thằng
+mẹ tự dùng mình cứ lộ mồm các thằng Visual Studio bản 2022 bản 2026 professional hay là community nó không
+quan trọng ok chưa ở nó không quan trọng nó vẫn chạy được code nó vẫn chạy được cái này cái nọ các loại
+trai mọi người vẫn ra thích được Tuy nhiên thì bởi vì là trong cái này nó có thêm một cái yêu cầu là mọi
+bạn phải biết làm việc với cả thằng crystal report nữa mà thằng crystal report nó rất là củ chuối là
+không phải thằng nào nó cũng tương tích cũng không phải thằng nào nó cũng có thể xây dựng nên được cái
+cái kiểu báo cáo vậy thì lý do tại sao mà tự dưng một bản setup khi mà mà gửi nó lại vừa có crystal
+report vừa có thằng Visual Studio 2022 professional bởi vì là các bạn đã tết rồi nếu như mọi người muốn
+thằng khác thì ok thoải mái nha không có một vấn đề gì cả miễn sao cố gắng mà test ra được cái thằng
+crystal report xây dựng nó được bản báo cáo xuất ra được một cái bản bảo cáo tệ đẹp qua rồi còn gì nữa
+các ông nhắn lên câu ông bảo tôi vừa mới test quả này cái tôi thấy thằng 2026 chạy được tôi ra được cái
+bản báo cáo tôi ta anh em mượn cái thằng crystal report anh em thích thử cái thế này còn lại còn hay nữa cơ
+nó chung là nó không không không không phải là cái bài toán thôi anh em thích thích như thế nào test
+chưa thiên chưa lót mình mỗi người phải tự tải được
+thằng crystal report
+hôm nay có phải là một cái thằng có trong này không nhỉ để bảo anh trọng xe xe màn hình cái
+lô lô anh hỏi là em nói lại được em em biết nghe rồi
+cái thằng crystal report này nó có phải là một open source không
+nó là một cái nó nó là một cái thằng áp đại ý là nền tảng thì là nó khá giống như kiểu thằng
+nguyên đâu đó là nó là một cái app mà app đồng kín chứ nó lại không phải là nó cũng không phải là là
+những kiểu nền line up hoặc là ấy gì để mình phát triển ra được đâu ạ
+à Ok còn anh muốn hiểu bản mới thì có thể mua
+mất tiền anh ạ bạn mất tiền mình mua mình tích hợp với bạn hay không hay sáu kia
+nó có rất nhiều bản
+không thể tìm hỏi mấy bạn hãy hôn đọc thì bạn đi khi mỗi buổi thân mất tiền thì ví dụ như là giả
+sử như là con cũng chia sẻ cả mọi người là em đã từng làm việc cũng cả các cái bản phiên bản
+crystal report rồi chứ không phải là không tức là đại ý là kiểu bên phải đối tác các họ phát triển
+ra các cái phần mềm co của công ty chứng khoán thường là họ sẽ họ sẽ là họ sẽ đưa ra cho các công ty
+chứng khoán là gì là bây giờ tôi sẽ cho các bạn là xuất ra những cái bản báo cáo báo cáo ngày báo cáo
+báo cáo năm rồi là báo cáo giao dịch con năm đứa thì thì có nghĩa là gì ạ Có nghĩa là họ bên nhà
+cung cấp là họ cung cấp tuy nhiên cũng nói luôn cũng cả mọi người nhé Mặc dù nó là một nhà cung cấp to
+nó là kiểu như gọi là cái gọi là gì nó đi cung cấp solution các công ty khác đúng không ạ nhưng nó
+vẫn dùng crack nó dùng crack luôn ạ chứ không phải là nó bán kia luôn cơ là đến giảm đến mấy cái thằng
+này là công ty tiền tỷ ngàn tỷ nó còn còn còn còn có rách nữa thì thôi anh em cứ phở gì hoặc là
+kiếm được cái khi nào đấy thì dùng thôi mấy mấy triệu mấy triệu thế
+anh làm việc ở bên Fs suốt ngày nó đổi chục bản crystal report xong rồi thì nó bảo là em có cái
+cái gì anh dùng đi bằng nhau anh em có còn câu hỏi gì không ạ cái quan trọng nhất là cái đội mà chúng
+ta chuẩn bị thi nhé mọi người cố gắng mà còn những cái câu hỏi gì hoặc là có những cái băn khoăn thắc
+mắc gì thì mọi người có hỏi nhật tình ạ Thế còn mấy nghe mà mà chúng ta chưa thi mọi người còn có thời gian
+mọi người để mà chúng ta test nghiệm thu nghiệm thử hoặc là pen test hoặc là vân vân nam bc xz thì
+mọi người mọi người cố gắng tụ tắc thời gian một chút còn trọng tâm là những cái anh em mà đợt
+từ chúng ta chuẩn bị thi ạ mọi người có câu hỏi gì có những cái gì thì mọi người cố gắng là cứ
+anh cứ hỏi địa mình mình mình mình mình ấy mà mình là đầu tư mà anh em hỏi cái gì hỏi đi anh em hỏi
+nhật tính cho xong anh hỏi thêm là cái nhu anh hỏi thêm là cái nhu bây giờ đây là bài 09 rồi nhưng mà bài
+cái gì thì có nhiều đi kỹ hơn về cái chỗ phận như là sql là hướng yêu cầu nhiều hơn không thì cái
+gây anh đọc là thấy anh cũng phải chấm ngạc cái bài 010 em thôi đây em giải thích luôn hộ các bạn đi
+luôn mà nào em cũng test qua cử cái bài 010 rồi ạ là cái bài IT10 là cái bài cơ sở dữ liệu thì là
+cái đầu tiên là em đã chạy code rồi và anh anh anh có nhận được cái file ôn khi vấn đáp không ạ Ừ ở trong
+đấy vẫn anh đã có cái file cho vấn đáp anh chú có thấy dạ vâng thì nó có thấy thì mà thật em được
+chứng minh thấy là suy sợ dạ vâng đây thì em sẽ bên màn hình nhá em test cái thằng đấy nó khá là nhiều
+bởi vì là đợt tới thì em cũng khi em chuẩn bị tin nó ở đây cho em con sharing màn hình nhá em chi
+mọi người chắc là mọi người đã nhìn thấy màn hình của con rồi đấy cái thằng IT đây IT10 đây IT10 này
+là về về cái file này thì chắc là chắc là con sẽ không nói lại nhá bởi vì là thứ nhất là chúng
+ta có một cái báo cáo và chúng ta có một cái file sql code này thì hai cái này mọi người sẽ phải sẽ sẽ
+sẽ phải nộp cho bên phía nhà trường thì ok rồi đúng không ạ giờ nó sẽ trong tâm là chúng ta sẽ có cái
+thằng tìm vấn đáp này thì bản chất thằng tìm vấn tác này nó sẽ có hai cái file 2 cái ống này
+ở đây đi đi không có mọi người có ai dân gàng phản thằng này không nhưng mà còn đấy không vào không vào
+không có mấy cái gì Ừ rồi ok câu hỏi cơ bản là đấy nhưng người câu hỏi cơ bản rồi và chúng ta thêm
+một cái file gút nữa đúng không phải luôn nằm ở đây đây rồi thì nó có một cái vấn đề như này nhá đó là
+mình sẽ phải biết cách kết hợp giữa cả một cái vấn đề như này nó có làm con người sẽ phải biết cách
+kết hợp giữa cả 2 phút này mọi người tâm mình đi giúp em được không em bị em đang bị văng lại tiếng
+dẫn dân được không tên đi cài lăng ra là gì chung ơi à Ok em cảm ơn anh chung đây nhá mình thật ra là
+có hai cái file như này một cái file là cái file câu hỏi bị có công môn với cả một cái file là câu
+sql cơ bản thì một cái câu chuyện rõ ràng rồi biết kết hợp cho hai ông này một với nhau đó cái phần trên
+này thì em có sẽ không nói lại nhá Cái này nó chỉ là cái phần nhắc nhở của bên quýt thôi thì thì bị
+không nói trọng tâm vào mỗi sẽ đọc cái phần hai này các cái dạng câu hỏi thực hành thường gặp thì bình
+thường ở trong này cái đầu tiên cái đầu tiên thực ra là con con con sẽ nhìn thấy luôn ở trong tất cảnh
+cái cái cái phần này nó là cái việc mà mọi người sẽ phải nắm được rằng ở trong cái bài tập này của
+mình có bao nhiêu bạn có bao nhiêu cột và có bao nhiêu loại thông tin nhận tại giờ đang chặn dựa vào
+đây thì mọi người sẽ làm ra những câu hỏi sau cái này thì được ra là con đang định quay một cái video mà
+nó khá là dài nhưng mà đến lúc quay xong thì nhận ra một điều mình không đủ giỏi để mình hướng dẫn mọi
+là mọi người cái phần này thế nên là thôi em sẽ nói nó sẽ qua một cái này mọi người sẽ thử khá là nhiều
+vẫn thử được một vài lần đức là ở trong phần này này cái phần cái câu đầu tiên này cái phần mà gọi là
+thêm cột vào bảng để làm một cái nhiệm vụ gì đó thì thực ra là đây nó là cái mình cứ gọi là một cái
+câu trọng tâm một cái ý nghĩa trọng tâm một cái cái cái nốt để đấy đâu còn đâu tất cả nó sẽ nằm ở đây
+là nó sẽ nằm ở cái chỗ này phần một đó đây luôn thì đây ví dụ như là giả sử như cô bảo rằng là ví dụ
+như là em sẽ thêm cho tôi một cái cột à một một đúng rồi thêm một cái cột vào trong một cái bảng nào
+đấy để làm một cái công việc là đấy bây giờ thì một cái câu chuyện rõ ràng là chúng ta phải biết được
+rằng là cái bài tập của mình nó đang có bao nhiêu bảng nó đang có bao nhiêu cột bảng đấy
+có cái gì cột đấy có cái gì có dữ liệu như thế nào dạng ra làm sao thì lúc đấy chúng ta sẽ làm
+được cái phần đằng sau thì thực ra ở trên này ở trên cái file mà cái câu SQL cơ bản cũng biết hết
+không biết hết rồi mọi người chỉ cần đọc có ra ở cái phần này thôi ở cái phần này thôi mọi
+người chờ quân một tí nhé cái bài của con là gì nhé quản lý động thất đúng không nhỉ mình như thế à
+không thể lấy bây giờ mà ok mình cho xin một query đi một new query à Ok đây đầu tiên này con sẽ đi tìm
+là ở trên này của quân đang có bao nhiêu bảng tại bây giờ đang chạy không phải thằng này không
+phải là của bài này đi lấy đi đi lấy thằng này đi chạy lại song không quan trọng làm kép năm à à cắt
+nhé con này Ok là xe cứu lại được không ta
+Ủa mà này mình làm gì mà lại cứ giữ người bị lỗ đó
+nó ra không tìm thấy bảy nghe từ anh biết rồi đây anh để xuất lại vào trong là giọt mà có cái gì đâu
+lý xe cứu lại cái được ngay đây đặt đặt đặt database chống xe cứu này vào để lưu lại một
+đó đó Ok đây rồi cho thêm Query nó vào và mình sẽ mở thêm cái ông này ra mình sẽ mở thêm cái file
+này ra câu SQL này ra đó Ừ và đóng nó vào Ok cái câu này là để đi tìm xem rằng là đây trong cái phần
+bài tập của mình nó sẽ có bao nhiêu các cái bảng như vì ví dụ là nó sẽ có bao nhiêu các bảng như này
+chẳng hạn này có đây bây giờ con sẽ lấy ví dụ ví dụ cho mọi người nhắc cách để một người sử dụng cái ông
+tất cả cái ông cái file SQL này nó sẽ là như nào nhé giả sử như bây giờ em cứ đi từ câu một câu đơn
+giản nhất đi người ta bảo rằng là thêm một cột vào bảng tích để làm được một cái công việc gì đấy thì ở
+trên này là chúng ta đã có các cái bảng được rồi các cái thằng thêm bồ này đây rồi bây giờ giả sử như
+là trong tất cả những cái bảng này cô bảo là đầu tiên là em sẽ sâu cho cô xem là cô muốn kiểm tra tất cả
+các bảng Ok tôi sử dụng một câu lệnh như thế này để tôi đi tìm được tất cả các bảng ở trong cái phần
+đây là tao bây còn cơ sở dữ liệu của mình ok chậm cái xong rồi cô quay ra có lại bảo là hình như là
+trong cái bảng của em mà nó có phần phần phần nhân viên và Ok nhân viên đi bây giờ em cấu hình thêm
+một cột căn cước công dân căn cước công dân của nhân viên ở đây thì ok nhá đây này nó là ý nghĩa
+của một cái câu nó bảo là thêm một cột vào cái bảng ích để thực hiện một công việc nào đấy ví dụ
+vậy chẳng hạn nhé thì một câu chuyện rõ ràng là cái này nó sẽ có hai phương án để giải quyết đối
+cái bảng thứ nhất là giả sử đã có cuộc này rồi thì mọi người có thể trả lời luôn được cũng cả giáo
+viên là gì là thưa cô là cái bảng cái cột này nó đã có rồi nhưng để chứng minh được rằng là thằng
+này đã có rồi thì mọi người sẽ phải sâu thông tin sâu thông tin của cái cái cái cái bảng nhân viên này ra
+khi chúng ta nhìn thấy là từ nó có cái cột căn cước công dân rồi thì ok là chúng ta cũng không cần
+phải làm gì cả trường hợp thứ hai là nếu chưa có nếu chưa có nếu chưa có thì phải tối lên đó thì cả hai
+cái bước này thì nó phải nó lại đều phải thỏa mãn một cái điều kiện là chắc chắn là phải sâu được số
+số cho mọi người là sâu được thông tin của cột thông tin của cột trong thêm bộ nó thì về mặt thực tế
+đây chúng ta cũng có cái câu để nó hướng dẫn cái này rồi đây này mà nhìn nó có cái câu lại là select
+column name này đã tắt nên data time vâng vân là web thêm bồ tên bảng này đây cái câu này nó là cái câu
+tình trúc của cột và của kiểu dữ liệu của một bảng cụ thể đây ví dụ đây con nóng hẳn đây mà mình nhắc
+rồi mọi người thay giúp con cái phần tên bảng này nó là bằng cái đây ví dụ là cái mục tiêu của mình là
+thêm vào trong các thằng nhân viên đúng không ạ cái cột căn cấp công dân này của nhân viên thì ở đây chúng
+ta sẽ có là tbl nhân viên này nhân viên hồ sơ hoặc là nhân viên tài khoản thì chắc chắn là mình không
+thể tài nào mình cho vào nhân viên tài khoản được bởi vì ở đây nó sẽ chỉ chứa thông tin của ông nhân viên
+nhân viên cái tài khoản của các nhân viên người ta sử dụng thôi thì nó chỉ có hai nơi để mình có thể
+cho vào là nhân viên hoặc nhân viên hồ sơ đó ví dụ như bây giờ mình truy kéo thành nhân viên trước đi
+mình truy kéo thằng tbl nhân viên nhân viên là nhân viên viết đúng chứ dựa về chẳng hạn này nó xong
+mọi người xe kêu lên thì trong này mọi người sẽ nhìn thấy là ở trong cái cái table của nhân viên nữa mình
+có mã nhân viên họ tên giới tính nghề sinh số điện thoại chức vụ nghề vào làm lương tên đăng nhập
+mật khẩu vai trò và trạng thái chúng ta chưa hề có thằng căn cước công dân ở đây nếu như bây giờ
+mà chưa có thằng căn cước công dân ở đây mà cô bảo rằng là thêm thằng căn cước công dân ở đây thì đầu tiên
+là mọi người sẽ phải sâu được cái bảng này lên và mọi người chứng minh cho cô thấy rằng là cô ơi ở đây
+em không có cột căn cước công dân à trong thời bộ của em là nó chưa từng có thằng căn cước công dân ở trong này
+và bây giờ để thêm vào để thêm vào thôi Thế thì trong cái SQL này nó cũng có luôn
+đây mọi người này một lệnh cập nhật một cấu trúc bảng hoặc là các cái dạng câu hỏi đó là thêm một cột x vào
+bảng y để làm cái Z ở đây nó chính là cái phần cái nội dung của cái câu một này mọi người này
+nó chính là cái ông này nó nó có bốn cách à có nhiều số 1 người là nó có ba cách có ba cách nhé đây
+ví dụ là thêm một thằng đơn giản này thêm một cuộc có giá trị mặc định này hoặc là thêm một cuộc giảm
+buộc nếu mà mọi người cảm thấy nó khó khăn qua chúng ta cứ cho thằng đơn giản nhất vào đây chọn cái thằng
+thêm vào đây và quả đóng nó bằng mình copy size để khóc ký cho đúng một tí rồi Ok đầu tiên là chúng ta
+gắn vào bảng nào ở đây cái bảng mà mình đang tra cứu là tên lời nhân viên thì mọi người sẽ đổi tên bản
+tên của cột mới tên cột mới là ví dụ là con năng để ăn các công dân đồng chọn kiểu dữ liệu thì kiểu
+dữ liệu thì chắc là cái này mọi người sẽ nghiên cứu thêm luôn chúng ta có ở trên này ví dụ là nó đang
+là tên cột dơ này em ba chạc đếp này ba chạc vật vật nào mới dễ dụ lợi các công dân thì là em con
+sẽ để nó là kiểu em ba chạc đi em và chạm em bảo tạm đi và ở bên cạnh giá trị ở bên cạnh cái giá
+trị đa tập 2 tức là cái dạ dạ dạ dạ dạ dạ dạ dữ liệu con để lại em trả cách thì một người sẽ phải
+thêm cho một cái giá trị nữa đó là tổng số ký tức tối đa mà cái ô này một ô
+được nhận dữ liệu em ba chạc nó có thể nhận được ví dụ ở đây có thể là 30 thì trong một cái ô này nó
+có thể nhận được tối đa là 30 ký tự 001093 004929 à bây giờ cái cân cấp không thân của mình nó đang
+làm 12 ký tự mọi người để ví dụ là 30 ký tự như vậy chẳng hạn có một người xQ lên và một người
+nhận được tất cả các bệnh ở trên sữa mọi người là trước lại cái bản đấy tên tbl thằng này là tên
+tbl nhân viên có tên tbl nhân viên đây thì mọi người có nhìn thấy là em còn lên được một cái
+thằng thằng thằng em ba chạc đây chưa có nhiều số một người là thêm cái cột căn cứ công dân nó nằm ở
+đây chứ đó đến đây là con gọi là con giới thiệu sau qua thôi nhé nếu như buổi sau mà ví dụ mà mọi
+người có gọi là quyết có tổ chức thêm một cái buổi nào đấy để hướng dẫn mọi người hoặc là là vân
+vân là với xe ghét thằng đấy thì cứ cứ nói bạn sau nhá Đây là để mua trước mọi người thật thì bình thường
+là cách của con sẽ làm là gì ạ là thứ nhất là em sẽ ngồi đọc trước cái phần này em sẽ đọc trước cái
+câu hỏi bí thức có môn tức là đại ý là ở trong này nó sẽ có đây các bạn câu hỏi này ví dụ lại đây
+có một câu hai câu ba câu bốn câu năm câu sáu nhưng cũng nhớ không nhầm là đây mọi người sẽ đọc sơ qua
+sáu cái câu này từ việc sáu cái câu này mọi người sẽ liên kệ được cái câu gọi là cái cái file câu SQL
+cơ bản này để mình làm nó được tức là đại ý là mình cứ tặng thường cứ đặt cho mình một cái mục
+đích đặt cho cho mình một cái một cái câu hỏi hoặc là một cái bài toán ví dụ như vậy chẳng
+mình cứ ngồi mình thử mấy câu lệnh này đi để mình test thử xem rằng là nó như thế nào nó ra làm
+sao câu hai cũng như vậy câu ba cũng như thế ở câu bốn như thế nào câu năm ra làm sao mà câu sáu như
+nào ở bình thường ví dụ như là giả sử ví dụ con làm ví dụ là con đang làm đến câu số lúc em đang làm
+sử dụng cái cái cái thằng product produce này ví dụ với chẳng hạn đây thì em rồi thì có lại sẽ thẳng
+cái cái cái cái cái cái cái cái cái cái cái cái câu hỏi để làm cái thằng đấy sau đó sẽ bắt đầu viết ở đây
+viết ở trước là em sẽ đọc câu hỏi trước mà sẽ tự đặt ra cho mình một cái cái cái cái câu hỏi để làm
+cái thằng đấy sau đó thì sẽ bắt đầu viết vào đây viết vào cái phần tức là lại thử thẳng trực tiếp ở trên
+cái phần bài tập của mình để nó tính cho ra được các cái trường hợp các cái bài toán xây dựng cái này và
+xóa bớt cái kia thì thì thì đấy là cái cách em đang thử không biết là mọi người đang thử theo theo theo
+theo cái kiểu như nào theo cái cách như nào bắt đầu thì với em thì hiện tại bây giờ em đang làm cái kiểu
+này là dựa trên hai cái file này cộng với cả cái file code và cứ đưa ra xong rồi cuối cùng là cứ thử
+thử thử loạn xịn ngậu lên xong rồi tự mình nốt lại cho mình thôi sau này là mình đi đi mà cô hỏi cái
+này thì em sẽ tự phát cái đấy ra để để để để em chơi chắc là bởi vì đại ý là mọi người nghe cái
+này mọi người sẽ cảm thấy là chả hiểu cái gì cả bởi vì thực ra em cũng phải là dân code là dân quản
+trị hệ thống thôi đấy là cái cách em tiếp cận cả mẫu môn này là như thế hay quá anh ơi bố tay
+anh em đang bảo thằng này nó nói cái đi không chả hiểu gì không như thế là đúng rồi anh anh bảo
+thấy là đúng mà cơ hầu hết là hầu hết các cái câu hỏi hay là cách làm thứ thì cũng có trong cái file
+hướng dẫn con tập các thứ đấy rồi thì mọi người cứ đọc ở đấy đâu thì chắc là để hôm thứ chắc là cuối
+bên em làm buổi hướng dẫn về môn IT10 đi nếu mà được nữa thì ở nhà nhá cái buổi mà quýt hướng dẫn
+cái gì đấy thì em cứ làm đi thôi còn được tới thì nếu mà trong trường hợp mà đẹp nhất và thuận tiện
+nhất thì con sẽ thử làm thử làm cái bộ môn này thử làm cái bộ môn này tức là dựa trên tất cả những
+cái câu hỏi và những cái ở đây những cái gọi là những những cái phần câu hỏi này cái phần này là phần trả
+mọi người nhé cái phần thứ ba này mọi người chú ý đây là những cái câu hỏi thêm để lấy điểm tức là
+chúng ta sẽ chỉ trả lời bằng miệng chúng ta trả lời lý thuyết và chúng ta không code mọi người đừng đâm
+đầu vào mà đi code cái chỗ này là mọi người đừng có đâm đầu vào mà đi tập trung cái chỗ này cái chỗ
+này đúng nó vẫn là những cái câu hỏi thì mà mình lấy cái điểm nâng cao tuy nhiên thì cái phần số 2 này
+mà mọi người mà chưa làm được và chưa code được cũng chưa chạy được á thì em nói thật là các thầy cô cũng
+nó còn đằng sau đâu Cái này nó là một cái kinh nghiệm sẵn rồi có hỏi đấy có thể hỏi để vướt điểm anh
+ạ ơn Nếu như bí quá thì cũng kiểu 50 50 lắm có cô thì cô sẽ hỏi cô bảo rằng là Ừ thì thôi cho thêm
+một hai điểm nữa thì cô sẽ hỏi nhưng mà gặp phải thầy cô nào mà kiểu hơi giàn tính một tí là cô bảo không
+bảo là tôi chào hỏi luôn nhập con Linh thì lại lắm ở tôi gặp mấy thôi gặp cô Linh thì mặc định không
+chạy được code thì coi như là bạn không code đấy bạn không được điều kiện quay cả trưởng luôn thì cái này
+chắc là nó chắc là nó sẽ là những cái buổi cuối tuần đây nếu như mọi người cần thì em sẽ làm một cái
+bài này dựa trên cái phần code của con hiện tại bây giờ nó có và sẽ đặt ra những cái câu hỏi và những cái
+nó có thể thôi nhá Cái còn đương nhiên thì một cái như thế này nó hàng hà xa số lắm bởi vì là mọi
+người sẽ nhìn thấy là cái cây bộ của thằng này nó rất là to và nó kiểu nó nhiều thú cái này nó nhiều
+lắm luôn tổng số cột ở đây mình đang có là tập đây tổng số table hiện tại bây giờ mình đang có
+rơi vào tầng khoảng đâu đấy là 17 đến 18 cái bộ chính chia ra các cái bộ con ví dụ cái ông nhân viên này
+ông nhân viên này không phải là cái này là table công nhân viên này nhân viên hồ sơ và nhân viên tài khoản
+không phải là ba ông này đứng độc lập với nhau nhá cái đoạn này là em em con chú thích cho mọi người
+luôn là cái phần này là nhân viên này là được trẻ trẻ thêm thông tin ra là nhân viên hồ sơ và nhân viên
+tài khoản nhá chứ không phải là ba ông này đứng độc lập với nhau đâu anh chọn vào cái phần kia để thêm được
+cái cái gì gọi là cái gì à thật ra đồ nói với quan hệ của cậu nói nhưng mà có phải vào cái bố
+cái gì đó đâu chứ không phải quản lý nội thất kìa anh chưa phải quản lý nội thất đấy ok cái liên quan đến
+phần diagram đâu nhỉ máy máy không quá mới tìm ra thằng này không ở trên chỗ database trên chỗ
+đây không không ở ngoài đấy anh không ở phía trên em thì tên chỗ thầy bố à đây đặt đặt đợi
+Instagram đây anh chưa chạy được cái này nó đang riêng mục lưỡng có quyền admin à không ừ ừ anh dùng tài khoản
+nhà hơi có điều kiện thì tài khoản ứng dụng không sao hôm nào anh sẽ bay lại rồi em á ừ ừ ừ
+đúng không để xây dựng lại một cái đâu xây dựng là một cái SQL client và nó có ấy thôi là được nó
+có ai dừng đầy đủ các bạn ơi dân thôi là được chắc không có vấn đề gì ái thôi tặng thời thì như thế
+bởi vì là thực ra làm bây giờ nó cũng là một khoản thời gian rất là muộn rồi em nghĩ là mọi người
+sẽ sẽ sẽ cần nghỉ ngơi vì là chúng ta cũng chưa đến chúng tôi cũng chưa đến cuối tuần mới là thứ tư
+thì thôi cái này cứ hẹn mọi người đến cuối tuần nhá cuối tuần đi xong rồi là sẽ có một vài cái hướng
+dẫn nhỏ nhỏ cho mọi người về về mấy cái đoạn như thế này để mấy cái câu dễ còn câu khó thì quân
+thì cố gắng kết nốt cho em xin phép em chắc là cũng hết việc rồi em xin phép em đi ăn ngay
+Ok chuyển hót cho mọi người cầm thôi có ai hỏi hăng gì thì mọi người ấy thôi còn ai hỏi cái gì không ạ
+chúng ta để đến cuối tuần đi mọi người đến cuối tuần tối cuối tuần nghỉ xong rồi hỏi hăng cái gì thì
+mọi người cứ nhắn lên thôi mà chắc tầm này cũng anh nghĩ chắc không còn nữa đâu Tại vì mọi người sẽ
+xe gửi con cho các nhóm nhé vì mình thấy nhóm mình có máy bay không ra được vâng vâng vâng
+để xong chắc chắn là có record full HD không che có tiếng
+Ok chứ mọi người có ai cần mở ngang cái gì không có nghỉ thuốc 11 giờ là hết rồi chắc là nghỉ thôi
+chắc là muộn vết rồi mình một rồi Ok em chào mọi người nha em cảm ơn mọi người nha
+em cảm ơn mọi người nha chào tất cả nhà ăn uống đầy đủ béo tốt
