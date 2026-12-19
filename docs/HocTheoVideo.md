@@ -5,7 +5,11 @@ Nguồn: buổi Meet 30/09/2026. Có 2 bản transcript trong `docs/`:
 - **`IT09-buoi-huong-dan-transcript.txt/.srt`: Whisper.** Chỉ để đối chiếu; nhiễu và lặp nhiều, đã sửa năm thi 2026/2027 và cắt rác ở đuôi.
 - **Chưa xác minh:** thang điểm (cả hai bản chỉ nghe ra "331"/"ba ba một", `3-3-3-1` là suy ra) và câu có từ tục ở 01:34:08; nghe lại video đoạn 28:51 và 01:34 trước khi dùng.
 
-Mục tiêu: tự code lại **một lát cắt dọc "Khách hàng"** thay vì viết lại cả project (56 SP, 12 cửa sổ), rồi đọc phần còn lại bằng cách so với lát cắt đó. Ước tính ~2 ngày.
+Mục tiêu (của Nguyễn Hồng Quân): chạy được app trọn luồng và báo cáo, nắm cú pháp WinForms và Crystal Reports, rồi làm đúng việc được phân công: **đặc tả use-case, biểu đồ hoạt động, biểu đồ tuần tự**. Cú pháp học bằng cách tự gõ lại một lát cắt dọc "Khách hàng" thay vì viết lại cả project (56 SP, 12 cửa sổ).
+
+Nguồn phân công: `IT09 - BẢNG PHÂN CÔNG NHIỆM VỤ - ĐỀ 01.docx` và `Báo cáo.pdf` (bảng phân công trang 2–3). Hai nguồn lệch nhau:
+- **Bảng .docx:** Quân làm mục 3 (đặc tả use-case, biểu đồ hoạt động, biểu đồ tuần tự, chung với Nguyễn Văn Quân) và mục 7 (code chức năng **Quản lý nhân viên**).
+- **Báo cáo.pdf:** Quân làm đặc tả use-case ghi chỉ số, lập hóa đơn, thu tiền (chung với Nguyễn Văn Quân) và mục 7 (dữ liệu mẫu, kiểm thử toàn bộ chương trình, chung với Quý). Cần hỏi nhóm bản nào là bản cuối.
 
 ## Quy tắc
 
@@ -35,44 +39,76 @@ Mục tiêu: tự code lại **một lát cắt dọc "Khách hàng"** thay vì 
 - [x] Mở `.sln`, sửa `connectionString` trong `App.config`, đăng nhập thử
 - [x] VM Windows ARM64: lỗi `Microsoft.Data.SqlClient 5.0.0.0` ở Add Connection thì cài thêm **Data sources for SQL Server support** + **SQL Server Data Tools** (tab Individual components); workload Data bị ẩn. Kiểm DB bằng `sqlcmd -C`
 
-### 1. Làm quen WinForms (2–3 giờ)
+### 1. Chạy app trọn luồng và báo cáo (1–2 giờ)
+Dùng bản gốc trên VM, tài khoản mẫu `quannh` / `123456` (xem Báo cáo mục 3.1).
+- [ ] Đăng nhập, xem màn hình chính (thẻ tiến độ, dải trạng thái)
+- [ ] Luồng tháng: mở kỳ ghi số, ghi chỉ số (F2), lập hóa đơn cả kỳ (F3), thu tiền, hủy hóa đơn, chốt kỳ
+- [ ] Danh mục: tuyến, đối tượng, biểu giá, khách hàng; thử thêm/sửa/xóa một khách
+- [ ] Đăng nhập tài khoản Quản trị, mở danh mục nhân viên (Ctrl+U), thử đổi mật khẩu
+- [ ] Tra cứu hóa đơn theo khoảng ngày và 7 bảng thống kê
+- [ ] Chạy báo cáo Crystal (Ctrl+P): bảng kê hóa đơn cả kỳ (F2) và hóa đơn một khách (F3)
+- [ ] Ghi lại các lỗi gặp phải để làm phần kiểm thử
+
+### 2. Cú pháp WinForms (2–3 giờ, trong `LearnWinform`)
 - [ ] Tạo Form mới (Add > Windows Form), kéo `TextBox`, `Button`, `DataGridView` từ Toolbox
 - [ ] Nhấp đúp nút để sinh handler `Click`
 - [ ] Gắn `DataGridView` vào một bảng qua Data Source (không code)
-- [ ] Mở form thứ hai từ menu: `new FormX().Show()`
+- [ ] Mở form thứ hai từ menu: `new FormX().Show()`; hộp thoại dùng `ShowDialog()`
 - [ ] Form không hiện ở Design: Build lại, đóng và mở lại
+- [ ] Gõ lại lát cắt Khách hàng, từ dưới lên, mỗi tầng chỉ gọi tầng ngay dưới:
+  - [ ] `TruyCap/Ket.cs`: bọc ADO.NET, chỉ gọi stored procedure (bỏ `BoAnhXa` ở lần đầu, dùng `LayBang`)
+  - [ ] `ThucThe/KhachHang.cs`: model
+  - [ ] `TruyCap/KhoKhachHang.cs`: gọi 5 SP `cn_KhachHang_*`
+  - [ ] `DieuLe/DieuLeKhachHang.cs`: kiểm tra dữ liệu và luật nghiệp vụ
+  - [ ] `GiaoDien/CuaSoKhachHang.cs`, `HopThoaiKhachHang.cs`: lưới và hộp thoại
+- [ ] Trả lời được: tìm kiếm ở đâu, thêm ở đâu, kết nối DB ở đâu, lỗi hiện qua đâu
 
-### 2. Dựng 4 tầng "Khách hàng" (nửa ngày)
-Đọc rồi gõ lại, từ dưới lên:
-- [ ] `TruyCap/Ket.cs` — bọc ADO.NET, chỉ gọi stored procedure
-- [ ] `ThucThe/KhachHang.cs` — model
-- [ ] `TruyCap/KhoKhachHang.cs` — repository
-- [ ] `DieuLe/DieuLeKhachHang.cs` — kiểm tra dữ liệu, nghiệp vụ
-- [ ] `GiaoDien/CuaSoKhachHang.cs`, `HopThoaiKhachHang.cs` — lưới và hộp thoại
-- [ ] Mỗi tầng chỉ gọi tầng ngay dưới nó
-
-### 3. CRUD và validate (nửa ngày)
-- [ ] Viết SP `Them`, `Sua`, `Xoa`, `TimKiem` trong SSMS
-- [ ] Gắn vào form; lỗi hiển thị qua `HienThiLoi`
-- [ ] Trả lời được: tìm kiếm ở đâu, thêm ở đâu, kết nối DB ở đâu
-
-### 4. Crystal Report (2–3 giờ)
+### 3. Crystal Reports (2–3 giờ)
 - [ ] Add > Reporting, kết nối OLE DB (ADO) tới SQL Server, chọn bảng và cột
 - [ ] Kéo field vào báo cáo (View > Document Outline nếu thiếu Data Field)
 - [ ] Hiển thị bằng form viewer
-- [ ] Xuất ra đẹp hơn khi xem ở Design — bình thường
+- [ ] Đọc cách bản gốc nạp dữ liệu: gọi SP lấy bảng rồi `SetDataSource` (Báo cáo mục 3.7)
+- [ ] Hiểu vì sao view trả tiền và năm dạng chuỗi (tránh `200100.00` và `2,026`)
+- [ ] Xuất ra đẹp hơn khi xem ở Design: bình thường
 
-### 5. Luyện câu hỏi thi (nửa ngày, mỗi bài ≤ 30–40 phút)
+### 4. Việc được phân công (chính)
+Làm cho từng chức năng, theo thứ tự: Ghi chỉ số, Lập hóa đơn cả kỳ, Thu tiền, rồi Quản lý nhân viên. Mẫu đặc tả có sẵn ở Báo cáo bảng 2.2 và 2.3.
+
+**4a. Đặc tả use-case** (Tên, Tác nhân, Mục đích, Điều kiện trước, Luồng chính, Luồng phụ, Điều kiện sau, Ngoại lệ)
+- [ ] Ghi chỉ số nước (đã có bảng 2.2, đọc và đối chiếu code)
+- [ ] Lập hóa đơn cả kỳ (đã có bảng 2.3, đọc và đối chiếu code)
+- [ ] Thu tiền (chưa có; kiểm tra trạng thái hóa đơn trước khi ghi nhận)
+- [ ] Quản lý nhân viên (chỉ Quản trị; đã ghi số hoặc thu tiền thì không xóa, chỉ đánh dấu nghỉ việc)
+- [ ] Hỏi nhóm: có cần thêm use-case nào khác không
+
+**4b. Biểu đồ hoạt động** (mỗi chức năng một sơ đồ: bắt đầu, nhánh quyết định, kết thúc)
+- [ ] Ghi chỉ số: nhập chỉ số mới nhỏ hơn cũ thì báo lỗi; đã có chỉ số thì chuyển sang sửa
+- [ ] Lập hóa đơn cả kỳ: không còn chỉ số chưa lập thì dừng; thiếu bậc giá thì dừng cả lượt
+- [ ] Thu tiền
+- [ ] Quản lý nhân viên
+
+**4c. Biểu đồ tuần tự** (trace thật trong code: Form, DieuLe, Kho, Ket, SP, trigger)
+- [ ] Ghi chỉ số: `cn_ChiSo_Ghi`, trigger `trg_ChiSo_LienTuc`
+- [ ] Lập hóa đơn: `cn_HoaDon_LapCaKy`, `fn_TienNuoc`
+- [ ] Thu tiền
+- [ ] Đăng nhập: `cn_NhanVien_DangNhap`
+- [ ] Quản lý nhân viên: thêm, sửa, xóa/nghỉ việc
+- [ ] Công cụ vẽ: chọn một cái (draw.io, PlantUML, hay công cụ của nhóm) và thống nhất với Nguyễn Văn Quân
+
+**4d. Kiểm thử và dữ liệu mẫu** (nếu theo bảng của Báo cáo.pdf)
+- [ ] Chuẩn bị dữ liệu mẫu, chạy hết các luồng ở mục 1 và ghi lỗi
+
+### 5. Đọc phần còn lại (khi còn thời gian)
+- [ ] Đọc `docs/BaoVe-HuongDan-DocCode.md`
+- [ ] So Hóa đơn, Ghi chỉ số, Tuổi nợ với lát cắt Khách hàng; chỉ đọc chỗ khác mẫu
+- [ ] Đọc riêng: trigger, mã danh bộ tự cấp (`seq_MaDanhBo`), chốt kỳ (`cn_KyGhi_Chot`)
+
+### 6. Luyện câu hỏi thi (nửa ngày, mỗi bài ≤ 30–40 phút)
 - [ ] Thêm hoặc bớt một cột trên lưới
 - [ ] Tạo form mới, gắn vào menu, thêm sự kiện click
 - [ ] Validate một trường (rỗng, sai định dạng)
 - [ ] `ALTER TABLE` thêm cột (kiểm tra tồn tại qua `INFORMATION_SCHEMA.COLUMNS` trước)
 - [ ] Tạo view nối 2–3 bảng và dùng làm nguồn cho lưới
-
-### 6. Đọc phần còn lại (1 ngày)
-- [ ] Đọc `docs/BaoVe-HuongDan-DocCode.md`
-- [ ] So Hóa đơn, Ghi chỉ số, Tuổi nợ với lát cắt vừa dựng; chỉ đọc chỗ khác mẫu
-- [ ] Đọc riêng: trigger, mã danh bộ tự cấp (`seq_MaDanhBo`), chốt kỳ (`cn_KyGhi_Chot`)
 
 ## Lưu ý từ buổi hướng dẫn
 
