@@ -68,6 +68,11 @@ namespace QuanLyCapNuoc.GiaoDien
             Vao();
         }
 
+        private void ChkHienMatKhau_CheckedChanged(object sender, EventArgs e)
+        {
+            txtMatKhau.UseSystemPasswordChar = !chkHienMatKhau.Checked;
+        }
+
         private void BtnThoat_Click(object sender, EventArgs e)
         {
             Close();

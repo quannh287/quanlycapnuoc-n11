@@ -25,6 +25,7 @@
             this.txtTenDangNhap = new System.Windows.Forms.TextBox();
             this.lblMatKhau = new System.Windows.Forms.Label();
             this.txtMatKhau = new System.Windows.Forms.TextBox();
+            this.chkHienMatKhau = new System.Windows.Forms.CheckBox();
             this.btnDangNhap = new System.Windows.Forms.Button();
             this.btnThoat = new System.Windows.Forms.Button();
             this.lblGoiY = new System.Windows.Forms.Label();
@@ -103,6 +104,17 @@
             this.txtMatKhau.Size = new System.Drawing.Size(300, 26);
             this.txtMatKhau.UseSystemPasswordChar = true;
             //
+            // chkHienMatKhau
+            //
+            this.chkHienMatKhau.AutoSize = true;
+            this.chkHienMatKhau.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.chkHienMatKhau.Location = new System.Drawing.Point(70, 290);
+            this.chkHienMatKhau.Name = "chkHienMatKhau";
+            this.chkHienMatKhau.Size = new System.Drawing.Size(120, 19);
+            this.chkHienMatKhau.Text = "Hiện mật khẩu";
+            this.chkHienMatKhau.UseVisualStyleBackColor = true;
+            this.chkHienMatKhau.CheckedChanged += new System.EventHandler(this.ChkHienMatKhau_CheckedChanged);
+            //
             // btnDangNhap
             //
             this.btnDangNhap.BackColor = System.Drawing.Color.FromArgb(0x1F, 0x3A, 0x5F);
@@ -159,6 +171,7 @@
             this.Controls.Add(this.txtTenDangNhap);
             this.Controls.Add(this.lblMatKhau);
             this.Controls.Add(this.txtMatKhau);
+            this.Controls.Add(this.chkHienMatKhau);
             this.Controls.Add(this.btnDangNhap);
             this.Controls.Add(this.btnThoat);
             this.Controls.Add(this.lblGoiY);
@@ -181,6 +194,7 @@
         private System.Windows.Forms.TextBox txtTenDangNhap;
         private System.Windows.Forms.Label lblMatKhau;
         private System.Windows.Forms.TextBox txtMatKhau;
+        private System.Windows.Forms.CheckBox chkHienMatKhau;
         private System.Windows.Forms.Button btnDangNhap;
         private System.Windows.Forms.Button btnThoat;
         private System.Windows.Forms.Label lblGoiY;
